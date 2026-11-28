@@ -478,6 +478,7 @@ mkdirSync(V4, { recursive: true });
     KK.spawn("slime", 1.2, 0, true); a0 = p.ammo; KK.kill("near"); out.eliteGain = p.ammo - a0;
     p.ammo = p.ammoMax; const g0 = G.gold; KK.spawn("slime", 1.2, 0); KK.kill("near"); out.capAmmo = p.ammo === p.ammoMax; out.capGold = G.gold - g0;
     await w(120); out.hudFull = document.getElementById("ammoTxt").textContent;
+    await w(Math.max(0, (G.cardUntil || 0) - performance.now() + 80));   // Spielspaß-Prüfung: Meldungen warten, bis der Ebenen-Titel weg ist
     p.ammo = 0; p.bubCd = 0; const n0 = G.shots.length; const r = KK.bubbles(); out.emptyNoShot = !r && G.shots.length === n0;
     await w(150); out.btnEmpty = document.getElementById("bBub").classList.contains("empty");
     out.toast = [...document.querySelectorAll(".toast")].some(t => t.textContent.includes("Keine Blasen"));

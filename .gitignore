@@ -12,3 +12,6 @@ tests/shots/deko/*.png
 tests/shots/deko/_*.jpg
 tests/perf/audio_kandidaten/*.m4a
 shots/technik/*.png
+tests/spass/shots/**/hoch_*.jpg
+tests/spass/shots/**/quer_*.jpg
+tests/spass/shots/**/*.png

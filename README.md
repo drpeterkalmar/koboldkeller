@@ -130,6 +130,16 @@ Bewährte Mechaniken aus klassischen Action-RPGs, Abenteuern und Roguelikes — 
 - Spielstände werden beim ersten Laden übernommen (Datei v3 → v4): Level, Talente, Ausrüstung bleiben, der Fortschritt im
   aktuellen Level wird anteilig auf die neue Kurve umgerechnet.
 
+## Spielspaß-Prüfung (v14.9, [BERICHT_spielspass-koboldkeller-n1.md](BERICHT_spielspass-koboldkeller-n1.md))
+Drei Skript-Spieler (Einstieg, Kernschleife, Fortschritt/Ende) spielen mit echten Fingertipps hoch und quer, zwei getrennte Richter
+werten nur Bilder + Spur. Repariert (je Regler `?name=0` = wie v14.8):
+- **Talentpunkte** (`?sterntipp=0`): auch das pulsierende „+N“ neben ⭐ öffnet die Talente; ⭐/„+N“ haben eine ≥ 48 px große Tippfläche.
+- **Meldungs-Ruhe** (`?bannerruhe=0`): während einer großen Einblendung (LEVEL, BESIEGT, GESCHAFFT, Boss-Karte) warten Meldungen und kommen danach.
+- **Kobold hinter dem Boss** (`?silhouette=0`): steht er hinter einem Boss, wird er halb durchscheinend darüber gezeichnet.
+- **„Los geht's!“ quer** (`?losknopf=0`): klebt unten im Figuren-Fenster, ohne Scrollen sichtbar; Name + 🎲 bleiben frei.
+- **Kein leeres Bild** (`?blitzfrei=0`): die Qualitäts-Automatik wechselt die Bildgröße erst vor dem nächsten Bild.
+Alle zusammen: `?sterntipp=0&bannerruhe=0&silhouette=0&losknopf=0&blitzfrei=0` = wie v14.8.
+
 ## Handy / PWA
 Hoch- und Querformat, `100dvh` + Safe-Area, kein Doppeltipp-Zoom, kein Long-Press-Menü, Vibration (dezent, abschaltbar, v7 siehe unten),
 Wake-Lock beim Spielen, Pause + Stummschalten beim App-Wechsel, Vollbild-Knopf, Manifest + Icons
@@ -209,12 +219,17 @@ node tools/bot.mjs 8731 20 6 [--mega] [--out=v8]  # Autoplay 1→20 (Tipps nur a
 node tools/bot.mjs 8731 20 4 --secs=120 --audio   # 2 min Kampf-Bot + Knoten-Leck-Test
 node tools/bot.mjs 8731 20 6 --out=v14 [--q=xpkurve=alt&aufhol=0]   # v14: Level-Zeitstempel, Waffenwert je Ebene, Abbruch-Quote, Fluchten
 node tools/checks_v14.mjs --port=8731 [--only=V40,V46] [--ref=8732]  # v14: V40 Beute · V41 XP/Spielstand · V42 Kampf · V43 Dungeon (--ref = v13-Server) · V44 Album · V45 Glanz · V46 Geheimraum
+node tests/spass/spieler.mjs --gruppe=g1|g2|g3 [--tag=neu] [--q=…]   # Spielspaß: Skript-Spieler hoch+quer → tests/spass/shots/<gruppe>/ (Spur + Bilder)
+python3 tests/spass/richter_mappe.py g1 g2 g3                    # Bildbögen + spur.txt für die getrennten Richter (Anleitung tests/spass/richter_prompt.md)
+node tests/spass/reparatur_check.mjs                              # Spielspaß-Reparaturen neu + alle Regler aus (PASS/FAIL)
 node tests/node/vorlage.test.mjs --zeigen          # v14: Messgrößen (Monte-Carlo Beute, Kills je Level, Ziel-Kegel); dungeon.test.mjs --zeigen: 200 Seeds × 20 Ebenen
 ```
 `check.mjs` misst im Profil „gpu" (Chromium new-headless mit GPU-Raster, ungedrosselter Frame-Takt) und
 zusätzlich im reinen Software-Raster (Worst Case). Playwright wird global gesucht (`npm root -g`, nvm).
 
 ## Changelog
+- **v14.9 (28.11.2026, [BERICHT_spielspass-koboldkeller-n1.md](BERICHT_spielspass-koboldkeller-n1.md))** — Spielspaß-Prüfung: 5 Mechanik-/Lesbarkeits-Reparaturen
+  hinter Reglern, Skript-Spieler + Richter-Mappe unter `tests/spass/`.
 - **v14 (13.10.2026, [V14_VORLAGEN_BERICHT.md](V14_VORLAGEN_BERICHT.md))** — Vorlagen: 14.1 Bedarfs-Beute + Upgrade-Garantie ·
   14.2 XP-Kurve als Polynom + Aufhol-Bonus (Spielstand v4) · 14.3 Zucken, „Huch!“, Ziel-Kegel · 14.4 Abkürzungs-Schleifen +
   Truhen abseits · 14.5 Sammelalbum · 14.6 Glanz-Eigenschaften · 14.7 Geheimräume · 14.8 Abnahme (Bericht, Messungen).

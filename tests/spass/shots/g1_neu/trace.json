@@ -1,0 +1,2888 @@
+{
+ "gruppe": "g1",
+ "seed": 7,
+ "q": "",
+ "url": "http://localhost:8731/",
+ "start": "2026-11-28T15:56:42.061Z",
+ "geraete": {
+  "hoch": {
+   "spur": [
+    {
+     "takt": 4.3,
+     "eingabe": "geladen",
+     "ziel": "",
+     "zustand": {
+      "screen": "menu",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrMenu"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 4.9,
+     "bild": "hoch_001_menue.jpg"
+    },
+    {
+     "takt": 7.7,
+     "eingabe": "tippe btnNew",
+     "ziel": "Neues Spiel",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 8.9,
+     "bild": "hoch_002_editor.jpg"
+    },
+    {
+     "takt": 9.4,
+     "eingabe": "tippe btnDice",
+     "ziel": "Würfeln",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 10.4,
+     "bild": "hoch_003_gewuerfelt.jpg"
+    },
+    {
+     "takt": 10.7,
+     "eingabe": "tippe btnGo",
+     "ziel": "Los",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 13,
+     "bild": "hoch_004_stadt_start_1.jpg"
+    },
+    {
+     "takt": 13.4,
+     "bild": "hoch_005_stadt_start_2.jpg"
+    },
+    {
+     "takt": 13.8,
+     "bild": "hoch_006_stadt_start_3.jpg"
+    },
+    {
+     "takt": 13.9,
+     "eingabe": "Oma-Schritt 0",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 0,
+      "oma": "Hallo Funkel! Ich bin Oma Pilzhut. 👆 Tipp irgendwo auf den Boden, um zu laufen ",
+      "x": 16.5,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 14.1,
+     "bild": "hoch_007_oma_0.jpg"
+    },
+    {
+     "takt": 14.4,
+     "eingabe": "tippe Boden (225,290)",
+     "ziel": "laufen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 0,
+      "oma": "Hallo Funkel! Ich bin Oma Pilzhut. 👆 Tipp irgendwo auf den Boden, um zu laufen ",
+      "x": 16.18,
+      "y": 13.11,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 15.4,
+     "eingabe": "Oma-Schritt 1",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 1,
+      "oma": "Super! Jetzt hau die Strohwichtel mit ⚔️ — dein Rundumschlag trifft ALLES rund u",
+      "x": 13.34,
+      "y": 9.58,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 15.8,
+     "bild": "hoch_008_oma_1.jpg"
+    },
+    {
+     "takt": 18.3,
+     "eingabe": "halte Finger (161,462) 2,2 s",
+     "ziel": "Strohwichtel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 1,
+      "oma": "Super! Jetzt hau die Strohwichtel mit ⚔️ — dein Rundumschlag trifft ALLES rund u",
+      "x": 15.22,
+      "y": 18.56,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 19.3,
+     "eingabe": "tippe Boden (266,311)",
+     "ziel": "Strohwichtel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 1,
+      "oma": "Super! Jetzt hau die Strohwichtel mit ⚔️ — dein Rundumschlag trifft ALLES rund u",
+      "x": 15.09,
+      "y": 18.33,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 22.8,
+     "eingabe": "halte Finger (358,442) 2,2 s",
+     "ziel": "Strohwichtel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 2,
+      "oma": "Klasse! Drück 🫧 — die Seifenblasen fliegen von selbst zum Gegner. Jeder Schuss ",
+      "x": 21.95,
+      "y": 9.1,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 23.5,
+     "eingabe": "Oma-Schritt 2",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 2,
+      "oma": "Klasse! Drück 🫧 — die Seifenblasen fliegen von selbst zum Gegner. Jeder Schuss ",
+      "x": 21.96,
+      "y": 9.09,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 24,
+     "bild": "hoch_009_oma_2.jpg"
+    },
+    {
+     "takt": 24.3,
+     "eingabe": "tippe bBub",
+     "ziel": "Blasen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 3,
+      "oma": "",
+      "x": 21.96,
+      "y": 9.09,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 24.7,
+     "bild": "hoch_010_blasen_1.jpg"
+    },
+    {
+     "takt": 25.1,
+     "bild": "hoch_011_blasen_2.jpg"
+    },
+    {
+     "takt": 25.5,
+     "bild": "hoch_012_blasen_3.jpg"
+    },
+    {
+     "takt": 26.1,
+     "eingabe": "Oma-Schritt 3",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 3,
+      "oma": "Mit 💨 springst du blitzschnell weg vom Gegner. Probier's aus!",
+      "x": 21.96,
+      "y": 9.09,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 26.3,
+     "bild": "hoch_013_oma_3.jpg"
+    },
+    {
+     "takt": 26.6,
+     "eingabe": "tippe bDash",
+     "ziel": "Sprung",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 1,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 4,
+      "oma": "",
+      "x": 23.29,
+      "y": 8.01,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 27.2,
+     "bild": "hoch_014_sprung_1.jpg"
+    },
+    {
+     "takt": 27.6,
+     "bild": "hoch_015_sprung_2.jpg"
+    },
+    {
+     "takt": 28,
+     "bild": "hoch_016_sprung_3.jpg"
+    },
+    {
+     "takt": 28.6,
+     "eingabe": "Oma-Schritt 4",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 1,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 4,
+      "oma": "Hier, 3 Glitzerpilze von mir! 🍄 Pilze füllen deine Spezial-Leiste. Ist sie voll",
+      "x": 25.91,
+      "y": 5.75,
+      "toasts": [
+       "🔒 Ebene 17 („Die Glimmenden Glutgärten“) öffnet sich, wenn du sie im Keller erreicht hast!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 28.8,
+     "bild": "hoch_017_oma_4.jpg"
+    },
+    {
+     "takt": 29.2,
+     "eingabe": "tippe bSpec",
+     "ziel": "Spezial",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 5,
+      "oma": "Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — ",
+      "x": 25.91,
+      "y": 5.75,
+      "toasts": [
+       "🔒 Ebene 17 („Die Glimmenden Glutgärten“) öffnet sich, wenn du sie im Keller erreicht hast!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 29.5,
+     "bild": "hoch_018_spezial_1.jpg"
+    },
+    {
+     "takt": 29.9,
+     "bild": "hoch_019_spezial_2.jpg"
+    },
+    {
+     "takt": 30.3,
+     "bild": "hoch_020_spezial_3.jpg"
+    },
+    {
+     "takt": 31.1,
+     "eingabe": "Oma-Schritt 5",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 5,
+      "oma": "Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — ",
+      "x": 25.91,
+      "y": 5.75,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 31.2,
+     "bild": "hoch_021_oma_5.jpg"
+    },
+    {
+     "takt": 33.7,
+     "eingabe": "halte Finger (29,424) 2,2 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 5,
+      "oma": "Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — ",
+      "x": 18.1,
+      "y": 12.61,
+      "toasts": [
+       "🔒 Ebene 17 („Die Glimmenden Glutgärten“) öffnet sich, wenn du sie im Keller erreicht hast!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 36.9,
+     "eingabe": "halte Finger (24,431) 2,2 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 5,
+      "oma": "Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — ",
+      "x": 11.46,
+      "y": 19.51,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 37.9,
+     "bild": "hoch_022_weg_zum_portal.jpg"
+    },
+    {
+     "takt": 40.5,
+     "eingabe": "halte Finger (38,447) 2,2 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 4.5,
+      "y": 37.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": "Die Flüsternden Moosgärten"
+     }
+    },
+    {
+     "takt": 41.3,
+     "eingabe": "Oma-Schritt -1",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 4.5,
+      "y": 37.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": "Die Flüsternden Moosgärten"
+     }
+    },
+    {
+     "takt": 41.7,
+     "bild": "hoch_023_oma_-1.jpg"
+    },
+    {
+     "takt": 42,
+     "bild": "hoch_024_keller_ankunft_1.jpg"
+    },
+    {
+     "takt": 42.3,
+     "bild": "hoch_025_keller_ankunft_2.jpg"
+    },
+    {
+     "takt": 42.6,
+     "bild": "hoch_026_keller_ankunft_3.jpg"
+    },
+    {
+     "takt": 44.3,
+     "bild": "hoch_027_keller_1_1.jpg"
+    },
+    {
+     "takt": 44.5,
+     "bild": "hoch_028_keller_1_2.jpg"
+    },
+    {
+     "takt": 44.8,
+     "bild": "hoch_029_keller_1_3.jpg"
+    },
+    {
+     "takt": 45.1,
+     "bild": "hoch_030_ebene_1.jpg"
+    },
+    {
+     "takt": 45.5,
+     "bild": "hoch_031_ebene_2.jpg"
+    },
+    {
+     "takt": 45.8,
+     "bild": "hoch_032_ebene_3.jpg"
+    },
+    {
+     "takt": 48.3,
+     "eingabe": "halte Finger (359,371) 2,2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 6.12,
+      "y": 27.1,
+      "toasts": [
+       "🧪 Trank eingesackt! (4/5)"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 49.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 5,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 17,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 6.31,
+      "y": 27.05,
+      "toasts": [
+       "🧪 Trank eingesackt! (4/5)",
+       "📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 49.4,
+     "ereignisse": [
+      "besiegt+1",
+      "getroffen −1"
+     ]
+    },
+    {
+     "takt": 52,
+     "eingabe": "halte Finger (365,560) 2,2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 3,
+      "ammo": 17,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 15.13,
+      "y": 26.94,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 52.3,
+     "ereignisse": [
+      "Münzen+3"
+     ]
+    },
+    {
+     "takt": 54.9,
+     "eingabe": "halte Finger (369,413) 2,2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 4,
+      "ammo": 17,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 13.52,
+      "y": 18.27,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 55.2,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 57.8,
+     "eingabe": "halte Finger (359,357) 2,2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 4,
+      "ammo": 17,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 14.49,
+      "y": 7.61,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 60.5,
+     "eingabe": "halte Finger (134,460) 2,2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 4,
+      "ammo": 17,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 13.61,
+      "y": 17.67,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 61,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 4,
+      "ammo": 16,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 13.61,
+      "y": 17.72,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 61.5,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 4,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 13.61,
+      "y": 17.72,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 61.8,
+     "ereignisse": [
+      "besiegt+2"
+     ]
+    },
+    {
+     "takt": 64.4,
+     "eingabe": "halte Finger (360,364) 2,2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 9,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 14.49,
+      "y": 7.91,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 64.6,
+     "ereignisse": [
+      "Münzen+5"
+     ]
+    },
+    {
+     "takt": 64.9,
+     "eingabe": "tippe Boden (190,575)",
+     "ziel": "Gegner bat",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 9,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 14.49,
+      "y": 8.35,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 65.6,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 9,
+      "ammo": 19,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 14.66,
+      "y": 11.41,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 66,
+     "eingabe": "tippe Boden (229,484)",
+     "ziel": "Gegner bat",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 9,
+      "ammo": 19,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 16.7,
+      "y": 11.54,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 66.3,
+     "ereignisse": [
+      "besiegt+1",
+      "LEVEL 2"
+     ]
+    },
+    {
+     "takt": 66.8,
+     "bild": "hoch_033_besiegt_1.jpg"
+    },
+    {
+     "takt": 67.2,
+     "bild": "hoch_034_besiegt_2.jpg"
+    },
+    {
+     "takt": 67.5,
+     "bild": "hoch_035_besiegt_3.jpg"
+    },
+    {
+     "takt": 68,
+     "eingabe": "tippe skPill",
+     "ziel": "Talentpunkt (+N)",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 11,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 3,
+      "kills": 4,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 19.54,
+      "y": 12.73,
+      "toasts": [
+       "⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐",
+       "🪄 Zauberstab! 2 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 68.9,
+     "bild": "hoch_036_talente.jpg"
+    },
+    {
+     "takt": 69.4,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 11,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 3,
+      "kills": 4,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 19.54,
+      "y": 12.73,
+      "toasts": [
+       "⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐",
+       "🪄 Zauberstab! 2 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 70.1,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 11,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 3,
+      "kills": 4,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 19.54,
+      "y": 12.73,
+      "toasts": [
+       "🪄 Zauberstab! 2 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 70.7,
+     "bild": "hoch_037_talente_verteilt.jpg"
+    },
+    {
+     "takt": 71.1,
+     "eingabe": "tippe btnBagClose",
+     "ziel": "Rucksack zu",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 11,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 3,
+      "kills": 4,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 19.54,
+      "y": 12.73,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 71.7,
+     "ereignisse": [
+      "Münzen+2"
+     ]
+    },
+    {
+     "takt": 74.3,
+     "eingabe": "halte Finger (364,527) 2,2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 12,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 3,
+      "kills": 4,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 30,
+      "y": 13.42,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 75,
+     "bild": "hoch_038_nach_60s_1.jpg"
+    },
+    {
+     "takt": 75.3,
+     "bild": "hoch_039_nach_60s_2.jpg"
+    },
+    {
+     "takt": 75.6,
+     "bild": "hoch_040_nach_60s_3.jpg"
+    },
+    {
+     "takt": 75.6,
+     "eingabe": "60 s um",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 13,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 3,
+      "kills": 4,
+      "schaden": 1,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 30.01,
+      "y": 13.42,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    }
+   ],
+   "fehler": [],
+   "abbruch": null,
+   "knoepfe": {
+    "btnNew": {
+     "w": 328,
+     "h": 56,
+     "x": 31,
+     "y": 344
+    },
+    "btnDice": {
+     "w": 54,
+     "h": 54,
+     "x": 309,
+     "y": 245
+    },
+    "btnGo": {
+     "w": 336,
+     "h": 56,
+     "x": 27,
+     "y": 754
+    },
+    "bBub": {
+     "w": 64,
+     "h": 64,
+     "x": 210,
+     "y": 758
+    },
+    "bDash": {
+     "w": 64,
+     "h": 64,
+     "x": 304,
+     "y": 660
+    },
+    "bSpec": {
+     "w": 77,
+     "h": 77,
+     "x": 159,
+     "y": 609
+    },
+    "bAtk": {
+     "w": 86,
+     "h": 86,
+     "x": 292,
+     "y": 742
+    },
+    "skPill": {
+     "w": 31,
+     "h": 17,
+     "x": 53,
+     "y": 50
+    },
+    "btnBagClose": {
+     "w": 328,
+     "h": 56,
+     "x": 31,
+     "y": 763
+    }
+   },
+   "dauer": 75.6
+  },
+  "quer": {
+   "spur": [
+    {
+     "takt": 2.9,
+     "eingabe": "geladen",
+     "ziel": "",
+     "zustand": {
+      "screen": "menu",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrMenu"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 3.5,
+     "bild": "quer_001_menue.jpg"
+    },
+    {
+     "takt": 4.5,
+     "eingabe": "tippe btnNew",
+     "ziel": "Neues Spiel",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 5.6,
+     "bild": "quer_002_editor.jpg"
+    },
+    {
+     "takt": 5.9,
+     "eingabe": "tippe btnDice",
+     "ziel": "Würfeln",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 6.8,
+     "bild": "quer_003_gewuerfelt.jpg"
+    },
+    {
+     "takt": 7.1,
+     "eingabe": "tippe btnGo",
+     "ziel": "Los",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 9.1,
+     "bild": "quer_004_stadt_start_1.jpg"
+    },
+    {
+     "takt": 9.4,
+     "bild": "quer_005_stadt_start_2.jpg"
+    },
+    {
+     "takt": 9.8,
+     "bild": "quer_006_stadt_start_3.jpg"
+    },
+    {
+     "takt": 9.8,
+     "eingabe": "Oma-Schritt 0",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 0,
+      "oma": "Hallo Mondfee! Ich bin Oma Pilzhut. 👆 Tipp irgendwo auf den Boden, um zu laufen",
+      "x": 16.5,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 10,
+     "bild": "quer_007_oma_0.jpg"
+    },
+    {
+     "takt": 10.2,
+     "eingabe": "tippe Boden (551,141)",
+     "ziel": "laufen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 0,
+      "oma": "Hallo Mondfee! Ich bin Oma Pilzhut. 👆 Tipp irgendwo auf den Boden, um zu laufen",
+      "x": 16.47,
+      "y": 13.34,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 11.1,
+     "eingabe": "Oma-Schritt 1",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 1,
+      "oma": "Super! Jetzt hau die Strohwichtel mit ⚔️ — dein Rundumschlag trifft ALLES rund u",
+      "x": 15.57,
+      "y": 8.95,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 11.3,
+     "bild": "quer_008_oma_1.jpg"
+    },
+    {
+     "takt": 11.5,
+     "eingabe": "tippe Boden (450,337)",
+     "ziel": "Strohwichtel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 1,
+      "oma": "Super! Jetzt hau die Strohwichtel mit ⚔️ — dein Rundumschlag trifft ALLES rund u",
+      "x": 15.62,
+      "y": 7.89,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 12.4,
+     "eingabe": "tippe Boden (437,279)",
+     "ziel": "Strohwichtel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 1,
+      "oma": "Super! Jetzt hau die Strohwichtel mit ⚔️ — dein Rundumschlag trifft ALLES rund u",
+      "x": 17.9,
+      "y": 9.41,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 13.1,
+     "eingabe": "Oma-Schritt 2",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 2,
+      "oma": "Klasse! Drück 🫧 — die Seifenblasen fliegen von selbst zum Gegner. Jeder Schuss ",
+      "x": 17.91,
+      "y": 9.42,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 13.4,
+     "bild": "quer_009_oma_2.jpg"
+    },
+    {
+     "takt": 13.5,
+     "eingabe": "tippe bBub",
+     "ziel": "Blasen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 3,
+      "oma": "",
+      "x": 17.91,
+      "y": 9.42,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 13.8,
+     "bild": "quer_010_blasen_1.jpg"
+    },
+    {
+     "takt": 14.9,
+     "bild": "quer_011_blasen_2.jpg"
+    },
+    {
+     "takt": 15.3,
+     "bild": "quer_012_blasen_3.jpg"
+    },
+    {
+     "takt": 15.8,
+     "eingabe": "Oma-Schritt 3",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 3,
+      "oma": "Mit 💨 springst du blitzschnell weg vom Gegner. Probier's aus!",
+      "x": 17.91,
+      "y": 9.42,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 16,
+     "bild": "quer_013_oma_3.jpg"
+    },
+    {
+     "takt": 16.2,
+     "eingabe": "tippe bDash",
+     "ziel": "Sprung",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 1,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 4,
+      "oma": "Hier, 3 Glitzerpilze von mir! 🍄 Pilze füllen deine Spezial-Leiste. Ist sie voll",
+      "x": 19.32,
+      "y": 10.38,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 16.5,
+     "bild": "quer_014_sprung_1.jpg"
+    },
+    {
+     "takt": 16.9,
+     "bild": "quer_015_sprung_2.jpg"
+    },
+    {
+     "takt": 17.3,
+     "bild": "quer_016_sprung_3.jpg"
+    },
+    {
+     "takt": 17.8,
+     "eingabe": "Oma-Schritt 4",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 1,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 4,
+      "oma": "Hier, 3 Glitzerpilze von mir! 🍄 Pilze füllen deine Spezial-Leiste. Ist sie voll",
+      "x": 22.31,
+      "y": 12.41,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 18.1,
+     "bild": "quer_017_oma_4.jpg"
+    },
+    {
+     "takt": 18.4,
+     "eingabe": "tippe bSpec",
+     "ziel": "Spezial",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 5,
+      "oma": "Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — ",
+      "x": 22.31,
+      "y": 12.41,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 18.6,
+     "bild": "quer_018_spezial_1.jpg"
+    },
+    {
+     "takt": 19,
+     "bild": "quer_019_spezial_2.jpg"
+    },
+    {
+     "takt": 19.5,
+     "bild": "quer_020_spezial_3.jpg"
+    },
+    {
+     "takt": 20.2,
+     "eingabe": "Oma-Schritt 5",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 5,
+      "oma": "Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — ",
+      "x": 22.31,
+      "y": 12.41,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 20.4,
+     "bild": "quer_021_oma_5.jpg"
+    },
+    {
+     "takt": 22.8,
+     "eingabe": "halte Finger (369,229) 2,2 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 5,
+      "oma": "Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — ",
+      "x": 13,
+      "y": 16.89,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 25.8,
+     "eingabe": "halte Finger (370,245) 2,2 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 5,
+      "oma": "Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — ",
+      "x": 7.96,
+      "y": 25.98,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 26.7,
+     "eingabe": "tippe Boden (516,218)",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 5,
+      "oma": "Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — ",
+      "x": 8.08,
+      "y": 25.67,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 27.5,
+     "eingabe": "Oma-Schritt -1",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 36.5,
+      "y": 9.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 27.8,
+     "bild": "quer_022_oma_-1.jpg"
+    },
+    {
+     "takt": 28,
+     "bild": "quer_023_keller_ankunft_1.jpg"
+    },
+    {
+     "takt": 28.3,
+     "bild": "quer_024_keller_ankunft_2.jpg"
+    },
+    {
+     "takt": 28.6,
+     "bild": "quer_025_keller_ankunft_3.jpg"
+    },
+    {
+     "takt": 30.2,
+     "bild": "quer_026_keller_1_1.jpg"
+    },
+    {
+     "takt": 30.5,
+     "bild": "quer_027_keller_1_2.jpg"
+    },
+    {
+     "takt": 30.8,
+     "bild": "quer_028_keller_1_3.jpg"
+    },
+    {
+     "takt": 30.9,
+     "bild": "quer_029_ebene_1.jpg"
+    },
+    {
+     "takt": 31.2,
+     "bild": "quer_030_ebene_2.jpg"
+    },
+    {
+     "takt": 31.4,
+     "bild": "quer_031_ebene_3.jpg"
+    },
+    {
+     "takt": 33.9,
+     "eingabe": "halte Finger (356,271) 2,2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 36.5,
+      "y": 19.97,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 36.7,
+     "eingabe": "halte Finger (367,254) 2,2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "dead",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 34.58,
+      "y": 22.7,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 37,
+     "ereignisse": [
+      "getroffen −10",
+      "Münzen+1",
+      "Ebene 0"
+     ]
+    },
+    {
+     "takt": 37,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.5,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": "Koboldstadt"
+     }
+    },
+    {
+     "takt": 37.4,
+     "eingabe": "tippe Boden (316,186)",
+     "ziel": "Gegner dummy",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.5,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": "Koboldstadt"
+     }
+    },
+    {
+     "takt": 37.9,
+     "eingabe": "tippe Boden (316,186)",
+     "ziel": "Gegner dummy",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.5,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": "Koboldstadt"
+     }
+    },
+    {
+     "takt": 38.3,
+     "eingabe": "tippe Boden (334,195)",
+     "ziel": "Gegner dummy",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 15.54,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": "Koboldstadt"
+     }
+    },
+    {
+     "takt": 39,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 14.13,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": "Koboldstadt"
+     }
+    },
+    {
+     "takt": 40.5,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 40.9,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 41.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 17,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 43.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 17,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 43.7,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 17,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 44.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 17,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 46,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 18,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 46.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 18,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 46.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 18,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 48.7,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 49.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 49.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 51.2,
+     "bild": "quer_032_nach_60s_1.jpg"
+    },
+    {
+     "takt": 51.5,
+     "bild": "quer_033_nach_60s_2.jpg"
+    },
+    {
+     "takt": 51.7,
+     "bild": "quer_034_nach_60s_3.jpg"
+    },
+    {
+     "takt": 51.7,
+     "eingabe": "60 s um",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 10,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 12.14,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    }
+   ],
+   "fehler": [],
+   "abbruch": null,
+   "knoepfe": {
+    "btnNew": {
+     "w": 382,
+     "h": 56,
+     "x": 231,
+     "y": 127
+    },
+    "btnDice": {
+     "w": 54,
+     "h": 54,
+     "x": 259,
+     "y": 263
+    },
+    "btnGo": {
+     "w": 780,
+     "h": 56,
+     "x": 32,
+     "y": 304
+    },
+    "bBub": {
+     "w": 64,
+     "h": 64,
+     "x": 664,
+     "y": 304
+    },
+    "bDash": {
+     "w": 64,
+     "h": 64,
+     "x": 758,
+     "y": 206
+    },
+    "bSpec": {
+     "w": 77,
+     "h": 77,
+     "x": 613,
+     "y": 155
+    },
+    "bAtk": {
+     "w": 86,
+     "h": 86,
+     "x": 746,
+     "y": 288
+    }
+   },
+   "dauer": 51.7
+  }
+ }
+}

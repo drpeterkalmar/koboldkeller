@@ -1,83 +1,83 @@
 {
-  "date": "2026-10-13T10:11:47.146Z",
+  "date": "2026-11-28T16:55:09.591Z",
   "profile": "gpu",
   "throttle": 4,
   "fpsNormal": {
-    "fps": 231.8,
-    "p5": 91.7,
-    "frames": 1134,
-    "jsUpdate": 0.04,
-    "jsDraw": 1.07,
-    "avgAll": 226.1,
-    "scale": 1.6,
-    "q": 0,
-    "budget": 1,
+    "fps": 88.1,
+    "p5": 36.2,
+    "frames": 289,
+    "jsUpdate": 0.81,
+    "jsDraw": 6.35,
+    "avgAll": 56.8,
+    "scale": 1,
+    "q": 3,
+    "budget": 0.6,
     "takt": true,
-    "schritte": 1507,
-    "drawMed": 0.9,
-    "drawP95": 2.2,
-    "drawN": 600,
-    "workMed": 0.9,
-    "workP95": 2.4,
-    "workMax": 6.3
+    "schritte": 3724,
+    "drawMed": 3.7,
+    "drawP95": 18.8,
+    "drawN": 289,
+    "workMed": 4.2,
+    "workP95": 24.2,
+    "workMax": 107.1
   },
   "fpsThrottled": {
-    "fps": 153.5,
-    "p5": 84,
-    "frames": 879,
-    "jsUpdate": 0.24,
-    "jsDraw": 4.34,
-    "avgAll": 146.2,
-    "scale": 1.6,
-    "q": 0,
-    "budget": 1,
+    "fps": 56.5,
+    "p5": 20.9,
+    "frames": 268,
+    "jsUpdate": 1.34,
+    "jsDraw": 8.61,
+    "avgAll": 43.3,
+    "scale": 1,
+    "q": 3,
+    "budget": 0.6,
     "takt": true,
-    "schritte": 1986,
-    "drawMed": 4.1,
-    "drawP95": 8.8,
-    "drawN": 600,
-    "workMed": 4.2,
-    "workP95": 9.4,
-    "workMax": 17
+    "schritte": 4368,
+    "drawMed": 5,
+    "drawP95": 22,
+    "drawN": 268,
+    "workMed": 5.9,
+    "workP95": 34.8,
+    "workMax": 110.9
   },
   "software": {
     "normal": {
-      "fps": 384.6,
-      "p5": 138.9,
-      "frames": 1731,
-      "jsUpdate": 0.03,
-      "jsDraw": 0.91,
-      "avgAll": 345.6,
-      "scale": 1.6,
-      "q": 0,
+      "fps": 14.7,
+      "p5": 4.7,
+      "frames": 61,
+      "jsUpdate": 4.23,
+      "jsDraw": 39.37,
+      "avgAll": 14.7,
+      "scale": 1.32,
+      "q": 1,
       "budget": 1,
       "takt": true,
-      "schritte": 407,
-      "drawMed": 0.7,
-      "drawP95": 1.1,
-      "drawN": 600,
-      "workMed": 0.8,
-      "workP95": 1.3,
-      "workMax": 2.6
+      "schritte": 194,
+      "drawMed": 19.1,
+      "drawP95": 124.8,
+      "drawN": 64,
+      "workMed": 24.6,
+      "workP95": 151.7,
+      "workMax": 182
     },
     "throttled": {
-      "fps": 215.9,
-      "p5": 119,
-      "frames": 1150,
-      "jsUpdate": 0.12,
-      "jsDraw": 3.03,
-      "avgAll": 229.6,
-      "scale": 1.6,
-      "q": 0,
-      "budget": 1,
+      "fps": 85.9,
+      "p5": 29.7,
+      "frames": 384,
+      "jsUpdate": 0.44,
+      "jsDraw": 6.37,
+      "avgAll": 75.4,
+      "scale": 1.12,
+      "q": 2,
+      "budget": 0.6,
       "takt": true,
-      "schritte": 1431,
-      "drawMed": 3.3,
-      "drawP95": 5.6,
-      "drawN": 600,
-      "workMed": 3.4,
-      "workP95": 6.1,
-      "workMax": 14
+      "schritte": 975,
+      "drawMed": 3.9,
+      "drawP95": 14.4,
+      "drawN": 384,
+      "workMed": 4.5,
+      "workP95": 21.3,
+      "workMax": 94.7
     }
   },
   "results": [
@@ -90,8 +90,8 @@
     {
       "id": "A16",
       "name": "Vor-Rendern im Menü blockiert nicht (längster Happen < 16 ms, kein Frame > 50 ms, fertig < 12 s)",
-      "pass": true,
-      "value": "1502 ms, 67 Sätze, 24.7 MB, max. Happen 9 ms, Menü währenddessen 436.8 fps (längster Frame 14.4 ms; Boot davor 116.2 ms), Aufnahme 77 ms"
+      "pass": false,
+      "value": "16512 ms, 67 Sätze, 24.6 MB, max. Happen 153.5 ms, Menü währenddessen 14.1 fps (längster Frame 2539.4 ms; Boot davor 2804.9 ms), Aufnahme 3055 ms"
     },
     {
       "id": "B1",
@@ -103,13 +103,13 @@
       "id": "B2",
       "name": "Charakterwahl ≤ 4 Porträts pro Reihe (412 px)",
       "pass": true,
-      "value": "Reihen: 4+4"
+      "value": "Reihen: 3+1+4"
     },
     {
       "id": "B3",
       "name": "Namensfeld mit Zufallsnamen vorbelegt",
       "pass": true,
-      "value": "Kuschelknopf"
+      "value": "Sternzwerg"
     },
     {
       "id": "A10b",
@@ -121,13 +121,13 @@
       "id": "B14a",
       "name": "Tap-to-Move bewegt den Kobold",
       "pass": true,
-      "value": "(16.5,13.5) → (12.28,9.28)"
+      "value": "(16.5,13.5) → (12.22,9.22)"
     },
     {
       "id": "B18",
       "name": "Virtueller Joystick bewegt den Kobold",
       "pass": true,
-      "value": "(12.28,9.28) → (10.58,3.3)"
+      "value": "(11.89,8.89) → (7.35,3.3)"
     },
     {
       "id": "B12t",
@@ -181,25 +181,25 @@
       "id": "B14",
       "name": "Auto-Befreiung aus Wand + BFS-Weg zur Treppe",
       "pass": true,
-      "value": "{\"freed\":true,\"wall\":\"18,7\",\"ok\":true,\"n\":8,\"direct\":\"25.3\"}"
+      "value": "{\"freed\":true,\"wall\":\"33,2\",\"ok\":true,\"n\":7,\"direct\":\"22.0\"}"
     },
     {
       "id": "A2",
       "name": "FPS normal ≥ 55 (Kampf, 12 Gegner)",
       "pass": true,
-      "value": "231.8 fps (p5 91.7, Scale 1.6)"
+      "value": "88.1 fps (p5 36.2, Scale 1)"
     },
     {
       "id": "A3",
       "name": "FPS mit CPU-Throttle 4× ≥ 45",
       "pass": true,
-      "value": "153.5 fps (p5 84, Scale 1.6, q0)"
+      "value": "56.5 fps (p5 20.9, Scale 1, q3)"
     },
     {
       "id": "A15",
       "name": "Effekt-Dauerfeuer (30 Aufrufe/s) vs. aus: Audio-Engine < 3 % Main-Thread, FPS mit Effekten ≥ 45 (Throttle 4×)",
-      "pass": true,
-      "value": "Main-Thread 16.4 ms/s = 1.64 % · FPS-Median aus 183.3 / an 161.8 (11.7 %, Einzelwerte aus 156.8/187.9/200.7/183.3/164.1, an 145.4/163.7/161.8/151.2/176.9 — headless-FPS schwankt ±20 % auch ohne Änderung) · Stimmen jetzt 36, gestartet 2623, gestohlen 408"
+      "pass": false,
+      "value": "Main-Thread 31.0 ms/s = 3.10 % · FPS-Median aus 52.2 / an 40.0 (23.4 %, Einzelwerte aus 26.1/52.2/52.3/44.6/54.1, an 31.6/61.2/31.2/47.4/40 — headless-FPS schwankt ±20 % auch ohne Änderung) · Stimmen jetzt 27, gestartet 2851, gestohlen 289"
     },
     {
       "id": "B7a",
@@ -217,7 +217,7 @@
       "id": "B7c",
       "name": "Ebene 20: Kellerkönig riesig & knallrot mit Krone",
       "pass": true,
-      "value": "{\"name\":\"Kellerkönig\",\"hp\":2262,\"king\":true,\"scale\":2.9,\"skin\":\"#ff2a2a\"}"
+      "value": "{\"name\":\"Kellerkönig\",\"hp\":2184,\"king\":true,\"scale\":2.9,\"skin\":\"#ff2a2a\"}"
     },
     {
       "id": "B8a",
@@ -229,13 +229,13 @@
       "id": "B9",
       "name": "Namen in Ehrenhall HTML-escaped",
       "pass": true,
-      "value": "🪙 Meiste Münzen🥇<b>Zoe</b>Di 13.10.2026226 🪙⏱️ Schnellste"
+      "value": "🪙 Meiste Münzen🥇<b>Zoe</b>Sa 28.11.2026187 🪙⏱️ Schnellste"
     },
     {
       "id": "B8c",
       "name": "Datum de-AT + Medaillen",
       "pass": true,
-      "value": "13.10.2026"
+      "value": "28.11.2026"
     },
     {
       "id": "B8b",
@@ -247,7 +247,7 @@
       "id": "B4",
       "name": "Weiterspielen: Level/Gold/Tiefe zurück, Spawn am Eingang",
       "pass": true,
-      "value": "Tiefe 7, Gold 1234, Lv 9 (gespeichert: 7/1234/9), Abstand Eingang 0.00 | <b>Zoe</b> · ⭐ 9 · 🪙 1234 · Ebene 7"
+      "value": "Tiefe 7, Gold 1234, Lv 8 (gespeichert: 7/1234/8), Abstand Eingang 0.00 | <b>Zoe</b> · ⭐ 8 · 🪙 1234 · Ebene 7"
     },
     {
       "id": "A9",
@@ -271,7 +271,7 @@
       "id": "A4",
       "name": "Canvas-Backbuffer ≤ 2× CSS",
       "pass": true,
-      "value": "1.60"
+      "value": "1.00"
     },
     {
       "id": "A7",
@@ -324,8 +324,8 @@
     {
       "id": "A2q",
       "name": "FPS normal Querformat ≥ 55",
-      "pass": true,
-      "value": "334.1 fps (p5 137)"
+      "pass": false,
+      "value": "50 fps (p5 23.3)"
     },
     {
       "id": "C7",
@@ -336,8 +336,8 @@
     {
       "id": "V1",
       "name": "Munition: 1 Schuss = 1 🫧 (egal wie viele Blasen), Kill/Elite/Boss geben 🫧, Cap → Gold + „VOLL“, leer = grau + 1 Hinweis, Schwert unbegrenzt",
-      "pass": true,
-      "value": "{\"afterShot\":4,\"bubbles\":3,\"killGain\":2,\"eliteGain\":4,\"capAmmo\":true,\"capGold\":1,\"hudFull\":\"20 · VOLL\",\"emptyNoShot\":true,\"btnEmpty\":true,\"toast\":true,\"toasts\":1,\"swordOk\":true,\"bossGain\":12}"
+      "pass": false,
+      "value": "{\"afterShot\":4,\"bubbles\":3,\"killGain\":2,\"eliteGain\":4,\"capAmmo\":true,\"capGold\":1,\"hudFull\":\"20 · VOLL\",\"emptyNoShot\":true,\"btnEmpty\":true,\"toast\":false,\"toasts\":0,\"swordOk\":true,\"bossGain\":12}"
     },
     {
       "id": "V2",
@@ -373,7 +373,7 @@
       "id": "V8",
       "name": "Bosse: 3 Phasen (66 % / 33 %), je Welt eigene Signatur-Angriffe mit Warnkreisen/-linien, deutlich mehr ❤️",
       "pass": true,
-      "value": "Moosbart ❤️432 1→2→3 [spores:4C vines:3L spores:5C] · Glitzerzahn ❤️749 1→2→3 [crystals:7C prism:4L crystals:7C] · Zuckerschnute ❤️1066 1→2→3 [candy:3C rush:1L candy:4C] · Frostnase ❤️1422 1→2→3 [icicles:3L snowball:2L icicles:3L] · Kellerkönig ❤️2184 1→2→3 [meteors:5C flameCross:4L meteors:5C]"
+      "value": "Moosbart ❤️432 1→2→3 [spores:4C vines:3L spores:5C] · Glitzerzahn ❤️749 1→2→3 [crystals:6C prism:4L crystals:8C] · Zuckerschnute ❤️1066 1→2→3 [candy:3C rush:1L candy:4C] · Frostnase ❤️1422 1→2→3 [icicles:3L snowball:2L icicles:4L] · Kellerkönig ❤️2184 1→2→3 [meteors:5C flameCross:4L meteors:5C]"
     },
     {
       "id": "D5",
@@ -408,14 +408,14 @@
     {
       "id": "A3b",
       "name": "Größter Boss-Kampf (Kellerkönig, Arena 24, Wut-Phase, alle Effekte, volle Handlanger-Zahl) mit CPU-Throttle 4× ≥ 45 FPS",
-      "pass": true,
-      "value": "118 fps (p5 69, Scale 1.6, q0) · Handlanger max 9/9 · Zoom 0.8 · sichtbare Boden-Chunks max 23 (< 28)"
+      "pass": false,
+      "value": "33 fps (p5 13.4, Scale 1.12, q2) · Handlanger max 9/9 · Zoom 0.8 · sichtbare Boden-Chunks max 23 (< 28)"
     },
     {
       "id": "V11",
       "name": "Bug-Regression: Boss lebt → Treppe/20. Portal versiegelt (Draufstellen, Dodge drauf/drüber, Rückstoß: kein Wechsel/Sieg); Sieg → öffnet sichtbar → Betreten = Ebene +1 (E20: Sieg); Heimportal ≥ 4 Kacheln von der Arena",
       "pass": true,
-      "value": "E4: versiegelt true, stehen/dodge/dodge-drüber/rückstoß ✓✓✓✓, offen nach 1.34 s, danach ✓, Heimportal 26.5 Kacheln weg · E2: versiegelt true, stehen/dodge/dodge-drüber/rückstoß ✓✓✓✓, offen nach 1.32 s, danach ✓, Heimportal 32.6 Kacheln weg · E8: versiegelt true, stehen/dodge/dodge-drüber/rückstoß ✓✓✓✓, offen nach 1.3 s, danach ✓, Heimportal 23.5 Kacheln weg · E20: versiegelt true, stehen/dodge/dodge-drüber/rückstoß ✓✓✓✓, offen nach 1.34 s, danach ✓, Heimportal 13.5 Kacheln weg"
+      "value": "E4: versiegelt true, stehen/dodge/dodge-drüber/rückstoß ✓✓✓✓, offen nach 1.37 s, danach ✓, Heimportal 26.5 Kacheln weg · E2: versiegelt true, stehen/dodge/dodge-drüber/rückstoß ✓✓✓✓, offen nach 1.3 s, danach ✓, Heimportal 32.6 Kacheln weg · E8: versiegelt true, stehen/dodge/dodge-drüber/rückstoß ✓✓✓✓, offen nach 1.34 s, danach ✓, Heimportal 23.5 Kacheln weg · E20: versiegelt true, stehen/dodge/dodge-drüber/rückstoß ✓✓✓✓, offen nach 1.34 s, danach ✓, Heimportal 13.5 Kacheln weg"
     },
     {
       "id": "V12",
@@ -427,25 +427,25 @@
       "id": "V13",
       "name": "Mini-Bosse auf Ebene 2/6/10/14/18 (5 verschiedene Namen/Wesen/Angriffe), Hauptbosse auf 4/8/12/16/20, keiner auf ungeraden Ebenen, jeder Signatur-Angriff zeigt Warnungen, Mini klar kleiner + schwächer als Hauptboss, eigene Mini-Boss-Musik",
       "pass": true,
-      "value": "E2 Schlabbo „der Riesen-Moosschleim“ [glibber+platsch] ❤️127 ⚔️1 Höhe 165 ♪boss/3@92 · E6 Funkelflatter „die Kristall-Fledermaus“ [echo+schall] ❤️274 ⚔️2 Höhe 125 ♪boss/3@100 · E10 Lolli-Lutz „der Zuckerpilz-Riese“ [streusel+brause] ❤️447 ⚔️3 Höhe 201 ♪boss/3@106 · E14 Bibber „das Schneegespenst“ [frostatem+blinzel] ❤️633 ⚔️4 Höhe 180 ♪boss/3@88 · E18 Glutpanzer Gustav „der Lava-Käfer“ [lava+horn] ❤️859 ⚔️5 Höhe 155 ♪boss/3@96 | Hauptboss-Höhe ≥ 307 | Angriffe: 2:glibber=6 2:platsch=1 6:echo=5 6:schall=2 10:streusel=9 10:brause=1 14:frostatem=3 14:blinzel=1 18:lava=4 18:horn=1"
+      "value": "E2 Schlabbo „der Riesen-Moosschleim“ [glibber+platsch] ❤️127 ⚔️1 Höhe 165 ♪boss/3@92 · E6 Funkelflatter „die Kristall-Fledermaus“ [echo+schall] ❤️274 ⚔️2 Höhe 125 ♪boss/3@100 · E10 Lolli-Lutz „der Zuckerpilz-Riese“ [streusel+brause] ❤️447 ⚔️3 Höhe 201 ♪boss/3@106 · E14 Bibber „das Schneegespenst“ [frostatem+blinzel] ❤️633 ⚔️4 Höhe 180 ♪boss/3@88 · E18 Glutpanzer Gustav „der Lava-Käfer“ [lava+horn] ❤️859 ⚔️5 Höhe 155 ♪boss/3@96 | Hauptboss-Höhe ≥ 307 | Angriffe: 2:glibber=6 2:platsch=1 6:echo=5 6:schall=4 10:streusel=8 10:brause=7 14:frostatem=3 14:blinzel=1 18:lava=4 18:horn=1"
     },
     {
       "id": "V14",
       "name": "Große Arena je Boss-Ebene: Größe ≥ Tabelle (config.ARENA) und mit der Tiefe steigend (v4: 12), Säulen + Tore + Spawn-Punkte, Tore zu sobald man drin ist, Kamera zoomt heraus (sichtbare Chunks < 28)",
       "pass": true,
-      "value": "E2 14×14 (3 Säulen, 2 Tor-Kacheln, 7 Spawn-Punkte, Zoom 0.803, Chunks 18) · E4 16×16 (4 Säulen, 2 Tor-Kacheln, 6 Spawn-Punkte, Zoom 0.804, Chunks 18) · E6 17×17 (4 Säulen, 2 Tor-Kacheln, 6 Spawn-Punkte, Zoom 0.804, Chunks 23) · E8 18×18 (8 Säulen, 2 Tor-Kacheln, 6 Spawn-Punkte, Zoom 0.804, Chunks 23) · E10 19×19 (8 Säulen, 2 Tor-Kacheln, 6 Spawn-Punkte, Zoom 0.803, Chunks 21) · E12 20×20 (8 Säulen, 2 Tor-Kacheln, 7 Spawn-Punkte, Zoom 0.804, Chunks 20) · E14 21×21 (8 Säulen, 2 Tor-Kacheln, 7 Spawn-Punkte, Zoom 0.803, Chunks 21) · E16 22×22 (8 Säulen, 2 Tor-Kacheln, 7 Spawn-Punkte, Zoom 0.804, Chunks 26) · E18 23×23 (8 Säulen, 2 Tor-Kacheln, 7 Spawn-Punkte, Zoom 0.803, Chunks 23) · E20 24×24 (8 Säulen, 2 Tor-Kacheln, 6 Spawn-Punkte, Zoom 0.809, Chunks 23)"
+      "value": "E2 14×14 (3 Säulen, 2 Tor-Kacheln, 7 Spawn-Punkte, Zoom 0.803, Chunks 18) · E4 16×16 (4 Säulen, 2 Tor-Kacheln, 6 Spawn-Punkte, Zoom 0.805, Chunks 18) · E6 17×17 (4 Säulen, 2 Tor-Kacheln, 6 Spawn-Punkte, Zoom 0.805, Chunks 23) · E8 18×18 (8 Säulen, 2 Tor-Kacheln, 6 Spawn-Punkte, Zoom 0.805, Chunks 23) · E10 19×19 (8 Säulen, 2 Tor-Kacheln, 6 Spawn-Punkte, Zoom 0.805, Chunks 21) · E12 20×20 (8 Säulen, 2 Tor-Kacheln, 7 Spawn-Punkte, Zoom 0.804, Chunks 20) · E14 21×21 (8 Säulen, 2 Tor-Kacheln, 7 Spawn-Punkte, Zoom 0.805, Chunks 21) · E16 22×22 (8 Säulen, 2 Tor-Kacheln, 7 Spawn-Punkte, Zoom 0.808, Chunks 26) · E18 23×23 (8 Säulen, 2 Tor-Kacheln, 7 Spawn-Punkte, Zoom 0.804, Chunks 23) · E20 24×24 (8 Säulen, 2 Tor-Kacheln, 6 Spawn-Punkte, Zoom 0.82, Chunks 15)"
     },
     {
       "id": "V15",
       "name": "Handlanger: spawnen laufend im Kampf (mit 0,8-s-Spawn-Kreis), Deckel nie überschritten (auch bei erzwungenen Wellen), wenig Beute (🫧 +1, ≤ ⅓ XP); Sieg → sofort 0 Handlanger/Spawn-Kreise/Timer, 10 s später immer noch 0, Tore offen",
       "pass": true,
-      "value": "E12: in 10.5 s max 2/7 (erzwungen 7), Spawn-Kreis ✓, Handlanger-Beute 🫧+1 XP×0.31 · vor Sieg 7 → nach Sieg 0+0 (Timer 0), 10 s später max 0, Tore offen true · E2: in 10.6 s max 1/3 (erzwungen 3), Spawn-Kreis ✓, Handlanger-Beute 🫧+1 XP×0.33 · vor Sieg 3 → nach Sieg 0+0 (Timer 0), 10 s später max 0, Tore offen true"
+      "value": "E12: in 10.6 s max 2/7 (erzwungen 7), Spawn-Kreis ✓, Handlanger-Beute 🫧+1 XP×0.31 · vor Sieg 7 → nach Sieg 0+0 (Timer 0), 10 s später max 0, Tore offen true · E2: in 10.7 s max 1/3 (erzwungen 3), Spawn-Kreis ✓, Handlanger-Beute 🫧+1 XP×0.33 · vor Sieg 3 → nach Sieg 0+0 (Timer 0), 10 s später max 0, Tore offen true"
     },
     {
       "id": "V16",
       "name": "Querformat: jede Arena mit herausgezoomter Kamera (Boss + Warnungen im Bild), sichtbare Chunks < 28",
       "pass": true,
-      "value": "E2 Zoom 0.844 Chunks 17 · E4 Zoom 0.844 Chunks 16 · E6 Zoom 0.843 Chunks 22 · E8 Zoom 0.844 Chunks 23 · E10 Zoom 0.844 Chunks 19 · E12 Zoom 0.844 Chunks 18 · E14 Zoom 0.843 Chunks 20 · E16 Zoom 0.844 Chunks 24 · E18 Zoom 0.843 Chunks 21 · E20 Zoom 0.849 Chunks 24"
+      "value": "E2 Zoom 0.846 Chunks 17 · E4 Zoom 0.848 Chunks 16 · E6 Zoom 0.845 Chunks 22 · E8 Zoom 0.846 Chunks 23 · E10 Zoom 0.844 Chunks 19 · E12 Zoom 0.845 Chunks 18 · E14 Zoom 0.845 Chunks 20 · E16 Zoom 0.846 Chunks 24 · E18 Zoom 0.845 Chunks 21 · E20 Zoom 0.858 Chunks 24"
     },
     {
       "id": "V17",

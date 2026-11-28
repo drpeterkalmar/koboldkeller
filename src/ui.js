@@ -1,6 +1,6 @@
 /* ui.js — Menüs, Charakter-Editor, HUD, Toasts, Rucksack (Talente), Ehrenhall, Tutorial, Boss-Karte (MIT) */
 import { G, startGame, attack, bubbles, dodge, potion, special, wearHat, goTown, reviveInTown, finishTut, save, setLook, skillUp, skillReset, skillFull, specialDmg, SPECIAL_STYLE, lookForSave } from "./game.js";
-import { SPECIES, NAMES, randomName, rollLook, lookKey, URLQ, HATS, weaponOf, VERSION, PLAYER, CAP, SKILLS, SKILL_MAX, HAIR_STYLES, ACCESSORIES, PAL, SAVE_V, makeLook, lookSave, levelName, BIOMES, MAGNET, AMMO, MYTHS, MYTH_BY_ID, MYTH_TIERS, mythHint, OMA, VORLAGE, ALBUM, ENEMIES, POOLS, diffOf, biomeOf, MAX_DEPTH, GLANZ_BY_ID, GEHEIM } from "./config.js";
+import { SPECIES, NAMES, randomName, rollLook, lookKey, URLQ, HATS, weaponOf, VERSION, PLAYER, CAP, SKILLS, SKILL_MAX, HAIR_STYLES, ACCESSORIES, PAL, SAVE_V, makeLook, lookSave, levelName, BIOMES, MAGNET, AMMO, MYTHS, MYTH_BY_ID, MYTH_TIERS, mythHint, OMA, VORLAGE, ALBUM, ENEMIES, POOLS, diffOf, biomeOf, MAX_DEPTH, GLANZ_BY_ID, GEHEIM, SPASS } from "./config.js";
 import { portrait, previewRig, enemySprite } from "./art.js";
 import { loadSave, loadHall, loadSettings, saveSettings, sanitize } from "./save.js";
 import { esc, pick, mulberry32 } from "./util.js";
@@ -26,6 +26,8 @@ export function hideScreens() { for (const s of SCREENS) $(s).classList.add("hid
 // ---------- Toasts ----------
 const toasts = [];
 export function toast(msg) {
+  // Spielspaß-Prüfung: während einer großen Einblendung warten Meldungen (sonst liegen sie unlesbar übereinander)
+  if (SPASS.bannerruhe) { const w = (G.cardUntil || 0) - performance.now(); if (w > 0) { setTimeout(() => toast(msg), w + 60); return; } }
   const box = $("toasts");
   const el = document.createElement("div");
   el.className = "toast"; el.textContent = msg;
@@ -43,6 +45,14 @@ export function banner(title, sub, kind = "", lvl = false) {
   b.className = k; void b.offsetWidth; b.className = "show " + k;
   clearTimeout(UI._bn); UI._bn = setTimeout(() => b.className = "hidden", 2700);
   G.cardUntil = performance.now() + 2700;
+  bannerRuhe(2700);
+}
+function bannerRuhe(ms) {
+  if (!SPASS.bannerruhe) return;
+  document.body.classList.add("bannerOn"); clearTimeout(UI._br);
+  UI._br = setTimeout(() => document.body.classList.remove("bannerOn"), ms);
+  for (const el of document.querySelectorAll("#toasts .toast")) el.remove();   // schon sichtbare Meldungen kommen nach der Einblendung wieder
+  const alt = toasts.splice(0); for (const el of alt) if (!el.classList.contains("out")) setTimeout(() => toast(el.textContent), ms + 60);
 }
 /** große Boss-Titelkarte beim Erwachen */
 export function bossIntro(e) {
@@ -53,6 +63,7 @@ export function bossIntro(e) {
   c.className = ""; void c.offsetWidth; c.className = "show" + (e.isKing ? " king" : e.isMini ? " mini" : "");
   clearTimeout(UI._bc); UI._bc = setTimeout(() => c.className = "hidden", 2600);
   G.cardUntil = performance.now() + 2600;
+  bannerRuhe(2600);
 }
 
 // ---------- Blende ----------
@@ -637,6 +648,7 @@ export function initUI(onGesture) {
   $("btnPause").addEventListener("pointerdown", e => { e.preventDefault(); onGesture(); openPause(); });
   $("btnBag").addEventListener("pointerdown", e => { e.preventDefault(); onGesture(); openBag(); });
   $("lvlBadge").addEventListener("pointerdown", e => { e.preventDefault(); onGesture(); openBag("skills"); });
+  if (SPASS.sterntipp) $("skPill").addEventListener("pointerdown", e => { e.preventDefault(); onGesture(); openBag("skills"); });
   const skill = (id, fn, hold) => {
     const el = $(id);
     el.addEventListener("pointerdown", e => { e.preventDefault(); e.stopPropagation(); onGesture(); el.classList.add("down"); if (hold) IN.attackHeld = true; fn(); });

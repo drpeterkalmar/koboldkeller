@@ -1,0 +1,1700 @@
+{
+ "tag": "spass_kampf",
+ "profil": "sw",
+ "throttle": 4,
+ "secs": 6,
+ "reps": 2,
+ "dpr": 2,
+ "ziele": [
+  {
+   "name": "vorher",
+   "port": 8732,
+   "q": ""
+  },
+  {
+   "name": "nachher",
+   "port": 8731,
+   "q": ""
+  }
+ ],
+ "lasten": {
+  "vorher": {
+   "bytes": 1624587,
+   "gz": 1074215,
+   "n": 29,
+   "ext": 0,
+   "art": {
+    "andere": {
+     "n": 3,
+     "bytes": 95798,
+     "gz": 65036
+    },
+    "js": {
+     "n": 25,
+     "bytes": 768372,
+     "gz": 248762
+    },
+    "audio": {
+     "n": 1,
+     "bytes": 760417,
+     "gz": 760417
+    }
+   }
+  },
+  "nachher": {
+   "bytes": 1628186,
+   "gz": 1075639,
+   "n": 29,
+   "ext": 0,
+   "art": {
+    "andere": {
+     "n": 3,
+     "bytes": 96547,
+     "gz": 65328
+    },
+    "js": {
+     "n": 25,
+     "bytes": 771222,
+     "gz": 249894
+    },
+    "audio": {
+     "n": 1,
+     "bytes": 760417,
+     "gz": 760417
+    }
+   }
+  }
+ },
+ "gesamtLast": {
+  "vorher": {
+   "bytes": 1624587,
+   "gz": 1074215,
+   "n": 29,
+   "ext": 0,
+   "art": {
+    "andere": {
+     "n": 3,
+     "bytes": 95798,
+     "gz": 65036
+    },
+    "js": {
+     "n": 25,
+     "bytes": 768372,
+     "gz": 248762
+    },
+    "audio": {
+     "n": 1,
+     "bytes": 760417,
+     "gz": 760417
+    }
+   }
+  },
+  "nachher": {
+   "bytes": 1628186,
+   "gz": 1075639,
+   "n": 29,
+   "ext": 0,
+   "art": {
+    "andere": {
+     "n": 3,
+     "bytes": 96547,
+     "gz": 65328
+    },
+    "js": {
+     "n": 25,
+     "bytes": 771222,
+     "gz": 249894
+    },
+    "audio": {
+     "n": 1,
+     "bytes": 760417,
+     "gz": 760417
+    }
+   }
+  }
+ },
+ "tab": [
+  {
+   "fmt": "hoch",
+   "q": 0,
+   "nm": "kampf",
+   "vorher": {
+    "n": 53,
+    "p50": 201,
+    "p95": 390.3,
+    "max": 430,
+    "js": {
+     "n": 53,
+     "p50": 181,
+     "p95": 326.9,
+     "max": 330.2
+    }
+   },
+   "nachher": {
+    "n": 46,
+    "p50": 247.7,
+    "p95": 398.6,
+    "max": 617,
+    "js": {
+     "n": 46,
+     "p50": 212.6,
+     "p95": 368.1,
+     "max": 746.2
+    }
+   }
+  },
+  {
+   "fmt": "hoch",
+   "q": 0,
+   "nm": "boss",
+   "vorher": {
+    "n": 31,
+    "p50": 326.2,
+    "p95": 838.9,
+    "max": 1173.1,
+    "js": {
+     "n": 31,
+     "p50": 275.1,
+     "p95": 694.8,
+     "max": 1116.2
+    }
+   },
+   "nachher": {
+    "n": 27,
+    "p50": 366.7,
+    "p95": 756.4,
+    "max": 1979.4,
+    "js": {
+     "n": 27,
+     "p50": 315.8,
+     "p95": 630.5,
+     "max": 1599.4
+    }
+   }
+  },
+  {
+   "fmt": "quer",
+   "q": 0,
+   "nm": "kampf",
+   "vorher": {
+    "n": 55,
+    "p50": 171,
+    "p95": 311,
+    "max": 458.9,
+    "js": {
+     "n": 55,
+     "p50": 157.6,
+     "p95": 344.9,
+     "max": 367
+    }
+   },
+   "nachher": {
+    "n": 42,
+    "p50": 268.7,
+    "p95": 501.2,
+    "max": 742.7,
+    "js": {
+     "n": 42,
+     "p50": 250.4,
+     "p95": 375.1,
+     "max": 581.6
+    }
+   }
+  },
+  {
+   "fmt": "quer",
+   "q": 0,
+   "nm": "boss",
+   "vorher": {
+    "n": 54,
+    "p50": 205.6,
+    "p95": 363.6,
+    "max": 404,
+    "js": {
+     "n": 54,
+     "p50": 183.2,
+     "p95": 287.2,
+     "max": 335.4
+    }
+   },
+   "nachher": {
+    "n": 37,
+    "p50": 282.6,
+    "p95": 717.5,
+    "max": 839,
+    "js": {
+     "n": 38,
+     "p50": 269.8,
+     "p95": 522.2,
+     "max": 570.7
+    }
+   }
+  }
+ ],
+ "gate": {
+  "vergleich": "vorher → nachher",
+  "tol": 5,
+  "ok": false,
+  "verletzt": [
+   "quer q0 kampf: 311 → 501.2 ms",
+   "quer q0 boss: 363.6 → 717.5 ms"
+  ],
+  "ladeOk": false
+ },
+ "res": [
+  {
+   "ziel": "vorher",
+   "fmt": "hoch",
+   "rep": 0,
+   "q": 0,
+   "nm": "kampf",
+   "work": {
+    "n": 26,
+    "p50": 188.5,
+    "p95": 266.9,
+    "p99": 326.9,
+    "max": 326.9
+   },
+   "haupt": {
+    "n": 26,
+    "p50": 206.5,
+    "p95": 341.8,
+    "p99": 430,
+    "max": 430
+   },
+   "frame": {
+    "n": 26,
+    "p50": 216.7,
+    "p95": 449.9,
+    "p99": 483.3,
+    "max": 483.3
+   },
+   "fps": 4.4,
+   "kk": {
+    "drawMed": 292.8,
+    "drawP95": 292.8,
+    "workMed": 298.3,
+    "workP95": 298.3,
+    "workMax": 298.3
+   },
+   "rs": 1.6,
+   "parts": 100,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 133,
+    "biome": 3,
+    "masse": {
+     "RS": 1.6,
+     "sw": 659,
+     "sh": 1464,
+     "gw": 330,
+     "gh": 732,
+     "bw": 165,
+     "bh": 366,
+     "ow": 824,
+     "oh": 1830,
+     "skala": 0.8,
+     "VW": 412,
+     "VH": 915
+    },
+    "grade": {
+     "sat": 1.04,
+     "bloom": 0.549,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.288,
+    "vsync": 0,
+    "schritte": 284,
+    "verworfen": 33.58,
+    "zwischen": 137
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 72,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "vorher",
+   "fmt": "hoch",
+   "rep": 0,
+   "q": 0,
+   "nm": "boss",
+   "work": {
+    "n": 21,
+    "p50": 221.6,
+    "p95": 329.6,
+    "p99": 370.6,
+    "max": 370.6
+   },
+   "haupt": {
+    "n": 21,
+    "p50": 244.1,
+    "p95": 452,
+    "p99": 453.1,
+    "max": 453.1
+   },
+   "frame": {
+    "n": 21,
+    "p50": 300,
+    "p95": 433.4,
+    "p99": 566.7,
+    "max": 566.7
+   },
+   "fps": 3.4,
+   "kk": {
+    "drawMed": 273.2,
+    "drawP95": 273.2,
+    "workMed": 301.6,
+    "workP95": 301.6,
+    "workMax": 301.6,
+    "jsUpdate": 0.85,
+    "jsDraw": 271.05
+   },
+   "rs": 1.6,
+   "parts": 42,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 236,
+    "biome": 2,
+    "masse": {
+     "RS": 1.6,
+     "sw": 659,
+     "sh": 1464,
+     "gw": 330,
+     "gh": 732,
+     "bw": 165,
+     "bh": 366,
+     "ow": 824,
+     "oh": 1830,
+     "skala": 0.8,
+     "VW": 412,
+     "VH": 915
+    },
+    "grade": {
+     "sat": 1.05,
+     "bloom": 0.6,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.278,
+    "vsync": 0,
+    "schritte": 499,
+    "verworfen": 53.86,
+    "zwischen": 82
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 106,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "nachher",
+   "fmt": "hoch",
+   "rep": 0,
+   "q": 0,
+   "nm": "kampf",
+   "work": {
+    "n": 23,
+    "p50": 227.2,
+    "p95": 324.8,
+    "p99": 368.1,
+    "max": 368.1
+   },
+   "haupt": {
+    "n": 23,
+    "p50": 273.6,
+    "p95": 382.4,
+    "p99": 455,
+    "max": 455
+   },
+   "frame": {
+    "n": 23,
+    "p50": 316.6,
+    "p95": 416.6,
+    "p99": 416.7,
+    "max": 416.7
+   },
+   "fps": 3.7,
+   "kk": {
+    "drawMed": 0,
+    "drawP95": 0
+   },
+   "rs": 1.6,
+   "parts": 7,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 120,
+    "biome": 3,
+    "masse": {
+     "RS": 1.6,
+     "sw": 659,
+     "sh": 1464,
+     "gw": 330,
+     "gh": 732,
+     "bw": 165,
+     "bh": 366,
+     "ow": 824,
+     "oh": 1830,
+     "skala": 0.8,
+     "VW": 412,
+     "VH": 915
+    },
+    "grade": {
+     "sat": 1.04,
+     "bloom": 0.548,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.29,
+    "vsync": 0,
+    "schritte": 223,
+    "verworfen": 31.73,
+    "zwischen": 59
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 72,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "nachher",
+   "fmt": "hoch",
+   "rep": 0,
+   "q": 0,
+   "nm": "boss",
+   "work": {
+    "n": 11,
+    "p50": 353.2,
+    "p95": 1599.4,
+    "p99": 1599.4,
+    "max": 1599.4
+   },
+   "haupt": {
+    "n": 11,
+    "p50": 376.4,
+    "p95": 1979.4,
+    "p99": 1979.4,
+    "max": 1979.4
+   },
+   "frame": {
+    "n": 11,
+    "p50": 433.3,
+    "p95": 1916.6,
+    "p99": 1916.6,
+    "max": 1916.6
+   },
+   "fps": 1.6,
+   "kk": {
+    "drawMed": 257.5,
+    "drawP95": 283,
+    "workMed": 259.6,
+    "workP95": 284.1,
+    "workMax": 284.1
+   },
+   "rs": 1.6,
+   "parts": 53,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 217,
+    "biome": 2,
+    "masse": {
+     "RS": 1.6,
+     "sw": 659,
+     "sh": 1464,
+     "gw": 330,
+     "gh": 732,
+     "bw": 165,
+     "bh": 366,
+     "ow": 824,
+     "oh": 1830,
+     "skala": 0.8,
+     "VW": 412,
+     "VH": 915
+    },
+    "grade": {
+     "sat": 1.05,
+     "bloom": 0.6,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.264,
+    "vsync": 0,
+    "schritte": 418,
+    "verworfen": 53.27,
+    "zwischen": 96
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 106,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "nachher",
+   "fmt": "hoch",
+   "rep": 1,
+   "q": 0,
+   "nm": "kampf",
+   "work": {
+    "n": 23,
+    "p50": 205.6,
+    "p95": 516,
+    "p99": 746.2,
+    "max": 746.2
+   },
+   "haupt": {
+    "n": 23,
+    "p50": 246,
+    "p95": 398.6,
+    "p99": 617,
+    "max": 617
+   },
+   "frame": {
+    "n": 23,
+    "p50": 249.9,
+    "p95": 483.3,
+    "p99": 933.3,
+    "max": 933.3
+   },
+   "fps": 3.4,
+   "kk": {
+    "drawMed": 0,
+    "drawP95": 0
+   },
+   "rs": 1.6,
+   "parts": 7,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 121,
+    "biome": 3,
+    "masse": {
+     "RS": 1.6,
+     "sw": 659,
+     "sh": 1464,
+     "gw": 330,
+     "gh": 732,
+     "bw": 165,
+     "bh": 366,
+     "ow": 824,
+     "oh": 1830,
+     "skala": 0.8,
+     "VW": 412,
+     "VH": 915
+    },
+    "grade": {
+     "sat": 1.04,
+     "bloom": 0.548,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.298,
+    "vsync": 0,
+    "schritte": 240,
+    "verworfen": 33.28,
+    "zwischen": 59
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 72,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "nachher",
+   "fmt": "hoch",
+   "rep": 1,
+   "q": 0,
+   "nm": "boss",
+   "work": {
+    "n": 16,
+    "p50": 315.8,
+    "p95": 564.4,
+    "p99": 564.4,
+    "max": 564.4
+   },
+   "haupt": {
+    "n": 16,
+    "p50": 352.8,
+    "p95": 648.8,
+    "p99": 648.8,
+    "max": 648.8
+   },
+   "frame": {
+    "n": 16,
+    "p50": 366.7,
+    "p95": 633.3,
+    "p99": 633.3,
+    "max": 633.3
+   },
+   "fps": 2.6,
+   "kk": {
+    "drawMed": 0,
+    "drawP95": 0
+   },
+   "rs": 1.6,
+   "parts": 55,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 220,
+    "biome": 2,
+    "masse": {
+     "RS": 1.6,
+     "sw": 659,
+     "sh": 1464,
+     "gw": 330,
+     "gh": 732,
+     "bw": 165,
+     "bh": 366,
+     "ow": 824,
+     "oh": 1830,
+     "skala": 0.8,
+     "VW": 412,
+     "VH": 915
+    },
+    "grade": {
+     "sat": 1.05,
+     "bloom": 0.6,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.284,
+    "vsync": 0,
+    "schritte": 429,
+    "verworfen": 54.1,
+    "zwischen": 101
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 106,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "vorher",
+   "fmt": "hoch",
+   "rep": 1,
+   "q": 0,
+   "nm": "kampf",
+   "work": {
+    "n": 27,
+    "p50": 173.8,
+    "p95": 328.3,
+    "p99": 330.2,
+    "max": 330.2
+   },
+   "haupt": {
+    "n": 27,
+    "p50": 191.8,
+    "p95": 390.3,
+    "p99": 394.8,
+    "max": 394.8
+   },
+   "frame": {
+    "n": 27,
+    "p50": 233.4,
+    "p95": 500,
+    "p99": 516.6,
+    "max": 516.6
+   },
+   "fps": 4.1,
+   "kk": {
+    "drawMed": 196.4,
+    "drawP95": 287.1,
+    "workMed": 203.5,
+    "workP95": 298,
+    "workMax": 298,
+    "jsUpdate": 4.56,
+    "jsDraw": 209.5
+   },
+   "rs": 1.6,
+   "parts": 102,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 143,
+    "biome": 3,
+    "masse": {
+     "RS": 1.6,
+     "sw": 659,
+     "sh": 1464,
+     "gw": 330,
+     "gh": 732,
+     "bw": 165,
+     "bh": 366,
+     "ow": 824,
+     "oh": 1830,
+     "skala": 0.8,
+     "VW": 412,
+     "VH": 915
+    },
+    "grade": {
+     "sat": 1.04,
+     "bloom": 0.549,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.302,
+    "vsync": 0,
+    "schritte": 246,
+    "verworfen": 30.31,
+    "zwischen": 154
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 72,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "vorher",
+   "fmt": "hoch",
+   "rep": 1,
+   "q": 0,
+   "nm": "boss",
+   "work": {
+    "n": 10,
+    "p50": 538.2,
+    "p95": 1116.2,
+    "p99": 1116.2,
+    "max": 1116.2
+   },
+   "haupt": {
+    "n": 10,
+    "p50": 554.9,
+    "p95": 1173.1,
+    "p99": 1173.1,
+    "max": 1173.1
+   },
+   "frame": {
+    "n": 10,
+    "p50": 599.9,
+    "p95": 1183.3,
+    "p99": 1183.3,
+    "max": 1183.3
+   },
+   "fps": 1.5,
+   "kk": {
+    "drawMed": 531.4,
+    "drawP95": 531.4,
+    "workMed": 531.7,
+    "workP95": 531.7,
+    "workMax": 531.7
+   },
+   "rs": 1.6,
+   "parts": 72,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 217,
+    "biome": 2,
+    "masse": {
+     "RS": 1.6,
+     "sw": 659,
+     "sh": 1464,
+     "gw": 330,
+     "gh": 732,
+     "bw": 165,
+     "bh": 366,
+     "ow": 824,
+     "oh": 1830,
+     "skala": 0.8,
+     "VW": 412,
+     "VH": 915
+    },
+    "grade": {
+     "sat": 1.05,
+     "bloom": 0.6,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.298,
+    "vsync": 0,
+    "schritte": 364,
+    "verworfen": 53.31,
+    "zwischen": 114
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 106,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "vorher",
+   "fmt": "quer",
+   "rep": 0,
+   "q": 0,
+   "nm": "kampf",
+   "work": {
+    "n": 29,
+    "p50": 149.8,
+    "p95": 233.5,
+    "p99": 277,
+    "max": 277
+   },
+   "haupt": {
+    "n": 29,
+    "p50": 163.1,
+    "p95": 279.4,
+    "p99": 311,
+    "max": 311
+   },
+   "frame": {
+    "n": 29,
+    "p50": 216.7,
+    "p95": 383.4,
+    "p99": 433.3,
+    "max": 433.3
+   },
+   "fps": 4.5,
+   "kk": {
+    "drawMed": 216.4,
+    "drawP95": 216.4,
+    "workMed": 232.2,
+    "workP95": 232.2,
+    "workMax": 232.2,
+    "jsUpdate": 5.6,
+    "jsDraw": 209.85
+   },
+   "rs": 1.6,
+   "parts": 24,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 137,
+    "biome": 3,
+    "masse": {
+     "RS": 1.6,
+     "sw": 1464,
+     "sh": 659,
+     "gw": 732,
+     "gh": 330,
+     "bw": 366,
+     "bh": 165,
+     "ow": 1830,
+     "oh": 824,
+     "skala": 0.8,
+     "VW": 915,
+     "VH": 412
+    },
+    "grade": {
+     "sat": 1.04,
+     "bloom": 0.55,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.28,
+    "vsync": 0,
+    "schritte": 242,
+    "verworfen": 37.64,
+    "zwischen": 76
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 72,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "vorher",
+   "fmt": "quer",
+   "rep": 0,
+   "q": 0,
+   "nm": "boss",
+   "work": {
+    "n": 27,
+    "p50": 176.9,
+    "p95": 287.2,
+    "p99": 305.7,
+    "max": 305.7
+   },
+   "haupt": {
+    "n": 27,
+    "p50": 214,
+    "p95": 363.6,
+    "p99": 375.1,
+    "max": 375.1
+   },
+   "frame": {
+    "n": 27,
+    "p50": 216.7,
+    "p95": 383.3,
+    "p99": 400,
+    "max": 400
+   },
+   "fps": 4.3,
+   "kk": {
+    "drawMed": 202,
+    "drawP95": 202,
+    "workMed": 202.8,
+    "workP95": 202.8,
+    "workMax": 202.8,
+    "jsUpdate": 0.25,
+    "jsDraw": 184.75
+   },
+   "rs": 1.6,
+   "parts": 31,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 252,
+    "biome": 2,
+    "masse": {
+     "RS": 1.6,
+     "sw": 1464,
+     "sh": 659,
+     "gw": 732,
+     "gh": 330,
+     "bw": 366,
+     "bh": 165,
+     "ow": 1830,
+     "oh": 824,
+     "skala": 0.8,
+     "VW": 915,
+     "VH": 412
+    },
+    "grade": {
+     "sat": 1.05,
+     "bloom": 0.6,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.268,
+    "vsync": 0,
+    "schritte": 512,
+    "verworfen": 57.26,
+    "zwischen": 75
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 106,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "nachher",
+   "fmt": "quer",
+   "rep": 0,
+   "q": 0,
+   "nm": "kampf",
+   "work": {
+    "n": 21,
+    "p50": 223.2,
+    "p95": 347.2,
+    "p99": 508.7,
+    "max": 508.7
+   },
+   "haupt": {
+    "n": 21,
+    "p50": 244.7,
+    "p95": 497.4,
+    "p99": 694.5,
+    "max": 694.5
+   },
+   "frame": {
+    "n": 21,
+    "p50": 233.2,
+    "p95": 600,
+    "p99": 616.7,
+    "max": 616.7
+   },
+   "fps": 3.5,
+   "kk": {
+    "drawMed": 280,
+    "drawP95": 316.6,
+    "workMed": 280.8,
+    "workP95": 340.7,
+    "workMax": 340.7
+   },
+   "rs": 1.6,
+   "parts": 101,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 114,
+    "biome": 3,
+    "masse": {
+     "RS": 1.6,
+     "sw": 1464,
+     "sh": 659,
+     "gw": 732,
+     "gh": 330,
+     "bw": 366,
+     "bh": 165,
+     "ow": 1830,
+     "oh": 824,
+     "skala": 0.8,
+     "VW": 915,
+     "VH": 412
+    },
+    "grade": {
+     "sat": 1.04,
+     "bloom": 0.549,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.286,
+    "vsync": 0,
+    "schritte": 259,
+    "verworfen": 25.25,
+    "zwischen": 153
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 72,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "nachher",
+   "fmt": "quer",
+   "rep": 0,
+   "q": 0,
+   "nm": "boss",
+   "work": {
+    "n": 16,
+    "p50": 313.9,
+    "p95": 570.7,
+    "p99": 570.7,
+    "max": 570.7
+   },
+   "haupt": {
+    "n": 15,
+    "p50": 345,
+    "p95": 839,
+    "p99": 839,
+    "max": 839
+   },
+   "frame": {
+    "n": 16,
+    "p50": 350,
+    "p95": 733.2,
+    "p99": 733.2,
+    "max": 733.2
+   },
+   "fps": 2.6,
+   "kk": {
+    "drawMed": 359.8,
+    "drawP95": 359.8,
+    "workMed": 407.3,
+    "workP95": 407.3,
+    "workMax": 407.3
+   },
+   "rs": 1.6,
+   "parts": 71,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 204,
+    "biome": 2,
+    "masse": {
+     "RS": 1.6,
+     "sw": 1464,
+     "sh": 659,
+     "gw": 732,
+     "gh": 330,
+     "bw": 366,
+     "bh": 165,
+     "ow": 1830,
+     "oh": 824,
+     "skala": 0.8,
+     "VW": 915,
+     "VH": 412
+    },
+    "grade": {
+     "sat": 1.05,
+     "bloom": 0.6,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.296,
+    "vsync": 0,
+    "schritte": 435,
+    "verworfen": 47.47,
+    "zwischen": 113
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 106,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "nachher",
+   "fmt": "quer",
+   "rep": 1,
+   "q": 0,
+   "nm": "kampf",
+   "work": {
+    "n": 21,
+    "p50": 254,
+    "p95": 375.1,
+    "p99": 581.6,
+    "max": 581.6
+   },
+   "haupt": {
+    "n": 21,
+    "p50": 268.7,
+    "p95": 501.2,
+    "p99": 742.7,
+    "max": 742.7
+   },
+   "frame": {
+    "n": 21,
+    "p50": 266.6,
+    "p95": 400.1,
+    "p99": 583.3,
+    "max": 583.3
+   },
+   "fps": 3.8,
+   "kk": {
+    "drawMed": 0,
+    "drawP95": 0
+   },
+   "rs": 1.6,
+   "parts": 75,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 121,
+    "biome": 3,
+    "masse": {
+     "RS": 1.6,
+     "sw": 1464,
+     "sh": 659,
+     "gw": 732,
+     "gh": 330,
+     "bw": 366,
+     "bh": 165,
+     "ow": 1830,
+     "oh": 824,
+     "skala": 0.8,
+     "VW": 915,
+     "VH": 412
+    },
+    "grade": {
+     "sat": 1.04,
+     "bloom": 0.549,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.278,
+    "vsync": 0,
+    "schritte": 278,
+    "verworfen": 24.59,
+    "zwischen": 128
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 72,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "nachher",
+   "fmt": "quer",
+   "rep": 1,
+   "q": 0,
+   "nm": "boss",
+   "work": {
+    "n": 22,
+    "p50": 207.5,
+    "p95": 354,
+    "p99": 420,
+    "max": 420
+   },
+   "haupt": {
+    "n": 22,
+    "p50": 226.8,
+    "p95": 390.4,
+    "p99": 681.3,
+    "max": 681.3
+   },
+   "frame": {
+    "n": 22,
+    "p50": 316.6,
+    "p95": 466.7,
+    "p99": 666.6,
+    "max": 666.6
+   },
+   "fps": 3.5,
+   "kk": {
+    "drawMed": 0,
+    "drawP95": 0
+   },
+   "rs": 1.6,
+   "parts": 68,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 214,
+    "biome": 2,
+    "masse": {
+     "RS": 1.6,
+     "sw": 1464,
+     "sh": 659,
+     "gw": 732,
+     "gh": 330,
+     "bw": 366,
+     "bh": 165,
+     "ow": 1830,
+     "oh": 824,
+     "skala": 0.8,
+     "VW": 915,
+     "VH": 412
+    },
+    "grade": {
+     "sat": 1.05,
+     "bloom": 0.6,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.308,
+    "vsync": 0,
+    "schritte": 453,
+    "verworfen": 46.15,
+    "zwischen": 111
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 106,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "vorher",
+   "fmt": "quer",
+   "rep": 1,
+   "q": 0,
+   "nm": "kampf",
+   "work": {
+    "n": 26,
+    "p50": 176,
+    "p95": 364.3,
+    "p99": 367,
+    "max": 367
+   },
+   "haupt": {
+    "n": 26,
+    "p50": 186.1,
+    "p95": 444.4,
+    "p99": 458.9,
+    "max": 458.9
+   },
+   "frame": {
+    "n": 26,
+    "p50": 249.9,
+    "p95": 450,
+    "p99": 516.6,
+    "max": 516.6
+   },
+   "fps": 4,
+   "kk": {
+    "drawMed": 218.6,
+    "drawP95": 218.6,
+    "workMed": 222.1,
+    "workP95": 222.1,
+    "workMax": 222.1,
+    "jsUpdate": 1.1,
+    "jsDraw": 184.4
+   },
+   "rs": 1.6,
+   "parts": 91,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 133,
+    "biome": 3,
+    "masse": {
+     "RS": 1.6,
+     "sw": 1464,
+     "sh": 659,
+     "gw": 732,
+     "gh": 330,
+     "bw": 366,
+     "bh": 165,
+     "ow": 1830,
+     "oh": 824,
+     "skala": 0.8,
+     "VW": 915,
+     "VH": 412
+    },
+    "grade": {
+     "sat": 1.04,
+     "bloom": 0.549,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.284,
+    "vsync": 0,
+    "schritte": 258,
+    "verworfen": 39.37,
+    "zwischen": 143
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 72,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  },
+  {
+   "ziel": "vorher",
+   "fmt": "quer",
+   "rep": 1,
+   "q": 0,
+   "nm": "boss",
+   "work": {
+    "n": 27,
+    "p50": 183.2,
+    "p95": 260.4,
+    "p99": 335.4,
+    "max": 335.4
+   },
+   "haupt": {
+    "n": 27,
+    "p50": 202.7,
+    "p95": 294.1,
+    "p99": 404,
+    "max": 404
+   },
+   "frame": {
+    "n": 27,
+    "p50": 233.3,
+    "p95": 416.7,
+    "p99": 800,
+    "max": 800
+   },
+   "fps": 4,
+   "kk": {
+    "drawMed": 212.7,
+    "drawP95": 212.7,
+    "workMed": 218.1,
+    "workP95": 218.1,
+    "workMax": 218.1,
+    "jsUpdate": 2.85,
+    "jsDraw": 186.3
+   },
+   "rs": 1.6,
+   "parts": 36,
+   "post": {
+    "an": true,
+    "ruht": false,
+    "vign": false,
+    "grund": "an",
+    "fehler": null,
+    "bilder": 241,
+    "biome": 2,
+    "masse": {
+     "RS": 1.6,
+     "sw": 1464,
+     "sh": 659,
+     "gw": 732,
+     "gh": 330,
+     "bw": 366,
+     "bh": 165,
+     "ow": 1830,
+     "oh": 824,
+     "skala": 0.8,
+     "VW": 915,
+     "VH": 412
+    },
+    "grade": {
+     "sat": 1.05,
+     "bloom": 0.6,
+     "heat": 0
+    }
+   },
+   "takt": {
+    "an": true,
+    "hz": 60,
+    "alpha": 0.282,
+    "vsync": 0,
+    "schritte": 491,
+    "verworfen": 59.42,
+    "zwischen": 77
+   },
+   "worker": {
+    "an": true,
+    "laeuft": false,
+    "grund": "bereit (startet beim ersten Ebenenwechsel mit Blende)",
+    "fehler": null,
+    "offen": 0,
+    "wichtig": 0,
+    "geliefert": 0,
+    "leer": 0,
+    "verworfen": 0,
+    "sync": 106,
+    "msMittel": 0,
+    "msMax": 0,
+    "blende": false,
+    "felsWorker": false
+   }
+  }
+ ],
+ "fehler": []
+}

@@ -266,6 +266,14 @@ export const VORLAGE = {
 // ---------- v14 E5c: Geheimräume (Vorlage E, kindgerecht): ab Ebene 5 sitzt mit wachsender Chance (bis 50 % auf Ebene 20) eine
 // „Wackelwand“ mit sichtbarem Riss + Glitzer an einem Raum; 2 Schläge öffnen sie, dahinter steht IMMER eine Schatztruhe (mit Upgrade).
 // ?geheim=0 = v13 ----------
+// Spielspaß-Prüfung 28.11.2026 (BERICHT_spielspass-koboldkeller-n1.md): Mechanik-/Lesbarkeits-Reparaturen, je ?name=0 = wie v14.8
+export const SPASS = {
+  sterntipp: _qn("sterntipp", 1) > 0,     // „+N“-Talentpunkte antippbar + ⭐/„+N“ mit ≥ 48 px Tippfläche
+  bannerruhe: _qn("bannerruhe", 1) > 0,   // große Einblendung (LEVEL, BESIEGT, GESCHAFFT, Boss-Karte): Meldungen warten, bis sie weg ist
+  silhouette: _qn("silhouette", 1) > 0,   // Kobold hinter einem Boss bleibt durchscheinend sichtbar
+  losknopf: _qn("losknopf", 1) > 0,       // quer: „Los geht's!“ ohne Scrollen sichtbar (klebt unten im Figuren-Fenster)
+  blitzfrei: _qn("blitzfrei", 1) > 0,     // Qualitäts-Automatik wechselt die Bildgröße vor dem Zeichnen (kein leeres Bild)
+};
 export const GEHEIM = { an: _qn("geheim", 1) > 0, ab: 5, max: 0.5, groesse: [4, 5], schlaege: 2 };
 export const geheimChance = d => d < GEHEIM.ab ? 0 : GEHEIM.max * (d - GEHEIM.ab + 1) / (20 - GEHEIM.ab + 1);
 export const GLANZ = [

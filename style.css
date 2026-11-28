@@ -337,3 +337,11 @@ body.noHap .kkHapSw { display: none; }
 .albN { font-size: 14px; opacity: .75; }
 .albInfo { font-size: 14px; min-height: 2.6em; margin: 4px 2px 8px; text-align: left; }
 .albInfo small { display: block; opacity: .8; margin-top: 2px; }
+
+/* Spielspaß-Prüfung 28.11.2026 (Regler in src/config.js SPASS, ?name=0 = alt) */
+body.sterntipp #skPill { pointer-events: auto; cursor: pointer; position: relative; }
+body.sterntipp #lvlBadge { position: relative; }
+body.sterntipp #lvlBadge::after, body.sterntipp #skPill::after { content: ""; position: absolute; inset: -12px -8px; }   /* Tippfläche ≥ 48 px, unsichtbar */
+body.bannerOn #toasts { opacity: 0; transition: opacity .2s; }
+body.losknopf #createOnly { display: contents; }   /* „Los geht's!“ klebt am Fensterrand (vorher nur in seinem Kasten → quer erst nach Scrollen) */
+@media (orientation: landscape) and (max-height: 520px) { body.losknopf .prevBox { height: 130px; } }   /* Name + 🎲 bleiben über dem Knopf frei */

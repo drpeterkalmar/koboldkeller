@@ -1,5 +1,5 @@
 /* main.js — Boot, Game-Loop, Verdrahtung, Debug-API window.KK (MIT) */
-import { VERSION, SPECIES, PLAYER, MAX_DEPTH, levelName, makeLook, MYTHS, URLQ } from "./config.js";
+import { VERSION, SPECIES, PLAYER, MAX_DEPTH, levelName, makeLook, MYTHS, URLQ, SPASS } from "./config.js";
 import { artCount } from "./art.js";
 import { G, startGame, enterLevel, update, tutUpdate, save, attack, bubbles, dodge, potion, special, killEnt, winGame, makeEnt, makeElite, gainXp, finishTut, recalc, skillUp, skillReset, setLook, magnetOf, unlockMyth, lookForSave } from "./game.js";
 import { R, initRender, resize, setLevel, snapCamera, prewarm, draw, setQuality, toScreen, chunksBereit, workerZustand } from "./render.js";
@@ -36,7 +36,12 @@ const workT = new Float32Array(600); let wi = 0, wn = 0;
 const AUTO_KEY = "koboldkeller2_auto", AUTO_ON = URLQ.get("auto") !== "0";
 const fxBudget = (q) => { FX.budget = q >= 2 ? 0.6 : 1; };
 const AUTO = new Automatik2D({ stufen: R.qScales.length, start: R.q, aktiv: AUTO_ON,
-  setzen: (q) => { setQuality(q); fxBudget(q); try { localStorage.setItem(AUTO_KEY, JSON.stringify({ q, t: Date.now() })); } catch (e) { } } });
+  setzen: (q) => { if (SPASS.blitzfrei) { qWarte = q; return; } stufeSetzen(q); } });
+// Spielspaß-Prüfung: die Automatik entscheidet NACH dem Zeichnen; eine neue Stufe ändert die Leinwand-Größe (= leert sie).
+// Darum erst am Anfang des nächsten Bildes anwenden, sonst bleibt ein Bild schwarz (?blitzfrei=0 = sofort wie bisher).
+let qWarte = -1, qVerschoben = 0;
+function stufeSetzen(q) { setQuality(q); fxBudget(q); try { localStorage.setItem(AUTO_KEY, JSON.stringify({ q, t: Date.now() })); } catch (e) { } }
+for (const k of ["sterntipp", "losknopf"]) document.body.classList.toggle(k, SPASS[k]);
 if (AUTO_ON) {                                              // letzte Stufe dieses Geräts (höchstens 30 Tage alt) als Start
   try { const s = JSON.parse(localStorage.getItem(AUTO_KEY) || "null"); if (s && s.q > 0 && Date.now() - s.t < 30 * 864e5) { setQuality(s.q); fxBudget(R.q); AUTO.festsetzen(R.q); } } catch (e) { }
 }
@@ -153,6 +158,7 @@ function frame(now) {
   requestAnimationFrame(frame);
   const raw = now - last; last = now;
   if (G.hidden) return;
+  if (qWarte >= 0) { const q = qWarte; qWarte = -1; qVerschoben++; stufeSetzen(q); }
   const tA = performance.now();
   if (raw > 0 && raw < 250) perfTrack(raw);
   const rd = Math.min(0.05, Math.max(0, raw / 1000));
@@ -253,7 +259,7 @@ window.KK = {
   rise: () => G.rise ? { ph: G.rise.ph, u: +G.rise.u.toFixed(2), t: +G.rise.t.toFixed(2), dur: G.rise.dur } : null,
   quality: (q) => { if (q !== undefined) { setQuality(q); fxBudget(R.q); AUTO.festsetzen(R.q); } return R.q; },
   /** Technik E1/E2: Automatik-Zustand (Stufe, fps, Arbeitszeit, gedeckelt, Sperre, letzte Wechsel) und Takt */
-  auto: () => AUTO.zustand(),
+  auto: () => ({ ...AUTO.zustand(), verschoben: qVerschoben }),
   /** Technik E3: Endbild-Zustand (an/aus + Grund, Maße, Welt-Farbkorrektur); post(false) schaltet zur Laufzeit auf reines 2D */
   post: (an) => { if (an === false) postAus("KK.post(false)"); return postZustand(); },
   /** Technik E4: Back-Worker (an/aus + Grund, gelieferte/verworfene Chunks, synchron nachgebackene, ms je Chunk im Worker) */

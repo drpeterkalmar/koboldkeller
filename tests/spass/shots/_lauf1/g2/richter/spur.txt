@@ -1,0 +1,419 @@
+Gruppe g2, Seed 7, Regler ''
+Bild #N = Dateiname (Name sagt, wann das Bild entstand; „_1/_2/_3“ = Serie in ~0,3 s Abstand)
+#1 = hoch_001_menue.jpg
+#2 = hoch_002_keller_start_1.jpg
+#3 = hoch_003_keller_start_2.jpg
+#4 = hoch_004_keller_start_3.jpg
+#5 = hoch_005_ebene_1.jpg
+#6 = hoch_006_ebene_2.jpg
+#7 = hoch_007_ebene_3.jpg
+#8 = hoch_008_besiegt_1.jpg
+#9 = hoch_009_besiegt_2.jpg
+#10 = hoch_010_besiegt_3.jpg
+#11 = hoch_011_lauf.jpg
+#12 = hoch_012_besiegt_1.jpg
+#13 = hoch_013_besiegt_2.jpg
+#14 = hoch_014_besiegt_3.jpg
+#15 = hoch_015_lauf.jpg
+#16 = hoch_016_besiegt_1.jpg
+#17 = hoch_017_besiegt_2.jpg
+#18 = hoch_018_besiegt_3.jpg
+#19 = hoch_019_plus_tipp_ohne_wirkung.jpg
+#20 = hoch_020_talente.jpg
+#21 = hoch_021_talente_verteilt.jpg
+#22 = hoch_022_lauf.jpg
+#23 = hoch_023_besiegt_1.jpg
+#24 = hoch_024_besiegt_2.jpg
+#25 = hoch_025_besiegt_3.jpg
+#26 = hoch_026_lauf.jpg
+#27 = hoch_027_lauf.jpg
+#28 = hoch_028_besiegt_1.jpg
+#29 = hoch_029_besiegt_2.jpg
+#30 = hoch_030_besiegt_3.jpg
+#31 = hoch_031_besiegt_1.jpg
+#32 = hoch_032_besiegt_2.jpg
+#33 = hoch_033_besiegt_3.jpg
+#34 = hoch_034_lauf.jpg
+#35 = hoch_035_Ebene_1.jpg
+#36 = hoch_036_Ebene_2.jpg
+#37 = hoch_037_Ebene_3.jpg
+#38 = hoch_038_lauf.jpg
+#39 = hoch_039_besiegt_1.jpg
+#40 = hoch_040_besiegt_2.jpg
+#41 = hoch_041_besiegt_3.jpg
+#42 = hoch_042_lauf.jpg
+#43 = hoch_043_besiegt_1.jpg
+#44 = hoch_044_besiegt_2.jpg
+#45 = hoch_045_besiegt_3.jpg
+#46 = hoch_046_plus_tipp_ohne_wirkung.jpg
+#47 = hoch_047_talente.jpg
+#48 = hoch_048_talente_verteilt.jpg
+#49 = hoch_049_lauf.jpg
+#50 = hoch_050_besiegt_1.jpg
+#51 = hoch_051_besiegt_2.jpg
+#52 = hoch_052_besiegt_3.jpg
+#53 = hoch_053_besiegt_1.jpg
+#54 = hoch_054_besiegt_2.jpg
+#55 = hoch_055_besiegt_3.jpg
+#56 = hoch_056_lauf.jpg
+#57 = hoch_057_spezial_1.jpg
+#58 = hoch_058_spezial_2.jpg
+#59 = hoch_059_spezial_3.jpg
+#60 = hoch_060_besiegt_1.jpg
+#61 = hoch_061_besiegt_2.jpg
+#62 = hoch_062_besiegt_3.jpg
+#63 = hoch_063_lauf.jpg
+#64 = hoch_064_ende_g2_1.jpg
+#65 = hoch_065_ende_g2_2.jpg
+#66 = hoch_066_ende_g2_3.jpg
+#67 = quer_001_menue.jpg
+#68 = quer_002_gescrollt_btnGo.jpg
+#69 = quer_003_keller_start_1.jpg
+#70 = quer_004_keller_start_2.jpg
+#71 = quer_005_keller_start_3.jpg
+#72 = quer_006_ebene_1.jpg
+#73 = quer_007_ebene_2.jpg
+#74 = quer_008_ebene_3.jpg
+#75 = quer_009_besiegt_1.jpg
+#76 = quer_010_besiegt_2.jpg
+#77 = quer_011_besiegt_3.jpg
+#78 = quer_012_lauf.jpg
+#79 = quer_013_besiegt_1.jpg
+#80 = quer_014_besiegt_2.jpg
+#81 = quer_015_besiegt_3.jpg
+#82 = quer_016_besiegt_1.jpg
+#83 = quer_017_besiegt_2.jpg
+#84 = quer_018_besiegt_3.jpg
+#85 = quer_019_plus_tipp_ohne_wirkung.jpg
+#86 = quer_020_talente.jpg
+#87 = quer_021_talente_verteilt.jpg
+#88 = quer_022_lauf.jpg
+#89 = quer_023_lauf.jpg
+#90 = quer_024_lauf.jpg
+#91 = quer_025_lauf.jpg
+#92 = quer_026_Ebene_1.jpg
+#93 = quer_027_Ebene_2.jpg
+#94 = quer_028_Ebene_3.jpg
+#95 = quer_029_ende_g2_1.jpg
+#96 = quer_030_ende_g2_2.jpg
+#97 = quer_031_ende_g2_3.jpg
+
+Spur (Sekunde | Eingabe | Ziel | Zustand: Bildschirm, Ebene, ❤️, Level, Münzen, 🫧, ✨, Gegner, Besiegt, Boss, Treppe, Oma-Text, Fenster, Meldungen):
+== hoch (Abbruch: None, Seitenfehler: 0, Knopfgrößen px: btnNew 328×56, btnGo 336×56, bBub 64×64, bAtk 86×86, skPill 27×15, lvlBadge 42×24, btnBagClose 328×56, bSpec 77×77)
+   3.4 | geladen |  | menu, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrMenu'], Meldungen: []
+   4.6 | Bild #1
+   6.8 | tippe btnNew | Neues Spiel | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   7.7 | tippe btnGo | Los | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   9.4 | Test-Abkürzung: Oma-Einführung übersprungen (G1 prüft sie) |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+   9.6 | tippe Boden (28,436) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  13.2 | tippe Boden (22,443) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  17.6 | tippe Boden (35,444) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  23.2 | Bild #2
+  24.3 | Bild #3
+  24.7 | Bild #4
+  25.2 | Bild #5
+  25.6 | Bild #6
+  26.1 | Bild #7
+  26.5 | tippe Boden (367,533) | Treppe | play, E1, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  30.5 | tippe Boden (358,528) | Gegner slime | play, E1, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  30.9 | tippe Boden (339,516) | Gegner slime | play, E1, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  31.5 | tippe Boden (324,507) | Gegner slime | play, E1, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  32.1 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙0, 🫧14, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  32.7 | tippe Boden (285,484) | Gegner slime | play, E1, ❤️6/6, Lv1, 🪙0, 🫧14, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  33.3 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙0, 🫧14, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  33.9 | tippe bAtk | Gegner nah | play, E1, ❤️6/6, Lv1, 🪙0, 🫧14, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  34.3 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 6, besiegt 1, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack.']
+  34.5 | Ereignisse: besiegt+1
+    35 | Bild #8
+  35.6 | Bild #9
+  35.9 | Bild #10
+  36.2 | Ereignisse: Münzen+5
+  36.6 | tippe Boden (172,584) | Treppe | play, E1, ❤️6/6, Lv1, 🪙5, 🫧16, ✨0, Gegner 6, besiegt 1, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack.', '⚔️ Schärfer! Schaden +1 (jetzt 5)']
+  37.1 | Bild #11
+  42.6 | tippe Boden (124,464) | Treppe | play, E1, ❤️6/6, Lv1, 🪙5, 🫧16, ✨0, Gegner 6, besiegt 1, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  44.6 | tippe Boden (166,537) | Gegner bat | play, E1, ❤️6/6, Lv1, 🪙5, 🫧16, ✨0, Gegner 6, besiegt 1, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  45.2 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙5, 🫧15, ✨0, Gegner 6, besiegt 1, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  45.7 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙5, 🫧15, ✨0, Gegner 6, besiegt 1, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  46.1 | tippe Boden (215,502) | Gegner bat | play, E1, ❤️6/6, Lv1, 🪙5, 🫧15, ✨0, Gegner 6, besiegt 1, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  46.8 | tippe Boden (238,485) | Gegner bat | play, E1, ❤️6/6, Lv1, 🪙5, 🫧15, ✨0, Gegner 6, besiegt 1, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  47.4 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙5, 🫧15, ✨0, Gegner 6, besiegt 1, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+    48 | tippe bAtk | Gegner nah | play, E1, ❤️6/6, Lv1, 🪙5, 🫧15, ✨0, Gegner 6, besiegt 1, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  48.4 | tippe bAtk | Gegner nah | play, E1, ❤️6/6, Lv1, 🪙5, 🫧17, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.']
+  48.7 | Ereignisse: besiegt+1
+  49.4 | Bild #12
+  49.9 | Bild #13
+  50.3 | Bild #14
+  50.6 | Ereignisse: Münzen+3
+  50.9 | tippe Boden (294,580) | Treppe | play, E1, ❤️6/6, Lv1, 🪙8, 🫧17, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.']
+  51.3 | Bild #15
+  52.3 | tippe Boden (278,554) | Gegner slime | play, E1, ❤️6/6, Lv1, 🪙8, 🫧17, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  52.9 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙8, 🫧16, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  53.3 | tippe Boden (208,523) | Gegner slime | play, E1, ❤️6/6, Lv1, 🪙8, 🫧16, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  53.8 | tippe Boden (189,510) | Gegner slime | play, E1, ❤️6/6, Lv1, 🪙8, 🫧16, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  54.2 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙8, 🫧16, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  54.8 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙8, 🫧16, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  55.5 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙9, 🫧15, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  55.7 | Ereignisse: Münzen+1
+  56.1 | tippe bAtk | Gegner nah | play, E1, ❤️7/7, Lv2, 🪙9, 🫧17, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  56.3 | Ereignisse: besiegt+1, LEVEL 2
+    57 | Bild #16
+  57.5 | Bild #17
+    58 | Bild #18
+  58.2 | tippe skPill | Talentpunkt (+N) | play, E1, ❤️7/7, Lv2, 🪙10, 🫧17, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  58.7 | Rucksack NICHT offen nach Tipp auf +N |  | play, E1, ❤️7/7, Lv2, 🪙10, 🫧17, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+    59 | Bild #19
+  59.4 | tippe lvlBadge | Talent über ⭐ | bag, E1, ❤️7/7, Lv2, 🪙11, 🫧17, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: ['scrBag'], Meldungen: []
+  60.5 | Bild #20
+  61.5 | tippe Talent + |  | bag, E1, ❤️7/7, Lv2, 🪙11, 🫧17, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: ['scrBag'], Meldungen: []
+  62.6 | tippe Talent + |  | bag, E1, ❤️7/7, Lv2, 🪙11, 🫧17, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: ['scrBag'], Meldungen: []
+  63.2 | Bild #21
+  63.3 | tippe btnBagClose | Rucksack zu | play, E1, ❤️7/7, Lv2, 🪙11, 🫧17, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  63.8 | Ereignisse: Münzen+2
+  64.1 | tippe bBub | Gegner mittel | play, E1, ❤️7/7, Lv2, 🪙11, 🫧16, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  64.7 | Bild #22
+  70.4 | tippe Boden (289,583) | Treppe | play, E1, ❤️7/7, Lv2, 🪙11, 🫧16, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  75.2 | tippe Boden (346,502) | Gegner slime | play, E1, ❤️7/7, Lv2, 🪙11, 🫧16, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  75.7 | tippe Boden (318,490) | Gegner slime | play, E1, ❤️7/7, Lv2, 🪙11, 🫧16, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  76.3 | tippe bBub | Gegner mittel | play, E1, ❤️7/7, Lv2, 🪙11, 🫧15, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  76.7 | tippe Boden (261,463) | Gegner slime | play, E1, ❤️7/7, Lv2, 🪙11, 🫧15, ✨0, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+    77 | Ereignisse: besiegt+1
+  77.4 | Bild #23
+  77.8 | Bild #24
+  78.3 | Bild #25
+  78.9 | tippe Boden (163,531) | Treppe | play, E1, ❤️7/7, Lv2, 🪙13, 🫧17, ✨0, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  79.2 | Bild #26
+  79.4 | Ereignisse: Münzen+2
+  79.7 | Ereignisse: Münzen+1
+  81.7 | Ereignisse: Münzen+1
+  82.4 | Ereignisse: Münzen+1
+  83.5 | tippe Boden (147,458) | Treppe | play, E1, ❤️7/7, Lv2, 🪙16, 🫧17, ✨0, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  85.9 | tippe Boden (159,457) | Treppe | play, E1, ❤️7/7, Lv2, 🪙16, 🫧17, ✨0, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  87.6 | tippe Boden (126,461) | Treppe | play, E1, ❤️7/7, Lv2, 🪙16, 🫧17, ✨0, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['✨ Glitzerstein! Blasen-Schaden +1']
+  90.3 | tippe bBub | Gegner mittel | play, E1, ❤️7/7, Lv2, 🪙16, 🫧16, ✨0, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  90.6 | Ereignisse: Münzen+2
+  91.6 | tippe bBub | Gegner mittel | play, E1, ❤️7/7, Lv2, 🪙18, 🫧15, ✨0, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  92.3 | tippe bBub | Gegner mittel | play, E1, ❤️7/7, Lv2, 🪙18, 🫧15, ✨0, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  92.8 | Bild #27
+  93.1 | Ereignisse: besiegt+1
+  93.4 | Bild #28
+  93.9 | Bild #29
+  94.6 | Bild #30
+  95.2 | tippe bBub | Gegner mittel | play, E1, ❤️7/7, Lv2, 🪙19, 🫧16, ✨0, Gegner 2, besiegt 5, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  95.5 | Ereignisse: Münzen+1
+  95.6 | tippe bBub | Gegner mittel | play, E1, ❤️7/7, Lv2, 🪙19, 🫧16, ✨0, Gegner 2, besiegt 5, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  96.2 | tippe Boden (170,488) | Gegner slime | play, E1, ❤️7/7, Lv2, 🪙19, 🫧18, ✨0, Gegner 1, besiegt 6, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  96.4 | Ereignisse: besiegt+1
+  96.7 | Bild #31
+  97.2 | Bild #32
+  97.4 | Bild #33
+  97.6 | Ereignisse: Münzen+3
+  98.4 | tippe Boden (32,360) | Treppe | play, E1, ❤️7/7, Lv2, 🪙22, 🫧18, ✨0, Gegner 1, besiegt 6, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+ 102.6 | tippe Boden (26,360) | Treppe | play, E1, ❤️7/7, Lv2, 🪙22, 🫧18, ✨0, Gegner 1, besiegt 6, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+ 105.6 | Bild #34
+ 107.2 | Ereignisse: Münzen+1
+ 107.4 | tippe Boden (145,406) | Treppe | play, E1, ❤️7/7, Lv2, 🪙23, 🫧18, ✨0.333, Gegner 1, besiegt 6, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+   109 | Ereignisse: Ebene 2
+ 110.3 | Bild #35
+   111 | Bild #36
+ 111.5 | Bild #37
+ 111.9 | tippe Boden (27,346) | Boss-Arena | play, E2, ❤️7/7, Lv2, 🪙23, 🫧18, ✨0.333, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+   117 | tippe Boden (21,343) | Boss-Arena | play, E2, ❤️7/7, Lv2, 🪙23, 🫧18, ✨0.333, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 118.4 | Bild #38
+ 121.6 | Ereignisse: Münzen+1
+   122 | tippe bBub | Gegner mittel | play, E2, ❤️7/7, Lv2, 🪙24, 🫧17, ✨0.333, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 122.4 | tippe bBub | Gegner mittel | play, E2, ❤️7/7, Lv2, 🪙24, 🫧17, ✨0.667, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 122.8 | tippe bBub | Gegner mittel | play, E2, ❤️7/7, Lv2, 🪙24, 🫧17, ✨0.667, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 123.3 | tippe Boden (28,316) | Boss-Arena | play, E2, ❤️7/7, Lv2, 🪙24, 🫧17, ✨0.667, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 123.7 | tippe bBub | Gegner mittel | play, E2, ❤️7/7, Lv2, 🪙24, 🫧17, ✨0.667, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 124.2 | tippe bBub | Gegner mittel | play, E2, ❤️7/7, Lv2, 🪙24, 🫧16, ✨0.667, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 124.8 | tippe Boden (62,400) | Gegner slime | play, E2, ❤️7/7, Lv2, 🪙24, 🫧16, ✨0.667, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 125.3 | tippe bBub | Gegner mittel | play, E2, ❤️7/7, Lv2, 🪙24, 🫧16, ✨0.667, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 125.7 | tippe bBub | Gegner mittel | play, E2, ❤️7/7, Lv2, 🪙24, 🫧16, ✨0.667, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 126.2 | tippe bAtk | Gegner nah | play, E2, ❤️7/7, Lv2, 🪙24, 🫧18, ✨0.667, Gegner 7, besiegt 7, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 126.4 | Ereignisse: besiegt+1
+ 126.9 | Bild #39
+ 127.4 | Bild #40
+ 127.9 | Bild #41
+ 128.2 | tippe Boden (28,316) | Boss-Arena | play, E2, ❤️7/7, Lv2, 🪙26, 🫧18, ✨0.667, Gegner 7, besiegt 7, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 128.4 | Ereignisse: Münzen+2
+ 131.1 | Bild #42
+ 131.8 | tippe Boden (26,370) | Gegner slime | play, E2, ❤️7/7, Lv2, 🪙26, 🫧18, ✨0.667, Gegner 7, besiegt 7, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 132.4 | tippe Boden (43,379) | Gegner slime | play, E2, ❤️7/7, Lv2, 🪙26, 🫧18, ✨0.667, Gegner 7, besiegt 7, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+   133 | tippe Boden (65,390) | Gegner slime | play, E2, ❤️7/7, Lv2, 🪙26, 🫧18, ✨0.667, Gegner 7, besiegt 7, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 133.6 | tippe bBub | Gegner mittel | play, E2, ❤️7/7, Lv2, 🪙26, 🫧17, ✨0.667, Gegner 7, besiegt 7, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+   134 | tippe Boden (108,412) | Gegner slime | play, E2, ❤️7/7, Lv2, 🪙26, 🫧17, ✨0.667, Gegner 7, besiegt 7, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 134.5 | tippe bAtk | Gegner nah | play, E2, ❤️7/7, Lv2, 🪙26, 🫧17, ✨0.667, Gegner 7, besiegt 7, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 134.9 | tippe bBub | Gegner mittel | play, E2, ❤️7/7, Lv2, 🪙26, 🫧17, ✨0.667, Gegner 7, besiegt 7, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 135.2 | Ereignisse: besiegt+1, LEVEL 3
+ 135.8 | Bild #43
+ 136.6 | Bild #44
+ 137.2 | Bild #45
+ 137.7 | tippe skPill | Talentpunkt (+N) | play, E2, ❤️8/8, Lv3, 🪙27, 🫧19, ✨0.667, Gegner 6, besiegt 8, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase']
+ 138.2 | Rucksack NICHT offen nach Tipp auf +N |  | play, E2, ❤️8/8, Lv3, 🪙27, 🫧19, ✨0.667, Gegner 6, besiegt 8, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase']
+ 138.7 | Bild #46
+   139 | tippe lvlBadge | Talent über ⭐ | bag, E2, ❤️8/8, Lv3, 🪙28, 🫧19, ✨0.667, Gegner 6, besiegt 8, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: []
+   140 | Bild #47
+ 140.8 | tippe Talent + |  | bag, E2, ❤️8/8, Lv3, 🪙28, 🫧19, ✨0.667, Gegner 6, besiegt 8, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: []
+ 141.9 | tippe Talent + |  | bag, E2, ❤️8/8, Lv3, 🪙28, 🫧19, ✨0.667, Gegner 6, besiegt 8, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: []
+ 142.8 | Bild #48
+ 143.1 | tippe btnBagClose | Rucksack zu | play, E2, ❤️8/8, Lv3, 🪙28, 🫧19, ✨0.667, Gegner 6, besiegt 8, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 143.7 | Ereignisse: Münzen+2
+ 144.1 | Bild #49
+ 144.8 | tippe Boden (166,537) | Boss-Arena | play, E2, ❤️8/8, Lv3, 🪙28, 🫧19, ✨0.667, Gegner 6, besiegt 8, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 147.1 | tippe bBub | Gegner mittel | play, E2, ❤️8/8, Lv3, 🪙28, 🫧18, ✨0.667, Gegner 6, besiegt 8, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 147.7 | tippe bBub | Gegner mittel | play, E2, ❤️8/8, Lv3, 🪙28, 🫧18, ✨0.667, Gegner 6, besiegt 8, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 148.2 | tippe Boden (178,477) | Gegner bat | play, E2, ❤️8/8, Lv3, 🪙28, 🫧18, ✨0.667, Gegner 6, besiegt 8, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 148.6 | tippe bAtk | Gegner nah | play, E2, ❤️8/8, Lv3, 🪙28, 🫧18, ✨0.667, Gegner 6, besiegt 8, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 148.9 | Ereignisse: besiegt+1
+ 149.2 | Bild #50
+ 149.8 | Bild #51
+ 150.3 | Bild #52
+ 150.5 | Ereignisse: Münzen+1
+   151 | tippe Boden (167,476) | Boss-Arena | play, E2, ❤️8/8, Lv3, 🪙29, 🫧20, ✨0.667, Gegner 5, besiegt 9, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 151.6 | tippe bBub | Gegner mittel | play, E2, ❤️8/8, Lv3, 🪙29, 🫧19, ✨0.667, Gegner 5, besiegt 9, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 152.5 | tippe Boden (60,457) | Gegner slime | play, E2, ❤️8/8, Lv3, 🪙29, 🫧19, ✨0.667, Gegner 5, besiegt 9, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 152.9 | tippe Boden (71,446) | Gegner slime | play, E2, ❤️8/8, Lv3, 🪙29, 🫧19, ✨0.667, Gegner 5, besiegt 9, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 153.3 | tippe Boden (91,438) | Gegner slime | play, E2, ❤️8/8, Lv3, 🪙29, 🫧19, ✨0.667, Gegner 5, besiegt 9, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 153.8 | tippe bAtk | Gegner nah | play, E2, ❤️8/8, Lv3, 🪙29, 🫧19, ✨0.667, Gegner 5, besiegt 9, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+   154 | Ereignisse: besiegt+2, Münzen+1
+ 154.4 | Bild #53
+ 154.8 | Bild #54
+ 155.4 | Bild #55
+ 155.6 | tippe Boden (142,463) | Boss-Arena | play, E2, ❤️8/8, Lv3, 🪙31, 🫧20, ✨0.667, Gegner 3, besiegt 11, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.', '🧪 Trank eingesackt! (4/5)']
+ 155.9 | Ereignisse: Münzen+1
+ 156.1 | Ereignisse: Münzen+1
+ 156.4 | Ereignisse: Münzen+2
+ 157.2 | Bild #56
+ 157.8 | tippe Boden (148,459) | Boss-Arena | play, E2, ❤️8/8, Lv3, 🪙34, 🫧20, ✨0.667, Gegner 3, besiegt 11, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['🧪 Trank eingesackt! (4/5)']
+ 158.5 | Ereignisse: Münzen+1
+ 158.7 | Ereignisse: Münzen+1
+ 159.5 | tippe Boden (145,460) | Boss-Arena | play, E2, ❤️8/8, Lv3, 🪙36, 🫧20, ✨0.667, Gegner 3, besiegt 11, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!']
+   160 | Ereignisse: Münzen+2
+ 160.2 | Ereignisse: Münzen+3
+ 160.5 | Ereignisse: Münzen+1
+ 160.7 | Ereignisse: Münzen+1
+ 161.2 | Ereignisse: Münzen+1
+ 161.3 | tippe Boden (146,460) | Boss-Arena | play, E2, ❤️8/8, Lv3, 🪙44, 🫧20, ✨1, Gegner 3, besiegt 11, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['✨ Spezialangriff bereit! Drück den ✨-Knopf!', '⚔️ Schärfer! Schaden +1 (jetzt 8)', '🧪 Trank eingesackt! (5/5)']
+ 162.9 | tippe Boden (148,459) | Boss-Arena | play, E2, ❤️8/8, Lv3, 🪙44, 🫧20, ✨1, Gegner 3, besiegt 11, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['✨ Spezialangriff bereit! Drück den ✨-Knopf!', '⚔️ Schärfer! Schaden +1 (jetzt 8)', '🧪 Trank eingesackt! (5/5)']
+ 164.3 | tippe bBub | Gegner mittel | play, E2, ❤️8/8, Lv3, 🪙44, 🫧19, ✨1, Gegner 3, besiegt 11, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 164.5 | tippe bBub | Gegner mittel | play, E2, ❤️8/8, Lv3, 🪙44, 🫧19, ✨1, Gegner 3, besiegt 11, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+   165 | tippe bBub | Gegner mittel | play, E2, ❤️8/8, Lv3, 🪙44, 🫧19, ✨1, Gegner 3, besiegt 11, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 165.7 | tippe bSpec | Spezial | play, E2, ❤️8/8, Lv3, 🪙44, 🫧20, ✨0, Gegner 2, besiegt 12, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 166.3 | Bild #57
+   167 | Bild #58
+ 167.7 | Bild #59
+ 167.9 | Ereignisse: besiegt+1
+ 168.5 | Bild #60
+ 168.9 | Bild #61
+ 169.9 | Bild #62
+ 170.4 | tippe Boden (133,459) | Boss-Arena | play, E2, ❤️8/8, Lv3, 🪙45, 🫧20, ✨0, Gegner 2, besiegt 12, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 170.7 | Ereignisse: Münzen+1
+ 171.8 | Bild #63
+   172 | Ereignisse: Münzen+1
+ 172.4 | tippe Boden (163,461) | Boss-Arena | play, E2, ❤️8/8, Lv3, 🪙46, 🫧20, ✨0, Gegner 2, besiegt 12, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 172.8 | Ereignisse: Münzen+1
+ 174.3 | tippe Boden (158,460) | Boss-Arena | play, E2, ❤️8/8, Lv3, 🪙47, 🫧20, ✨0, Gegner 2, besiegt 12, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 174.5 | Ereignisse: Münzen+1
+ 175.3 | Bild #64
+ 175.9 | Bild #65
+ 176.9 | Bild #66
+ 176.9 | Ende G2 |  | play, E2, ❤️8/8, Lv3, 🪙49, 🫧20, ✨0, Gegner 2, besiegt 12, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+== quer (Abbruch: None, Seitenfehler: 0, Knopfgrößen px: btnNew 382×56, btnGo 780×56, bBub 64×64, bAtk 86×86, skPill 27×15, lvlBadge 42×24, btnBagClose 382×56)
+   2.9 | geladen |  | menu, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrMenu'], Meldungen: []
+   3.8 | Bild #67
+   4.7 | tippe btnNew | Neues Spiel | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   5.8 | gewischt (gescrollt) bis btnGo sichtbar | Los | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   6.5 | Bild #68
+   6.8 | tippe btnGo | Los | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   8.5 | Test-Abkürzung: Oma-Einführung übersprungen (G1 prüft sie) |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+     9 | tippe Boden (367,241) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  10.1 | tippe Boden (369,241) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  12.2 | tippe Boden (364,241) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  14.2 | tippe Boden (366,241) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  15.5 | tippe Boden (361,246) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  17.6 | tippe Boden (362,245) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  20.2 | tippe Boden (381,244) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+    22 | Bild #69
+  22.9 | Bild #70
+  23.7 | Bild #71
+  24.4 | Bild #72
+  25.1 | Bild #73
+  25.5 | Bild #74
+  25.8 | tippe Boden (748,96) | Treppe | play, E1, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  31.5 | tippe Boden (628,194) | Gegner slime | play, E1, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🍄 Sammle Glitzerpilze, bis die Spezial-Leiste voll ist!']
+  31.9 | tippe Boden (603,204) | Gegner slime | play, E1, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🍄 Sammle Glitzerpilze, bis die Spezial-Leiste voll ist!']
+  32.5 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙0, 🫧14, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🍄 Sammle Glitzerpilze, bis die Spezial-Leiste voll ist!']
+    33 | tippe Boden (551,225) | Gegner slime | play, E1, ❤️6/6, Lv1, 🪙0, 🫧14, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🍄 Sammle Glitzerpilze, bis die Spezial-Leiste voll ist!']
+  33.5 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙0, 🫧14, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🍄 Sammle Glitzerpilze, bis die Spezial-Leiste voll ist!']
+    34 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙0, 🫧14, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🍄 Sammle Glitzerpilze, bis die Spezial-Leiste voll ist!']
+  34.5 | tippe bAtk | Gegner nah | play, E1, ❤️6/6, Lv1, 🪙0, 🫧14, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🍄 Sammle Glitzerpilze, bis die Spezial-Leiste voll ist!']
+    35 | tippe bAtk | Gegner nah | play, E1, ❤️6/6, Lv1, 🪙0, 🫧14, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  35.4 | tippe bAtk | Gegner nah | play, E1, ❤️6/6, Lv1, 🪙0, 🫧14, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  35.9 | tippe bAtk | Gegner nah | play, E1, ❤️6/6, Lv1, 🪙0, 🫧14, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  36.1 | Ereignisse: besiegt+2
+  36.6 | Bild #75
+  37.1 | Bild #76
+  37.5 | Bild #77
+  37.6 | tippe Boden (634,266) | Treppe | play, E1, ❤️6/6, Lv1, 🪙3, 🫧18, ✨0.333, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack.']
+  38.1 | Bild #78
+  38.3 | Ereignisse: Münzen+4
+  39.1 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙4, 🫧17, ✨0.333, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack.', '⚔️ Schärfer! Schaden +1 (jetzt 5)']
+  39.6 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙4, 🫧17, ✨0.333, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⚔️ Schärfer! Schaden +1 (jetzt 5)']
+  41.2 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙4, 🫧16, ✨0.333, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⚔️ Schärfer! Schaden +1 (jetzt 5)']
+  41.5 | tippe bAtk | Gegner nah | play, E1, ❤️6/6, Lv1, 🪙4, 🫧18, ✨0.333, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⚔️ Schärfer! Schaden +1 (jetzt 5)', '📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+  41.7 | Ereignisse: besiegt+1
+  42.4 | Bild #79
+    43 | Bild #80
+  43.6 | Bild #81
+    44 | tippe Boden (452,264) | Treppe | play, E1, ❤️6/6, Lv1, 🪙8, 🫧18, ✨0.333, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+  44.3 | Ereignisse: Münzen+4
+  44.5 | Ereignisse: Münzen+1
+  44.7 | tippe Boden (491,263) | Gegner slime | play, E1, ❤️6/6, Lv1, 🪙9, 🫧18, ✨0.333, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+    45 | tippe bAtk | Gegner nah | play, E1, ❤️7/7, Lv2, 🪙9, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  45.3 | Ereignisse: besiegt+1, LEVEL 2
+  45.8 | Bild #82
+  46.5 | Bild #83
+  47.1 | Bild #84
+  47.3 | tippe skPill | Talentpunkt (+N) | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  47.8 | Rucksack NICHT offen nach Tipp auf +N |  | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  48.3 | Bild #85
+  48.6 | tippe lvlBadge | Talent über ⭐ | bag, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: ['scrBag'], Meldungen: []
+  49.7 | Bild #86
+  49.9 | tippe Talent + |  | bag, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: ['scrBag'], Meldungen: []
+  50.6 | tippe Talent + |  | bag, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: ['scrBag'], Meldungen: []
+  51.4 | Bild #87
+  51.5 | tippe btnBagClose | Rucksack zu | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+    52 | Ereignisse: Münzen+1
+  52.5 | Bild #88
+    58 | tippe Boden (473,264) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  59.3 | tippe Boden (476,265) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  61.2 | tippe Boden (472,263) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  63.2 | tippe Boden (478,266) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  65.1 | Bild #89
+  65.8 | tippe Boden (478,266) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  67.9 | tippe Boden (397,265) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  69.7 | tippe Boden (420,265) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  71.4 | tippe Boden (408,263) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  73.8 | tippe Boden (376,264) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  76.4 | tippe Boden (391,264) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  77.6 | Bild #90
+  78.7 | tippe Boden (404,264) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  80.9 | tippe Boden (463,266) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.333, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  83.6 | tippe Boden (418,266) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.667, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+    86 | tippe Boden (359,265) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.667, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+    89 | tippe Boden (362,269) | Treppe | play, E1, ❤️7/7, Lv2, 🪙10, 🫧20, ✨0.667, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+    90 | Bild #91
+  91.8 | Ereignisse: Münzen+1
+  91.9 | tippe Boden (365,268) | Treppe | play, E1, ❤️7/7, Lv2, 🪙11, 🫧20, ✨0.667, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  93.1 | Ereignisse: Münzen+1
+    95 | tippe Boden (363,269) | Treppe | play, E1, ❤️7/7, Lv2, 🪙12, 🫧20, ✨0.667, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  97.4 | tippe bBub | Gegner mittel | play, E1, ❤️7/7, Lv2, 🪙12, 🫧19, ✨0.667, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  98.1 | Ereignisse: Ebene 2
+  98.8 | Bild #92
+  99.5 | Bild #93
+  99.9 | Bild #94
+ 100.3 | tippe Boden (540,100) | Boss-Arena | play, E2, ❤️7/7, Lv2, 🪙12, 🫧19, ✨0.667, Gegner 8, besiegt 4, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 101.1 | Bild #95
+ 101.7 | Bild #96
+ 102.3 | Bild #97
+ 102.3 | Ende G2 |  | play, E2, ❤️7/7, Lv2, 🪙12, 🫧19, ✨0.667, Gegner 8, besiegt 4, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
