@@ -1,7 +1,7 @@
 /* render.js — Iso-Renderer: Kamera, Boden-Chunks, Tiefensortierung, Licht, Glow (MIT) */
 import * as A from "./art.js";
 import { FX } from "./fx.js";
-import { BIOMES, weaponOf, HATS, PLAYER, WALLTRAP, levelName, MYTH_BY_ID, MYTH_FX, URLQ, SPASS } from "./config.js";
+import { BIOMES, weaponOf, HATS, PLAYER, WALLTRAP, levelName, MYTH_BY_ID, MYTH_FX, URLQ, SPASS, IDEE } from "./config.js";
 import { clamp, TAU, rgba, mixHex, shade, mulberry32 } from "./util.js";
 import * as D from "./deko.js";
 import * as SMK from "./schmuck.js";
@@ -656,7 +656,7 @@ export function draw(G, dt) {
   if (SPASS.silhouette && G.boss && G.ents.includes(G.boss) && G.boss.x + G.boss.y > pd + 0.01) {
     const b = G.boss, sc = (b.scale || 1) * Z, [bx, by] = toScreen(b.x, b.y), [px, py] = toScreen(p.x, p.y);
     if (Math.abs(px - bx) < 70 * sc && py < by + 12 * Z && py > by - 190 * sc) {
-      const o = p.rig, a0 = o.alpha; o.alpha = 0.55; drawRig(ctx, px, py - p.z * Z, o); o.alpha = a0; R.silhouette = (R.silhouette || 0) + 1;
+      const o = p.rig, a0 = o.alpha; o.alpha = IDEE.vorn ? 0.85 : 0.55; drawRig(ctx, px, py - p.z * Z, o); o.alpha = a0; R.silhouette = (R.silhouette || 0) + 1;
     }
   }
   // Warnkreis-Rand über den Figuren (bleibt auch hinter Bossen sichtbar)

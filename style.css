@@ -117,6 +117,7 @@ body.bossOn #mapName { visibility: hidden; }
 /* Spielspaß n2 (?blende=0 = schwarz): Blende mit Ebenen-Name + Weltfarbe */
 #fadeInfo { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5em; text-align: center; padding: 0 8vw; opacity: 0; }
 #fade.info #fadeInfo { opacity: 1; }
+#fade:not(.on) #fadeInfo { opacity: 0; transition: opacity .06s; }   /* beim Aufgehen sofort weg — sonst liegt der Name kurz über dem Ebenen-Banner */
 #fade.info #fadeInfo b { animation: fadeNameIn .5s ease-out both; }
 #fadeName { font-weight: 900; font-size: clamp(22px, 6.2vmin, 44px); line-height: 1.1; color: #fff6d8; text-shadow: 0 3px 0 rgba(0,0,0,.45), 0 0 18px var(--fadeGlow, #ffd27a); letter-spacing: .02em; }
 #fadeSub { font-weight: 700; font-size: clamp(13px, 3.4vmin, 20px); color: rgba(255,255,255,.82); }
@@ -414,4 +415,6 @@ body.schmuck #banner.show .bT::before { content: ""; position: absolute; left: 5
   body.querfenster #skillBox { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; }
   body.querfenster #skillBox > :not(.skRow) { grid-column: 1 / -1; }
   body.querfenster #skillBox h2.sub { margin: 2px 0 0; }
+  body.meldungen #toasts { width: min(44vw, 400px); }
+  body.meldungen .toast { font-size: 13px; padding: 5px 12px; }
 }

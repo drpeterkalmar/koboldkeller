@@ -61,6 +61,13 @@ for (const fmt of ["hoch", "quer"]) {
   const s = await page.evaluate(() => ({ body: document.body.classList.contains("schmuck") }));
   ok(fmt + " Schmuck an (body.schmuck)", s.body);
   await page.screenshot({ path: `${DIR}levelup_${fmt}.jpg`, type: "jpeg", quality: 80 });
+  // --- Meldungs-Ruhe: höchstens 2 (quer 1) gleichzeitig, der Rest kommt der Reihe nach ---
+  await sleep(3200);
+  const mx = fmt === "quer" ? 1 : 2;
+  const n0 = await page.evaluate(async () => { const UI = await import("./src/ui.js?v=" + document.querySelector('script[type=importmap]').textContent.match(/ui\.js\?v=([\d.]+)/)[1]); UI.clearToasts(); document.getElementById("toasts").replaceChildren(); for (let i = 1; i <= 4; i++) UI.toast("Test-Meldung " + i); return document.querySelectorAll("#toasts .toast").length; });
+  let n1 = "";
+  for (let i = 0; i < 1; i++) { await sleep(100); n1 = await page.evaluate(() => [...document.querySelectorAll("#toasts .toast")].map(e => e.textContent).join("|")); }
+  ok(fmt + " Meldungen: höchstens " + mx + " gleichzeitig, die neueste ist zu sehen", n0 <= mx && /Test-Meldung 4/.test(n1), n0 + " sichtbar: " + n1);
   ok(fmt + " 0 Seitenfehler (neu)", err.length === 0, err.slice(0, 2).join(" | "));
   await ctx.close();
   // --- alle Regler aus = alt ---

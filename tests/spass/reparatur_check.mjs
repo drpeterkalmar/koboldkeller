@@ -15,7 +15,7 @@ async function seite(q, vp = { width: 390, height: 844 }) {
   return { ctx, page, errs };
 }
 for (const alt of [false, true]) {
-  const Q = alt ? "sterntipp=0&bannerruhe=0&silhouette=0&losknopf=0&blitzfrei=0" : "";
+  const Q = alt ? "sterntipp=0&bannerruhe=0&silhouette=0&losknopf=0&blitzfrei=0" + "&abzweig=0&moosbart=0&blende=0&querfenster=0&meldungen=0&koboldvorn=0&schmuck=0" : "";   // n2: auch die neuen Regler aus = v14.8
   const tag = alt ? "alt" : "neu";
   // R1 + R2 + R3 + R5 (hoch)
   { const { ctx, page, errs } = await seite(Q);
@@ -29,7 +29,7 @@ for (const alt of [false, true]) {
     ok(alt ? hit !== true : hit === true, `${tag} R1 Tipp 10 px unter ⭐ trifft den Knopf (Tippfläche ≥ 48 px): ${hit}`);
     await page.evaluate(() => document.getElementById("btnBagClose").click()); await page.waitForTimeout(400);
     // R2: Einblendung + Meldung gleichzeitig
-    const r2 = await page.evaluate(async () => { const m = await import("./src/ui.js"); m.banner("LEVEL 9!", "", "", true); m.toast("Testmeldung"); const a = document.querySelectorAll("#toasts .toast").length; const sichtbarA = getComputedStyle(document.getElementById("toasts")).opacity; await new Promise(r => setTimeout(r, 3000)); const c = [...document.querySelectorAll("#toasts .toast")].map(e => e.textContent); return { waehrend: a, opac: sichtbarA, danach: c }; });
+    const r2 = await page.evaluate(async () => { const m = await import("./src/ui.js"); m.banner("LEVEL 9!", "", "", true); m.toast("Testmeldung"); const a = document.querySelectorAll("#toasts .toast").length; const sichtbarA = getComputedStyle(document.getElementById("toasts")).opacity; await new Promise(r => setTimeout(r, 3000)); let c = [...document.querySelectorAll("#toasts .toast")].map(e => e.textContent); for (let i = 0; i < 30 && !c.includes("Testmeldung"); i++) { await new Promise(r => setTimeout(r, 250)); c = [...document.querySelectorAll("#toasts .toast")].map(e => e.textContent); }   /* n2: höchstens 2 Meldungen gleichzeitig → kann kurz warten */ return { waehrend: a, opac: sichtbarA, danach: c }; });
     ok(alt ? r2.waehrend === 1 : r2.waehrend === 0 && r2.danach.includes("Testmeldung"), `${tag} R2 Meldung während Einblendung: ${r2.waehrend}, danach: ${JSON.stringify(r2.danach)}`);
     // R3: Boss-Ebene 4, Kobold direkt hinter den Boss
     await page.evaluate(() => { KK.goto(4); }); await page.waitForTimeout(2500);

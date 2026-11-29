@@ -282,6 +282,8 @@ export const IDEE = {
   moosbart: _qn("moosbart", 1) > 0,       // Moosbart: Rinde statt grüner Kobold-Haut, Zweig-Geweih statt Kobold-Ohren, Moos-Bart
   blende: _qn("blende", 1) > 0,           // Blende beim Ebenenwechsel zeigt Ebenen-Name + Weltfarbe (auch quer) statt Schwarz
   quer: _qn("querfenster", 1) > 0,        // quer: Talent-, Sieg- und Menüfenster passen ohne Scrollen (enger gesetzt)
+  vorn: _qn("koboldvorn", 1) > 0,         // Kobold hinter einem Boss deutlicher (Silhouette 85 % statt 55 %)
+  meldungen: _qn("meldungen", 1) > 0,     // höchstens 2 Meldungen gleichzeitig (quer 1, kleiner); die neue verdrängt die älteste (F2 n2-Richter)
 };
 export const GEHEIM = { an: _qn("geheim", 1) > 0, ab: 5, max: 0.5, groesse: [4, 5], schlaege: 2 };
 export const geheimChance = d => d < GEHEIM.ab ? 0 : GEHEIM.max * (d - GEHEIM.ab + 1) / (20 - GEHEIM.ab + 1);

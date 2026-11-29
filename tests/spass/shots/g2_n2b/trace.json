@@ -1,0 +1,7899 @@
+{
+ "gruppe": "g2",
+ "seed": 7,
+ "q": "",
+ "url": "http://localhost:8731/",
+ "start": "2026-11-29T01:46:56.141Z",
+ "geraete": {
+  "hoch": {
+   "spur": [
+    {
+     "takt": 2.8,
+     "eingabe": "geladen",
+     "ziel": "",
+     "zustand": {
+      "screen": "menu",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrMenu"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 3,
+     "bild": "hoch_001_menue.jpg"
+    },
+    {
+     "takt": 4.1,
+     "eingabe": "tippe btnNew",
+     "ziel": "Neues Spiel",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 4.9,
+     "eingabe": "tippe btnGo",
+     "ziel": "Los",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 6.4,
+     "eingabe": "Test-Abkürzung: Oma-Einführung übersprungen (G1 prüft sie)",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.5,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": "Koboldstadt"
+     }
+    },
+    {
+     "takt": 7.5,
+     "eingabe": "halte Finger (28,436) 0.8 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 13.93,
+      "y": 16.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 8.9,
+     "eingabe": "halte Finger (33,436) 0.8 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 11.34,
+      "y": 19.52,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 10.5,
+     "eingabe": "halte Finger (26,451) 0.9 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 9.02,
+      "y": 23.35,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 11.3,
+     "bild": "hoch_002_keller_start_1.jpg"
+    },
+    {
+     "takt": 11.8,
+     "bild": "hoch_003_keller_start_2.jpg"
+    },
+    {
+     "takt": 12.2,
+     "bild": "hoch_004_keller_start_3.jpg"
+    },
+    {
+     "takt": 12.6,
+     "bild": "hoch_005_ebene_1.jpg"
+    },
+    {
+     "takt": 13,
+     "bild": "hoch_006_ebene_2.jpg"
+    },
+    {
+     "takt": 13.5,
+     "bild": "hoch_007_ebene_3.jpg"
+    },
+    {
+     "takt": 14.9,
+     "eingabe": "halte Finger (362,513) 1.2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 17.95,
+      "y": 31.5,
+      "toasts": [
+       "🔎 Finde die Treppe ⬇️ — tipp auf Gegner zum Angreifen!",
+       "💎 Mutprobe: Truhe hinter Pieks-Platten — trau dich oder sicher zur Treppe?"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 16.5,
+     "eingabe": "halte Finger (356,511) 1.2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 23.7,
+      "y": 31.5,
+      "toasts": [
+       "🔎 Finde die Treppe ⬇️ — tipp auf Gegner zum Angreifen!",
+       "💎 Mutprobe: Truhe hinter Pieks-Platten — trau dich oder sicher zur Treppe?",
+       "💎 Mutprobe! Truhe mit Upgrade hinter den Pieks-Platten"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 18,
+     "eingabe": "halte Finger (355,467) 0.9 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 28,
+      "y": 29.99,
+      "toasts": [
+       "💎 Mutprobe: Truhe hinter Pieks-Platten — trau dich oder sicher zur Treppe?",
+       "💎 Mutprobe! Truhe mit Upgrade hinter den Pieks-Platten"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 18.2,
+     "ereignisse": [
+      "Münzen+11"
+     ]
+    },
+    {
+     "takt": 19.4,
+     "eingabe": "halte Finger (353,476) 0.9 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 12,
+      "ammo": 15,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 32.55,
+      "y": 28.81,
+      "toasts": [
+       "💎 Mutprobe! Truhe mit Upgrade hinter den Pieks-Platten",
+       "🧪 Trank eingesackt! (4/5)"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 19.7,
+     "ereignisse": [
+      "Münzen+2"
+     ]
+    },
+    {
+     "takt": 19.8,
+     "eingabe": "tippe Boden (228,490)",
+     "ziel": "Gegner slime",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 13,
+      "ammo": 15,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 32.7,
+      "y": 28.84,
+      "toasts": [
+       "🧪 Trank eingesackt! (4/5)"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 20.3,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 13,
+      "ammo": 15,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 33,
+      "y": 29,
+      "toasts": [
+       "🧪 Trank eingesackt! (4/5)"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 20.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 13,
+      "ammo": 17,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 33.02,
+      "y": 29.01,
+      "toasts": [
+       "🧪 Trank eingesackt! (4/5)",
+       "📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 20.9,
+     "ereignisse": [
+      "besiegt+1"
+     ]
+    },
+    {
+     "takt": 21.2,
+     "bild": "hoch_008_besiegt_1.jpg"
+    },
+    {
+     "takt": 21.6,
+     "bild": "hoch_009_besiegt_2.jpg"
+    },
+    {
+     "takt": 22,
+     "bild": "hoch_010_besiegt_3.jpg"
+    },
+    {
+     "takt": 23.1,
+     "eingabe": "halte Finger (363,461) 0.9 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 18,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 5,
+      "kills": 2,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 35.11,
+      "y": 28.67,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack.",
+       "📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 23.4,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+6"
+     ]
+    },
+    {
+     "takt": 23.7,
+     "bild": "hoch_011_besiegt_1.jpg"
+    },
+    {
+     "takt": 24,
+     "bild": "hoch_012_besiegt_2.jpg"
+    },
+    {
+     "takt": 24.5,
+     "bild": "hoch_013_besiegt_3.jpg"
+    },
+    {
+     "takt": 25.5,
+     "eingabe": "halte Finger (364,448) 0.9 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 20,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 5,
+      "kills": 2,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 38.45,
+      "y": 26.37,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 25.8,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 27.2,
+     "eingabe": "halte Finger (368,340) 1.3 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 21,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 5,
+      "kills": 2,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 38.4,
+      "y": 20.38,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 27.4,
+     "bild": "hoch_014_lauf.jpg"
+    },
+    {
+     "takt": 27.7,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 27.9,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 21,
+      "ammo": 18,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 5,
+      "kills": 2,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 38.4,
+      "y": 20.29,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 28.1,
+     "ereignisse": [
+      "besiegt+1",
+      "LEVEL 2"
+     ]
+    },
+    {
+     "takt": 28.5,
+     "bild": "hoch_015_besiegt_1.jpg"
+    },
+    {
+     "takt": 28.9,
+     "bild": "hoch_016_besiegt_2.jpg"
+    },
+    {
+     "takt": 29.4,
+     "bild": "hoch_017_besiegt_3.jpg"
+    },
+    {
+     "takt": 29.8,
+     "eingabe": "tippe skPill",
+     "ziel": "Talentpunkt (+N)",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 23,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 38.4,
+      "y": 20.29,
+      "toasts": [
+       "⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 30.8,
+     "bild": "hoch_018_talente.jpg"
+    },
+    {
+     "takt": 31.1,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 23,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 38.4,
+      "y": 20.29,
+      "toasts": [
+       "⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 31.5,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 23,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 38.4,
+      "y": 20.29,
+      "toasts": [],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 32.2,
+     "bild": "hoch_019_talente_verteilt.jpg"
+    },
+    {
+     "takt": 32.4,
+     "eingabe": "tippe btnBagClose",
+     "ziel": "Rucksack zu",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 23,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 38.4,
+      "y": 20.29,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 32.9,
+     "ereignisse": [
+      "Münzen+2"
+     ]
+    },
+    {
+     "takt": 35.3,
+     "eingabe": "halte Finger (28,157) 2.2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 25,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 31.95,
+      "y": 14.16,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 35.6,
+     "ereignisse": [
+      "Münzen+2"
+     ]
+    },
+    {
+     "takt": 35.8,
+     "eingabe": "tippe Boden (84,348)",
+     "ziel": "Gegner slime",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 25,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 31.53,
+      "y": 14.19,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 36.1,
+     "eingabe": "tippe Boden (164,384)",
+     "ziel": "Gegner slime",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 25,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 30.07,
+      "y": 14.33,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 36.3,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 36.7,
+     "bild": "hoch_020_besiegt_1.jpg"
+    },
+    {
+     "takt": 37,
+     "bild": "hoch_021_besiegt_2.jpg"
+    },
+    {
+     "takt": 37.4,
+     "bild": "hoch_022_besiegt_3.jpg"
+    },
+    {
+     "takt": 38.9,
+     "eingabe": "halte Finger (24,335) 1.3 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 30,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 3,
+      "kills": 4,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 23.72,
+      "y": 13.96,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 39.2,
+     "ereignisse": [
+      "Münzen+4"
+     ]
+    },
+    {
+     "takt": 40.6,
+     "eingabe": "halte Finger (31,338) 1.2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 30,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 3,
+      "kills": 4,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 17.81,
+      "y": 13.63,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 41.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 1,
+      "kills": 6,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 17.75,
+      "y": 13.63,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 41.5,
+     "bild": "hoch_023_lauf.jpg"
+    },
+    {
+     "takt": 41.7,
+     "ereignisse": [
+      "besiegt+2",
+      "Münzen+3"
+     ]
+    },
+    {
+     "takt": 42.1,
+     "bild": "hoch_024_besiegt_1.jpg"
+    },
+    {
+     "takt": 42.4,
+     "bild": "hoch_025_besiegt_2.jpg"
+    },
+    {
+     "takt": 42.8,
+     "bild": "hoch_026_besiegt_3.jpg"
+    },
+    {
+     "takt": 45.2,
+     "eingabe": "halte Finger (252,211) 2.2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 38,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 1,
+      "kills": 6,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 12.04,
+      "y": 6.05,
+      "toasts": [
+       "✨ Glitzerstein! Blasen-Schaden +1"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 45.5,
+     "ereignisse": [
+      "Münzen+5"
+     ]
+    },
+    {
+     "takt": 45.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 38,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 9.5,
+      "y": 9.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": "Das Tautropfen-Gewölbe"
+     }
+    },
+    {
+     "takt": 46.1,
+     "ereignisse": [
+      "Ebene 2"
+     ]
+    },
+    {
+     "takt": 46.5,
+     "bild": "hoch_027_Ebene_1.jpg"
+    },
+    {
+     "takt": 46.8,
+     "bild": "hoch_028_Ebene_2.jpg"
+    },
+    {
+     "takt": 47.3,
+     "bild": "hoch_029_Ebene_3.jpg"
+    },
+    {
+     "takt": 48,
+     "eingabe": "halte Finger (142,461) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 38,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 9.68,
+      "y": 11.52,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 48.8,
+     "eingabe": "halte Finger (145,459) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 38,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 9.88,
+      "y": 13.63,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 49.6,
+     "eingabe": "halte Finger (145,460) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 38,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 10.06,
+      "y": 15.68,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 50.5,
+     "eingabe": "halte Finger (145,459) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 38,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 10.26,
+      "y": 17.82,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 51.4,
+     "eingabe": "halte Finger (148,457) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 38,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 10.43,
+      "y": 19.7,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 51.8,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 39,
+      "ammo": 19,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 10.43,
+      "y": 19.72,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 52.1,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 52.2,
+     "eingabe": "tippe Boden (180,541)",
+     "ziel": "Gegner bat",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 39,
+      "ammo": 19,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 10.46,
+      "y": 19.77,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 52.5,
+     "ereignisse": [
+      "besiegt+1"
+     ]
+    },
+    {
+     "takt": 52.8,
+     "bild": "hoch_030_besiegt_1.jpg"
+    },
+    {
+     "takt": 53.2,
+     "bild": "hoch_031_besiegt_2.jpg"
+    },
+    {
+     "takt": 53.6,
+     "bild": "hoch_032_besiegt_3.jpg"
+    },
+    {
+     "takt": 53.9,
+     "ereignisse": [
+      "Münzen+2"
+     ]
+    },
+    {
+     "takt": 55,
+     "eingabe": "halte Finger (353,476) 0.9 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 18.06,
+      "y": 22.58,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 55.4,
+     "bild": "hoch_033_lauf.jpg"
+    },
+    {
+     "takt": 57,
+     "eingabe": "halte Finger (360,511) 1.2 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 23.6,
+      "y": 22.52,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 58.9,
+     "eingabe": "halte Finger (165,574) 1.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 23.68,
+      "y": 22.52,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 61,
+     "eingabe": "halte Finger (168,575) 1.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 23.68,
+      "y": 22.52,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 61.4,
+     "eingabe": "tippe Boden (168,575)",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 23.73,
+      "y": 22.54,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 63.9,
+     "eingabe": "halte Finger (166,466) 0.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 29.08,
+      "y": 30.28,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 66.1,
+     "eingabe": "halte Finger (196,594) 1.7 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.67,
+      "y": 35.77,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 68.1,
+     "eingabe": "halte Finger (199,581) 1.6 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.79,
+      "y": 39.82,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 68.4,
+     "eingabe": "tippe Boden (202,397)",
+     "ziel": "Gegner mini",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.81,
+      "y": 39.82,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 68.9,
+     "bild": "hoch_034_lauf.jpg"
+    },
+    {
+     "takt": 69.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 138",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.38,
+      "y": 37.88,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 69.9,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 133",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.38,
+      "y": 37.88,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 70.4,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 128",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.67,
+      "y": 38.28,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Schlabbo, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 72.6,
+     "eingabe": "halte Finger (232,301) 1.6 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 118",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.42,
+      "y": 37.94,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Schlabbo, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 73,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 108",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.42,
+      "y": 37.94,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Schlabbo, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 73.5,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 103",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.42,
+      "y": 37.94,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 74,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 7,
+      "schaden": 0,
+      "boss": "Schlabbo 103",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.42,
+      "y": 37.94,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 74.3,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 74.6,
+     "bild": "hoch_035_besiegt_1.jpg"
+    },
+    {
+     "takt": 75,
+     "bild": "hoch_036_besiegt_2.jpg"
+    },
+    {
+     "takt": 75.4,
+     "bild": "hoch_037_besiegt_3.jpg"
+    },
+    {
+     "takt": 75.6,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 8,
+      "schaden": 1,
+      "boss": "Schlabbo 88",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.78,
+      "y": 38.27,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 75.8,
+     "ereignisse": [
+      "getroffen −1"
+     ]
+    },
+    {
+     "takt": 76.2,
+     "bild": "hoch_038_getroffen_1.jpg"
+    },
+    {
+     "takt": 76.6,
+     "bild": "hoch_039_getroffen_2.jpg"
+    },
+    {
+     "takt": 77,
+     "bild": "hoch_040_getroffen_3.jpg"
+    },
+    {
+     "takt": 77.2,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 19,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 8,
+      "schaden": 1,
+      "boss": "Schlabbo 88",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.33,
+      "y": 41.55,
+      "toasts": [
+       "🔒 Versiegelt! Besiege zuerst Schlabbo — dann öffnet sich die Treppe."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 77.5,
+     "eingabe": "tippe Boden (191,379)",
+     "ziel": "Gegner mini",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 19,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 8,
+      "schaden": 1,
+      "boss": "Schlabbo 88",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.31,
+      "y": 41.53,
+      "toasts": [
+       "🔒 Versiegelt! Besiege zuerst Schlabbo — dann öffnet sich die Treppe."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 78,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 19,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 8,
+      "schaden": 1,
+      "boss": "Schlabbo 84",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.76,
+      "y": 41.95,
+      "toasts": [
+       "🔒 Versiegelt! Besiege zuerst Schlabbo — dann öffnet sich die Treppe."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 78.4,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 8,
+      "schaden": 1,
+      "boss": "Schlabbo 84",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.7,
+      "y": 42.7,
+      "toasts": [
+       "🔒 Versiegelt! Besiege zuerst Schlabbo — dann öffnet sich die Treppe."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 78.9,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 5,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 8,
+      "schaden": 2,
+      "boss": "Schlabbo 84",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.7,
+      "y": 42.7,
+      "toasts": [
+       "🔒 Versiegelt! Besiege zuerst Schlabbo — dann öffnet sich die Treppe."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 79.2,
+     "ereignisse": [
+      "getroffen −1"
+     ]
+    },
+    {
+     "takt": 79.5,
+     "bild": "hoch_041_getroffen_1.jpg"
+    },
+    {
+     "takt": 79.9,
+     "bild": "hoch_042_getroffen_2.jpg"
+    },
+    {
+     "takt": 80.3,
+     "bild": "hoch_043_getroffen_3.jpg"
+    },
+    {
+     "takt": 80.5,
+     "eingabe": "tippe Boden (188,360)",
+     "ziel": "Gegner mini",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 5,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 8,
+      "schaden": 2,
+      "boss": "Schlabbo 80",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.49,
+      "y": 42.51,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 80.9,
+     "eingabe": "tippe Boden (193,399)",
+     "ziel": "Gegner mini",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 5,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 8,
+      "schaden": 2,
+      "boss": "Schlabbo 80",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.36,
+      "y": 41.47,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 81.3,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 5,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 8,
+      "schaden": 2,
+      "boss": "Schlabbo 70",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.75,
+      "y": 40.9,
+      "toasts": [
+       "🔒 Versiegelt! Besiege zuerst Schlabbo — dann öffnet sich die Treppe."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 81.8,
+     "bild": "hoch_044_lauf.jpg"
+    },
+    {
+     "takt": 82.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 5,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 8,
+      "schaden": 2,
+      "boss": "Schlabbo 65",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.04,
+      "y": 41.17,
+      "toasts": [],
+      "fenster": [],
+      "banner": "PHASE 2! ⚡"
+     }
+    },
+    {
+     "takt": 82.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 5,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 8,
+      "schaden": 2,
+      "boss": "Schlabbo 65",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.09,
+      "y": 41.22,
+      "toasts": [],
+      "fenster": [],
+      "banner": "PHASE 2! ⚡"
+     }
+    },
+    {
+     "takt": 83.3,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 5,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 8,
+      "schaden": 2,
+      "boss": "Schlabbo 65",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.09,
+      "y": 41.22,
+      "toasts": [],
+      "fenster": [],
+      "banner": "PHASE 2! ⚡"
+     }
+    },
+    {
+     "takt": 83.7,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 5,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 8,
+      "schaden": 2,
+      "boss": "Schlabbo 65",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.09,
+      "y": 41.22,
+      "toasts": [],
+      "fenster": [],
+      "banner": "PHASE 2! ⚡"
+     }
+    },
+    {
+     "takt": 84.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 5,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 8,
+      "schaden": 2,
+      "boss": "Schlabbo 65",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.09,
+      "y": 41.22,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 84.7,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 5,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 8,
+      "schaden": 2,
+      "boss": "Schlabbo 60",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.63,
+      "y": 41.72,
+      "toasts": [
+       "🔒 Versiegelt! Besiege zuerst Schlabbo — dann öffnet sich die Treppe."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 85.1,
+     "eingabe": "tippe Boden (186,308)",
+     "ziel": "Gegner mini",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 5,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 8,
+      "schaden": 2,
+      "boss": "Schlabbo 60",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.56,
+      "y": 42.56,
+      "toasts": [
+       "🔒 Versiegelt! Besiege zuerst Schlabbo — dann öffnet sich die Treppe."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 85.4,
+     "ereignisse": [
+      "getroffen −1"
+     ]
+    },
+    {
+     "takt": 85.7,
+     "bild": "hoch_045_getroffen_1.jpg"
+    },
+    {
+     "takt": 86.2,
+     "bild": "hoch_046_getroffen_2.jpg"
+    },
+    {
+     "takt": 86.5,
+     "bild": "hoch_047_getroffen_3.jpg"
+    },
+    {
+     "takt": 86.8,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 4,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 9,
+      "schaden": 3,
+      "boss": "Schlabbo 50",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.22,
+      "y": 41.33,
+      "toasts": [
+       "🔒 Versiegelt! Besiege zuerst Schlabbo — dann öffnet sich die Treppe."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 87.1,
+     "ereignisse": [
+      "besiegt+1"
+     ]
+    },
+    {
+     "takt": 87.3,
+     "bild": "hoch_048_besiegt_1.jpg"
+    },
+    {
+     "takt": 87.8,
+     "bild": "hoch_049_besiegt_2.jpg"
+    },
+    {
+     "takt": 88.2,
+     "bild": "hoch_050_besiegt_3.jpg"
+    },
+    {
+     "takt": 88.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 4,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 9,
+      "schaden": 3,
+      "boss": "Schlabbo 36",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.17,
+      "y": 41.28,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 88.8,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 4,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 9,
+      "schaden": 3,
+      "boss": "Schlabbo 31",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.53,
+      "y": 41.61,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 89.2,
+     "eingabe": "tippe Boden (186,321)",
+     "ziel": "Gegner mini",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 4,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 9,
+      "schaden": 3,
+      "boss": "Schlabbo 31",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.6,
+      "y": 42.6,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 89.5,
+     "ereignisse": [
+      "getroffen −1"
+     ]
+    },
+    {
+     "takt": 89.8,
+     "bild": "hoch_051_getroffen_1.jpg"
+    },
+    {
+     "takt": 90.2,
+     "bild": "hoch_052_getroffen_2.jpg"
+    },
+    {
+     "takt": 90.6,
+     "bild": "hoch_053_getroffen_3.jpg"
+    },
+    {
+     "takt": 90.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 3,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 9,
+      "schaden": 4,
+      "boss": "Schlabbo 31",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.65,
+      "y": 39.89,
+      "toasts": [
+       "🔒 Versiegelt! Besiege zuerst Schlabbo — dann öffnet sich die Treppe."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 91,
+     "ereignisse": [
+      "besiegt+1",
+      "LEVEL 3"
+     ]
+    },
+    {
+     "takt": 91.4,
+     "bild": "hoch_054_besiegt_1.jpg"
+    },
+    {
+     "takt": 91.9,
+     "bild": "hoch_055_besiegt_2.jpg"
+    },
+    {
+     "takt": 92.2,
+     "bild": "hoch_056_besiegt_3.jpg"
+    },
+    {
+     "takt": 92.7,
+     "eingabe": "tippe skPill",
+     "ziel": "Talentpunkt (+N)",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 42,
+      "ammo": 19,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 10,
+      "schaden": 4,
+      "boss": "Schlabbo 26",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.65,
+      "y": 39.89,
+      "toasts": [
+       "🔒 Versiegelt! Besiege zuerst Schlabbo — dann öffnet sich die Treppe.",
+       "⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 93.6,
+     "bild": "hoch_057_talente.jpg"
+    },
+    {
+     "takt": 93.9,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 42,
+      "ammo": 19,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 10,
+      "schaden": 4,
+      "boss": "Schlabbo 26",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.65,
+      "y": 39.89,
+      "toasts": [
+       "⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 94.3,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 42,
+      "ammo": 19,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 10,
+      "schaden": 4,
+      "boss": "Schlabbo 26",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.65,
+      "y": 39.89,
+      "toasts": [],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 94.8,
+     "bild": "hoch_058_talente_verteilt.jpg"
+    },
+    {
+     "takt": 95.1,
+     "eingabe": "tippe btnBagClose",
+     "ziel": "Rucksack zu",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 42,
+      "ammo": 19,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 10,
+      "schaden": 4,
+      "boss": "Schlabbo 26",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.65,
+      "y": 39.89,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 95.8,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 42,
+      "ammo": 19,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 10,
+      "schaden": 4,
+      "boss": "Schlabbo 26",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.95,
+      "y": 41.18,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 96.2,
+     "bild": "hoch_059_lauf.jpg"
+    },
+    {
+     "takt": 96.7,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 10,
+      "schaden": 4,
+      "boss": "Schlabbo 26",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.1,
+      "y": 42.7,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 97.2,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 10,
+      "schaden": 4,
+      "boss": "Schlabbo 19",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.1,
+      "y": 42.7,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 97.6,
+     "eingabe": "tippe Boden (292,398)",
+     "ziel": "Gegner slime",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 10,
+      "schaden": 4,
+      "boss": "Schlabbo 19",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.14,
+      "y": 42.65,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 98,
+     "eingabe": "tippe Boden (238,401)",
+     "ziel": "Gegner slime",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 42,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 10,
+      "kills": 10,
+      "schaden": 4,
+      "boss": "Schlabbo 19",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.27,
+      "y": 41.2,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 98.2,
+     "ereignisse": [
+      "besiegt+1"
+     ]
+    },
+    {
+     "takt": 98.5,
+     "bild": "hoch_060_besiegt_1.jpg"
+    },
+    {
+     "takt": 98.9,
+     "bild": "hoch_061_besiegt_2.jpg"
+    },
+    {
+     "takt": 99.3,
+     "bild": "hoch_062_besiegt_3.jpg"
+    },
+    {
+     "takt": 99.6,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 43,
+      "ammo": 18,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 11,
+      "schaden": 4,
+      "boss": "Schlabbo 5",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.4,
+      "y": 41.03,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 99.9,
+     "ereignisse": [
+      "getroffen −1",
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 100.1,
+     "bild": "hoch_063_getroffen_1.jpg"
+    },
+    {
+     "takt": 100.6,
+     "bild": "hoch_064_getroffen_2.jpg"
+    },
+    {
+     "takt": 100.9,
+     "bild": "hoch_065_getroffen_3.jpg"
+    },
+    {
+     "takt": 101.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 43,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 12,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.66,
+      "y": 40.7,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 101.4,
+     "ereignisse": [
+      "besiegt+1",
+      "getroffen −1"
+     ]
+    },
+    {
+     "takt": 101.8,
+     "bild": "hoch_066_besiegt_1.jpg"
+    },
+    {
+     "takt": 102.2,
+     "bild": "hoch_067_besiegt_2.jpg"
+    },
+    {
+     "takt": 102.8,
+     "bild": "hoch_068_besiegt_3.jpg"
+    },
+    {
+     "takt": 103,
+     "eingabe": "tippe Boden (255,454)",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 12,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.79,
+      "y": 40.65,
+      "toasts": [
+       "🧚Neues Kostüm: Waldfee!epischAnziehen"
+      ],
+      "fenster": [],
+      "banner": "SCHLABBO BESIEGT!"
+     }
+    },
+    {
+     "takt": 103.3,
+     "ereignisse": [
+      "Münzen+16"
+     ]
+    },
+    {
+     "takt": 103.7,
+     "eingabe": "tippe Boden (192,429)",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 59,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 12,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 40.53,
+      "y": 40.49,
+      "toasts": [
+       "🧚Neues Kostüm: Waldfee!epischAnziehen"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 104,
+     "ereignisse": [
+      "Ebene 3"
+     ]
+    },
+    {
+     "takt": 104.5,
+     "bild": "hoch_069_Ebene_1.jpg"
+    },
+    {
+     "takt": 104.9,
+     "bild": "hoch_070_Ebene_2.jpg"
+    },
+    {
+     "takt": 105.3,
+     "bild": "hoch_071_Ebene_3.jpg"
+    },
+    {
+     "takt": 106.8,
+     "eingabe": "halte Finger (27,346) 1.2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 59,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 12,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 30.87,
+      "y": 36.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 109.5,
+     "eingabe": "halte Finger (250,166) 2.2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 60,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 12,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 23.89,
+      "y": 31.72,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 109.8,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 111.7,
+     "eingabe": "halte Finger (369,293) 1.6 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 60,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 12,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 22.22,
+      "y": 24.05,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 112,
+     "bild": "hoch_072_lauf.jpg"
+    },
+    {
+     "takt": 112.4,
+     "eingabe": "tippe Boden (154,309)",
+     "ziel": "Gegner slime",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 60,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 12,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 22.15,
+      "y": 23.68,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 112.9,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 60,
+      "ammo": 19,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 12,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 21.68,
+      "y": 21.4,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 113.4,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 60,
+      "ammo": 19,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 12,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 20.54,
+      "y": 20.56,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 113.6,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 114,
+     "bild": "hoch_073_besiegt_1.jpg"
+    },
+    {
+     "takt": 114.5,
+     "bild": "hoch_074_besiegt_2.jpg"
+    },
+    {
+     "takt": 114.8,
+     "bild": "hoch_075_besiegt_3.jpg"
+    },
+    {
+     "takt": 117.3,
+     "eingabe": "halte Finger (135,155) 2.2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 64,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 8,
+      "kills": 13,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 10.88,
+      "y": 15.79,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 117.6,
+     "ereignisse": [
+      "Münzen+3"
+     ]
+    },
+    {
+     "takt": 117.9,
+     "eingabe": "tippe bSpec",
+     "ziel": "Spezial",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 65,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 14,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 10.5,
+      "y": 14.15,
+      "toasts": [
+       "⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 118.2,
+     "bild": "hoch_076_spezial_1.jpg"
+    },
+    {
+     "takt": 118.8,
+     "bild": "hoch_077_spezial_2.jpg"
+    },
+    {
+     "takt": 119.2,
+     "bild": "hoch_078_spezial_3.jpg"
+    },
+    {
+     "takt": 119.5,
+     "ereignisse": [
+      "besiegt+5",
+      "Münzen+8",
+      "LEVEL 4"
+     ]
+    },
+    {
+     "takt": 119.9,
+     "bild": "hoch_079_besiegt_1.jpg"
+    },
+    {
+     "takt": 120.3,
+     "bild": "hoch_080_besiegt_2.jpg"
+    },
+    {
+     "takt": 120.7,
+     "bild": "hoch_081_besiegt_3.jpg"
+    },
+    {
+     "takt": 120.9,
+     "eingabe": "tippe skPill",
+     "ziel": "Talentpunkt (+N)",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 72,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 3,
+      "kills": 18,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 10.5,
+      "y": 14.15,
+      "toasts": [
+       "⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐",
+       "📖 Oma weiß etwas über: Schleim — schau ins Album im 🎒!"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 121.7,
+     "bild": "hoch_082_talente.jpg"
+    },
+    {
+     "takt": 121.9,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 72,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 3,
+      "kills": 18,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 10.5,
+      "y": 14.15,
+      "toasts": [],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 122.4,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 72,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 3,
+      "kills": 18,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 10.5,
+      "y": 14.15,
+      "toasts": [],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 122.9,
+     "bild": "hoch_083_talente_verteilt.jpg"
+    },
+    {
+     "takt": 123.1,
+     "eingabe": "tippe btnBagClose",
+     "ziel": "Rucksack zu",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 72,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 3,
+      "kills": 18,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 10.5,
+      "y": 14.15,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 124.8,
+     "eingabe": "halte Finger (366,374) 1.0 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 85,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 5,
+      "gegner": 3,
+      "kills": 18,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 10.97,
+      "y": 9.42,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 125,
+     "ereignisse": [
+      "Münzen+13"
+     ]
+    },
+    {
+     "takt": 126.4,
+     "eingabe": "halte Finger (363,503) 1.1 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 87,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 3,
+      "kills": 18,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 16.34,
+      "y": 8.94,
+      "toasts": [
+       "✨ Spezialangriff bereit! Drück den ✨-Knopf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 126.7,
+     "bild": "hoch_084_lauf.jpg"
+    },
+    {
+     "takt": 126.9,
+     "ereignisse": [
+      "Münzen+2"
+     ]
+    },
+    {
+     "takt": 127.2,
+     "eingabe": "tippe Boden (302,470)",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 87,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 3,
+      "kills": 18,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 16.8,
+      "y": 8.88,
+      "toasts": [
+       "✨ Spezialangriff bereit! Drück den ✨-Knopf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 128.1,
+     "ereignisse": [
+      "Ebene 4"
+     ]
+    },
+    {
+     "takt": 128.7,
+     "bild": "hoch_085_Ebene_1.jpg"
+    },
+    {
+     "takt": 129.1,
+     "bild": "hoch_086_Ebene_2.jpg"
+    },
+    {
+     "takt": 129.6,
+     "bild": "hoch_087_Ebene_3.jpg"
+    },
+    {
+     "takt": 130.4,
+     "eingabe": "halte Finger (134,460) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 87,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 18,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 6.5,
+      "y": 12.83,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 131.3,
+     "eingabe": "halte Finger (138,458) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 87,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 18,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 6.5,
+      "y": 15.15,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 132.3,
+     "eingabe": "halte Finger (138,458) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 87,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 18,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 6.5,
+      "y": 17.35,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 133.2,
+     "eingabe": "halte Finger (140,457) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 87,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 18,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 6.5,
+      "y": 19.46,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 134.1,
+     "eingabe": "halte Finger (137,458) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 87,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 18,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 6.5,
+      "y": 21.59,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 135,
+     "eingabe": "halte Finger (141,457) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 88,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 18,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 6.5,
+      "y": 23.63,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 135.3,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 137.1,
+     "eingabe": "halte Finger (215,586) 1.6 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 89,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 18,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 11.97,
+      "y": 28.56,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 137.4,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 139,
+     "eingabe": "halte Finger (364,532) 1.3 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 89,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 18,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 18.34,
+      "y": 29.17,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 141.1,
+     "eingabe": "halte Finger (204,591) 1.6 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 89,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 18,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 23.75,
+      "y": 33.33,
+      "toasts": [
+       "✨ Glitzerstein! Blasen-Schaden +1"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 141.3,
+     "bild": "hoch_088_lauf.jpg"
+    },
+    {
+     "takt": 141.7,
+     "eingabe": "tippe Boden (310,305)",
+     "ziel": "Gegner wichtel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 89,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 18,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 23.73,
+      "y": 33.32,
+      "toasts": [
+       "✨ Glitzerstein! Blasen-Schaden +1"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 142.2,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 89,
+      "ammo": 19,
+      "spec": 1,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 18,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 23.19,
+      "y": 31.2,
+      "toasts": [
+       "✨ Glitzerstein! Blasen-Schaden +1"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 142.7,
+     "eingabe": "tippe bSpec",
+     "ziel": "Spezial",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 89,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 6,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 22.95,
+      "y": 30.56,
+      "toasts": [
+       "✨ Glitzerstein! Blasen-Schaden +1"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 142.9,
+     "bild": "hoch_089_spezial_1.jpg"
+    },
+    {
+     "takt": 143.3,
+     "bild": "hoch_090_spezial_2.jpg"
+    },
+    {
+     "takt": 143.7,
+     "bild": "hoch_091_spezial_3.jpg"
+    },
+    {
+     "takt": 144,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+3"
+     ]
+    },
+    {
+     "takt": 144.2,
+     "bild": "hoch_092_besiegt_1.jpg"
+    },
+    {
+     "takt": 144.5,
+     "bild": "hoch_093_besiegt_2.jpg"
+    },
+    {
+     "takt": 144.9,
+     "bild": "hoch_094_besiegt_3.jpg"
+    },
+    {
+     "takt": 145.5,
+     "eingabe": "halte Finger (161,460) 0.3 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 93,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 6,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 23.4,
+      "y": 32.01,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 145.7,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 146.3,
+     "eingabe": "halte Finger (151,460) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 93,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 6,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 23.75,
+      "y": 34.09,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 147.2,
+     "eingabe": "halte Finger (149,462) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 93,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 6,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 24.1,
+      "y": 36.13,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 148,
+     "eingabe": "halte Finger (150,461) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 93,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 6,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 24.45,
+      "y": 38.2,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 150,
+     "eingabe": "halte Finger (360,553) 1.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 6,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 31.32,
+      "y": 39.64,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 150.2,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 152.5,
+     "eingabe": "halte Finger (365,621) 2.1 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 6,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.28,
+      "y": 39.98,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 152.9,
+     "eingabe": "tippe Boden (203,598)",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 6,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.34,
+      "y": 40.01,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 153.6,
+     "eingabe": "tippe Boden (182,399)",
+     "ziel": "Gegner boss",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.41,
+      "y": 41.71,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 153.9,
+     "bild": "hoch_095_lauf.jpg"
+    },
+    {
+     "takt": 154.4,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.55,
+      "y": 39.78,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 154.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.93,
+      "y": 39.35,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 155.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 400",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.93,
+      "y": 39.34,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 155.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 393",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.93,
+      "y": 39.34,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 156.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 386",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.93,
+      "y": 39.34,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 156.4,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 386",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.33,
+      "y": 39.62,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Moosbart, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 156.8,
+     "eingabe": "tippe Boden (152,303)",
+     "ziel": "Gegner boss",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 386",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.04,
+      "y": 42.21,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Moosbart, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 157.2,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 18,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 386",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.54,
+      "y": 41.16,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Moosbart, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 157.6,
+     "eingabe": "tippe Boden (187,402)",
+     "ziel": "Gegner boss",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 18,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 386",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.06,
+      "y": 40.13,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Moosbart, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 158.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 18,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 369",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.43,
+      "y": 39.69,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Moosbart, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 158.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 18,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 362",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.43,
+      "y": 39.69,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Moosbart, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 159.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 18,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 362",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.43,
+      "y": 39.69,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Moosbart, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 159.5,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 18,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 348",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.24,
+      "y": 40.25,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 160,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 17,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 348",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.79,
+      "y": 42.73,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 160.5,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 17,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 348",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.8,
+      "y": 42.73,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 160.9,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 337",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.8,
+      "y": 42.73,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 161.3,
+     "eingabe": "tippe Boden (175,366)",
+     "ziel": "Gegner boss",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 337",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.78,
+      "y": 42.72,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 161.7,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 326",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.43,
+      "y": 41.78,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 162.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 19,
+      "schaden": 6,
+      "boss": "Moosbart 308",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.49,
+      "y": 41.13,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 162.9,
+     "bild": "hoch_096_ende_g2_1.jpg"
+    },
+    {
+     "takt": 163.3,
+     "bild": "hoch_097_ende_g2_2.jpg"
+    },
+    {
+     "takt": 163.7,
+     "bild": "hoch_098_ende_g2_3.jpg"
+    },
+    {
+     "takt": 163.7,
+     "eingabe": "Ende G2",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 94,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 9,
+      "kills": 19,
+      "schaden": 8,
+      "boss": "Moosbart 294",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.64,
+      "y": 41.23,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    }
+   ],
+   "fehler": [],
+   "abbruch": null,
+   "knoepfe": {
+    "btnNew": {
+     "w": 328,
+     "h": 56,
+     "x": 31,
+     "y": 344
+    },
+    "btnGo": {
+     "w": 336,
+     "h": 56,
+     "x": 27,
+     "y": 763
+    },
+    "bAtk": {
+     "w": 86,
+     "h": 86,
+     "x": 292,
+     "y": 742
+    },
+    "bBub": {
+     "w": 64,
+     "h": 64,
+     "x": 210,
+     "y": 758
+    },
+    "skPill": {
+     "w": 28,
+     "h": 16,
+     "x": 55,
+     "y": 51
+    },
+    "btnBagClose": {
+     "w": 328,
+     "h": 56,
+     "x": 31,
+     "y": 763
+    },
+    "bDash": {
+     "w": 64,
+     "h": 64,
+     "x": 304,
+     "y": 660
+    },
+    "bSpec": {
+     "w": 77,
+     "h": 77,
+     "x": 159,
+     "y": 609
+    }
+   },
+   "dauer": 163.7
+  },
+  "quer": {
+   "spur": [
+    {
+     "takt": 2.7,
+     "eingabe": "geladen",
+     "ziel": "",
+     "zustand": {
+      "screen": "menu",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrMenu"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 2.9,
+     "bild": "quer_001_menue.jpg"
+    },
+    {
+     "takt": 3.6,
+     "eingabe": "tippe btnNew",
+     "ziel": "Neues Spiel",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 4.6,
+     "eingabe": "tippe btnGo",
+     "ziel": "Los",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 6.1,
+     "eingabe": "Test-Abkürzung: Oma-Einführung übersprungen (G1 prüft sie)",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.5,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": "Koboldstadt"
+     }
+    },
+    {
+     "takt": 6.7,
+     "eingabe": "halte Finger (367,241) 0.3 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 15.38,
+      "y": 14.8,
+      "toasts": [],
+      "fenster": [],
+      "banner": "Koboldstadt"
+     }
+    },
+    {
+     "takt": 7.7,
+     "eingabe": "halte Finger (368,241) 0.3 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 14.33,
+      "y": 16.03,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 8.6,
+     "eingabe": "halte Finger (368,241) 0.3 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 13.29,
+      "y": 17.24,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 9.7,
+     "eingabe": "halte Finger (354,241) 0.4 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 11.93,
+      "y": 18.83,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 10.6,
+     "eingabe": "halte Finger (370,244) 0.3 s",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 11.02,
+      "y": 20.21,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 11.1,
+     "eingabe": "tippe Boden (371,244)",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 10.98,
+      "y": 20.27,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 11.8,
+     "eingabe": "tippe Boden (363,245)",
+     "ziel": "Portal 1",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 10.2,
+      "y": 21.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 12.9,
+     "bild": "quer_002_keller_start_1.jpg"
+    },
+    {
+     "takt": 13.4,
+     "bild": "quer_003_keller_start_2.jpg"
+    },
+    {
+     "takt": 13.9,
+     "bild": "quer_004_keller_start_3.jpg"
+    },
+    {
+     "takt": 14.2,
+     "bild": "quer_005_ebene_1.jpg"
+    },
+    {
+     "takt": 14.7,
+     "bild": "quer_006_ebene_2.jpg"
+    },
+    {
+     "takt": 15.1,
+     "bild": "quer_007_ebene_3.jpg"
+    },
+    {
+     "takt": 17.1,
+     "eingabe": "halte Finger (625,363) 1.8 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 29.15,
+      "y": 8.36,
+      "toasts": [
+       "🔎 Finde die Treppe ⬇️ — tipp auf Gegner zum Angreifen!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 19,
+     "eingabe": "halte Finger (424,364) 1.5 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 33.89,
+      "y": 12.76,
+      "toasts": [
+       "💎 Mutprobe: Truhe hinter Pieks-Platten — trau dich oder sicher zur Treppe?"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 20.1,
+     "eingabe": "halte Finger (366,279) 0.6 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 34.85,
+      "y": 15.37,
+      "toasts": [
+       "💎 Mutprobe: Truhe hinter Pieks-Platten — trau dich oder sicher zur Treppe?"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 21.1,
+     "eingabe": "halte Finger (358,266) 0.5 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 34.7,
+      "y": 17.77,
+      "toasts": [
+       "💎 Mutprobe: Truhe hinter Pieks-Platten — trau dich oder sicher zur Treppe?",
+       "🪄 Zauberstab! 2 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 21.4,
+     "eingabe": "tippe Boden (486,347)",
+     "ziel": "Gegner slime",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 34.72,
+      "y": 17.87,
+      "toasts": [
+       "🪄 Zauberstab! 2 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 21.8,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 14,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 35.4,
+      "y": 19.3,
+      "toasts": [
+       "🪄 Zauberstab! 2 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 22.1,
+     "eingabe": "tippe Boden (475,286)",
+     "ziel": "Gegner slime",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 14,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 36.84,
+      "y": 19.87,
+      "toasts": [
+       "🪄 Zauberstab! 2 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 22.4,
+     "ereignisse": [
+      "besiegt+1"
+     ]
+    },
+    {
+     "takt": 22.8,
+     "bild": "quer_008_besiegt_1.jpg"
+    },
+    {
+     "takt": 23.2,
+     "bild": "quer_009_besiegt_2.jpg"
+    },
+    {
+     "takt": 23.6,
+     "bild": "quer_010_besiegt_3.jpg"
+    },
+    {
+     "takt": 24.3,
+     "eingabe": "halte Finger (370,228) 0.3 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 3,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 36.07,
+      "y": 20.83,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 24.5,
+     "ereignisse": [
+      "Münzen+3"
+     ]
+    },
+    {
+     "takt": 25.2,
+     "eingabe": "halte Finger (354,218) 0.5 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 3,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 34.03,
+      "y": 21.39,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 27.2,
+     "eingabe": "halte Finger (218,153) 1.5 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 3,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 34.01,
+      "y": 21.4,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 29.2,
+     "eingabe": "halte Finger (215,152) 1.5 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 3,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 34.01,
+      "y": 21.4,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 29.5,
+     "bild": "quer_011_lauf.jpg"
+    },
+    {
+     "takt": 29.9,
+     "eingabe": "tippe Boden (215,152)",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 3,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 33.95,
+      "y": 21.4,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 33.9,
+     "eingabe": "halte Finger (117,151) 2.0 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 3,
+      "ammo": 16,
+      "spec": 0.333,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 26.74,
+      "y": 22.04,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 36.3,
+     "eingabe": "halte Finger (126,156) 1.9 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 3,
+      "ammo": 16,
+      "spec": 0.333,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 26.74,
+      "y": 22.04,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 36.7,
+     "eingabe": "tippe Boden (126,156)",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 3,
+      "ammo": 16,
+      "spec": 0.333,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 26.68,
+      "y": 22.04,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 39,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 41,
+     "eingabe": "halte Finger (260,105) 1.9 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 1,
+      "name": "Die Flüsternden Moosgärten",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 5,
+      "ammo": 16,
+      "spec": 0.667,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 9.74,
+      "y": 22.74,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 41.3,
+     "ereignisse": [
+      "Münzen+1",
+      "Ebene 2"
+     ]
+    },
+    {
+     "takt": 41.7,
+     "bild": "quer_012_Münzen_1.jpg"
+    },
+    {
+     "takt": 42.1,
+     "bild": "quer_013_Münzen_2.jpg"
+    },
+    {
+     "takt": 42.5,
+     "bild": "quer_014_Münzen_3.jpg"
+    },
+    {
+     "takt": 43.2,
+     "eingabe": "halte Finger (363,256) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 5,
+      "ammo": 16,
+      "spec": 0.667,
+      "tr": 3,
+      "gegner": 8,
+      "kills": 1,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 9.03,
+      "y": 14.39,
+      "toasts": [],
+      "fenster": [],
+      "banner": "Das Tautropfen-Gewölbe"
+     }
+    },
+    {
+     "takt": 44.1,
+     "eingabe": "halte Finger (360,257) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 5,
+      "ammo": 16,
+      "spec": 0.667,
+      "tr": 3,
+      "gegner": 8,
+      "kills": 1,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 8.47,
+      "y": 16.64,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 44.4,
+     "bild": "quer_015_lauf.jpg"
+    },
+    {
+     "takt": 45.4,
+     "eingabe": "halte Finger (358,271) 0.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 5,
+      "ammo": 16,
+      "spec": 0.667,
+      "tr": 3,
+      "gegner": 8,
+      "kills": 1,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 8.47,
+      "y": 19.31,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 46.3,
+     "eingabe": "halte Finger (362,269) 0.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 5,
+      "ammo": 16,
+      "spec": 0.667,
+      "tr": 3,
+      "gegner": 8,
+      "kills": 1,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 8.48,
+      "y": 21.76,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 47.3,
+     "eingabe": "halte Finger (365,267) 0.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 7,
+      "ammo": 16,
+      "spec": 0.667,
+      "tr": 3,
+      "gegner": 8,
+      "kills": 1,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 8.49,
+      "y": 24.23,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 47.5,
+     "ereignisse": [
+      "Münzen+2"
+     ]
+    },
+    {
+     "takt": 47.7,
+     "eingabe": "tippe Boden (391,283)",
+     "ziel": "Gegner wichtel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 7,
+      "ammo": 16,
+      "spec": 0.667,
+      "tr": 3,
+      "gegner": 8,
+      "kills": 1,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 8.49,
+      "y": 24.28,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 47.9,
+     "ereignisse": [
+      "besiegt+1"
+     ]
+    },
+    {
+     "takt": 48.1,
+     "bild": "quer_016_besiegt_1.jpg"
+    },
+    {
+     "takt": 48.5,
+     "bild": "quer_017_besiegt_2.jpg"
+    },
+    {
+     "takt": 48.9,
+     "bild": "quer_018_besiegt_3.jpg"
+    },
+    {
+     "takt": 49.1,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 10,
+      "ammo": 17,
+      "spec": 0.667,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 2,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 8.49,
+      "y": 24.28,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 49.3,
+     "ereignisse": [
+      "Münzen+3"
+     ]
+    },
+    {
+     "takt": 51.1,
+     "eingabe": "halte Finger (508,367) 1.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 10,
+      "ammo": 17,
+      "spec": 1,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 2,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 13.82,
+      "y": 27.77,
+      "toasts": [
+       "✨ Spezialangriff bereit! Drück den ✨-Knopf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 51.5,
+     "eingabe": "tippe Boden (279,197)",
+     "ziel": "Gegner slime",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 10,
+      "ammo": 17,
+      "spec": 1,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 2,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 13.81,
+      "y": 27.79,
+      "toasts": [
+       "✨ Spezialangriff bereit! Drück den ✨-Knopf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 52,
+     "eingabe": "tippe bSpec",
+     "ziel": "Spezial",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 10,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 12.46,
+      "y": 28.16,
+      "toasts": [
+       "✨ Spezialangriff bereit! Drück den ✨-Knopf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 52.5,
+     "bild": "quer_019_spezial_1.jpg"
+    },
+    {
+     "takt": 52.9,
+     "bild": "quer_020_spezial_2.jpg"
+    },
+    {
+     "takt": 53.4,
+     "bild": "quer_021_spezial_3.jpg"
+    },
+    {
+     "takt": 53.6,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+1",
+      "LEVEL 2"
+     ]
+    },
+    {
+     "takt": 54,
+     "bild": "quer_022_besiegt_1.jpg"
+    },
+    {
+     "takt": 54.4,
+     "bild": "quer_023_besiegt_2.jpg"
+    },
+    {
+     "takt": 54.7,
+     "bild": "quer_024_besiegt_3.jpg"
+    },
+    {
+     "takt": 55,
+     "eingabe": "tippe skPill",
+     "ziel": "Talentpunkt (+N)",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 11,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 12.44,
+      "y": 28.17,
+      "toasts": [
+       "⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 55.8,
+     "bild": "quer_025_talente.jpg"
+    },
+    {
+     "takt": 56,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 11,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 12.44,
+      "y": 28.17,
+      "toasts": [
+       "⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 56.6,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 11,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 12.44,
+      "y": 28.17,
+      "toasts": [],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 57.2,
+     "bild": "quer_026_talente_verteilt.jpg"
+    },
+    {
+     "takt": 57.4,
+     "eingabe": "tippe btnBagClose",
+     "ziel": "Rucksack zu",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 11,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 12.44,
+      "y": 28.17,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 59.7,
+     "eingabe": "halte Finger (645,315) 1.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 13,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 19.71,
+      "y": 26.46,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 60,
+     "bild": "quer_027_lauf.jpg"
+    },
+    {
+     "takt": 60.3,
+     "ereignisse": [
+      "Münzen+2"
+     ]
+    },
+    {
+     "takt": 60.5,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 13,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 19.75,
+      "y": 26.44,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 61,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 13,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 6,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 19.75,
+      "y": 26.44,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 61.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 13,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 5,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 19.75,
+      "y": 26.44,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 61.7,
+     "ereignisse": [
+      "besiegt+1"
+     ]
+    },
+    {
+     "takt": 61.9,
+     "bild": "quer_028_besiegt_1.jpg"
+    },
+    {
+     "takt": 62.4,
+     "bild": "quer_029_besiegt_2.jpg"
+    },
+    {
+     "takt": 62.6,
+     "bild": "quer_030_besiegt_3.jpg"
+    },
+    {
+     "takt": 64.3,
+     "eingabe": "halte Finger (637,295) 1.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 16,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 5,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 25.77,
+      "y": 24.04,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 64.5,
+     "ereignisse": [
+      "Münzen+4"
+     ]
+    },
+    {
+     "takt": 66.2,
+     "eingabe": "halte Finger (447,362) 1.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 23,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 3,
+      "gegner": 5,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 30.98,
+      "y": 27.94,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 66.4,
+     "ereignisse": [
+      "Münzen+10"
+     ]
+    },
+    {
+     "takt": 68.1,
+     "eingabe": "halte Finger (377,363) 1.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 5,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.64,
+      "y": 33.92,
+      "toasts": [
+       "🧪 Trank eingesackt! (4/5)"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 68.4,
+     "ereignisse": [
+      "Münzen+5"
+     ]
+    },
+    {
+     "takt": 70.2,
+     "eingabe": "halte Finger (422,365) 1.6 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.72,
+      "y": 37.34,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 70.6,
+     "eingabe": "tippe Boden (412,220)",
+     "ziel": "Gegner mini",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.65,
+      "y": 37.33,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 71,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.12,
+      "y": 37.06,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 71.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.12,
+      "y": 37.06,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 71.9,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 127",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.12,
+      "y": 37.06,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 72.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 122",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.12,
+      "y": 37.06,
+      "toasts": [
+       "🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 72.7,
+     "bild": "quer_031_lauf.jpg"
+    },
+    {
+     "takt": 73.1,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 117",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.99,
+      "y": 37.5,
+      "toasts": [
+       "🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 74.8,
+     "eingabe": "halte Finger (378,168) 1.1 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 112",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.21,
+      "y": 37.13,
+      "toasts": [
+       "🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 75.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 112",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.18,
+      "y": 37.12,
+      "toasts": [
+       "🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 75.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 107",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.18,
+      "y": 37.12,
+      "toasts": [
+       "🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!",
+       "🚪 Die Tore sind zu — besiege Schlabbo, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 76.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 102",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.18,
+      "y": 37.12,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Schlabbo, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 76.5,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 102",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 38.18,
+      "y": 37.12,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Schlabbo, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 77,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 97",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.92,
+      "y": 38.01,
+      "toasts": [
+       "🚪 Die Tore sind zu — besiege Schlabbo, dann gehen sie wieder auf!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 78.8,
+     "eingabe": "halte Finger (380,167) 1.1 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 92",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.22,
+      "y": 38.21,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 79.3,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 87",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.22,
+      "y": 38.21,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 79.9,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 82",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.22,
+      "y": 38.21,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 80.4,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 77",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.29,
+      "y": 38.79,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 80.8,
+     "eingabe": "tippe Boden (373,134)",
+     "ziel": "Gegner mini",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 77",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.64,
+      "y": 40.64,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 81.2,
+     "eingabe": "tippe Boden (413,203)",
+     "ziel": "Gegner mini",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 77",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.19,
+      "y": 39.49,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 81.6,
+     "eingabe": "tippe Boden (420,226)",
+     "ziel": "Gegner mini",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 72",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.07,
+      "y": 38.6,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 82,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 72",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.04,
+      "y": 38.58,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 82.5,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 67",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.04,
+      "y": 38.58,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 83,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 62",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.13,
+      "y": 38.65,
+      "toasts": [],
+      "fenster": [],
+      "banner": "PHASE 2! ⚡"
+     }
+    },
+    {
+     "takt": 83.5,
+     "eingabe": "tippe Boden (419,219)",
+     "ziel": "Gegner mini",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 62",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.23,
+      "y": 38.73,
+      "toasts": [],
+      "fenster": [],
+      "banner": "PHASE 2! ⚡"
+     }
+    },
+    {
+     "takt": 84.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 62",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.17,
+      "y": 38.68,
+      "toasts": [],
+      "fenster": [],
+      "banner": "PHASE 2! ⚡"
+     }
+    },
+    {
+     "takt": 84.7,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 62",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.17,
+      "y": 38.68,
+      "toasts": [],
+      "fenster": [],
+      "banner": "PHASE 2! ⚡"
+     }
+    },
+    {
+     "takt": 85.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 62",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.17,
+      "y": 38.68,
+      "toasts": [],
+      "fenster": [],
+      "banner": "PHASE 2! ⚡"
+     }
+    },
+    {
+     "takt": 85.6,
+     "bild": "quer_032_lauf.jpg"
+    },
+    {
+     "takt": 86.1,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 52",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.55,
+      "y": 38.99,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 86.7,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 52",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.7,
+      "y": 41.98,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 87.3,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 46",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.7,
+      "y": 41.98,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 87.8,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 46",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.7,
+      "y": 42.57,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 88.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 41",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.7,
+      "y": 42.7,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 88.7,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 41",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.7,
+      "y": 42.7,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 89.3,
+     "bild": "quer_033_ende_g2_1.jpg"
+    },
+    {
+     "takt": 89.7,
+     "bild": "quer_034_ende_g2_2.jpg"
+    },
+    {
+     "takt": 90.1,
+     "bild": "quer_035_ende_g2_3.jpg"
+    },
+    {
+     "takt": 90.1,
+     "eingabe": "Ende G2",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 2,
+      "name": "Das Tautropfen-Gewölbe",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 32,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 4,
+      "gegner": 9,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Schlabbo 41",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.7,
+      "y": 42.7,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    }
+   ],
+   "fehler": [],
+   "abbruch": null,
+   "knoepfe": {
+    "btnNew": {
+     "w": 646,
+     "h": 46,
+     "x": 99,
+     "y": 140
+    },
+    "btnGo": {
+     "w": 776,
+     "h": 56,
+     "x": 34,
+     "y": 313
+    },
+    "bBub": {
+     "w": 64,
+     "h": 64,
+     "x": 664,
+     "y": 304
+    },
+    "bSpec": {
+     "w": 77,
+     "h": 77,
+     "x": 613,
+     "y": 155
+    },
+    "skPill": {
+     "w": 27,
+     "h": 15,
+     "x": 55,
+     "y": 51
+    },
+    "btnBagClose": {
+     "w": 776,
+     "h": 56,
+     "x": 34,
+     "y": 313
+    },
+    "bAtk": {
+     "w": 86,
+     "h": 86,
+     "x": 746,
+     "y": 288
+    },
+    "bDash": {
+     "w": 64,
+     "h": 64,
+     "x": 758,
+     "y": 206
+    }
+   },
+   "dauer": 90.1
+  }
+ }
+}

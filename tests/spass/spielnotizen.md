@@ -33,3 +33,10 @@ Gezielte Reparatur-Prüfung: `node tests/spass/reparatur_check.mjs` (neu + alle 
 - Schwarzbild 1–1,5 s beim Ebenenwechsel = Blende wartet auf das Vorbacken (Technik E4, Absicht); quer ohne Ebenen-Titel darin.
 - Quer: Talent-Fenster, Sieg-Fenster und Menü nach dem Sieg sind nur durch Scrollen ganz zu sehen.
 - Zu erkunden (bisher nie gespielt): Geheimräume (ab Ebene 5), Truhen abseits, Glanz-Waffen, MEGASCHWER, Weg-Pfeil nach 2 s Stillstand.
+
+## Stand 29.11.2026 (Job spielspass-koboldkeller-n2-umsetzen-grafik, v14.10)
+- Ebene 1 hat eine **Mutprobe**: Truhe in einer Raumecke hinter 5 Pieks-Platten (alle im selben Takt, nur 0,4 s von 3,4 s oben),
+  Truhe = sicheres Upgrade. Ansage 4,2 s nach Ankunft + erneut in 7,5 Kacheln Nähe. `KK.G.L.mut` = Truhen-Ort, `KK.G.stats.mut` = geöffnet.
+  Der G1-Spieler sieht die Meldung (~38 s), läuft aber nicht hin — nächstes Mal: in G1 einmal zur Truhe gehen (💨 über die Platten).
+- Moosbart sieht jetzt anders aus (Rinde, Zweig-Geweih). Blende beim Ebenenwechsel zeigt Name + Ebene (nicht mehr schwarz).
+- Quer: Menü/Sieg/Talente passen ohne Scrollen (`?querfenster=0` = alt). `tippe()` braucht dort nicht mehr zu wischen.

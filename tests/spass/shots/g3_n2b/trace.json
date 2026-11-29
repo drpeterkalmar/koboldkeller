@@ -1,0 +1,7496 @@
+{
+ "gruppe": "g3",
+ "seed": 7,
+ "q": "",
+ "url": "http://localhost:8731/",
+ "start": "2026-11-29T01:51:24.218Z",
+ "geraete": {
+  "hoch": {
+   "spur": [
+    {
+     "takt": 3.9,
+     "eingabe": "geladen",
+     "ziel": "",
+     "zustand": {
+      "screen": "menu",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrMenu"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 4.3,
+     "bild": "hoch_001_menue.jpg"
+    },
+    {
+     "takt": 7.8,
+     "eingabe": "tippe btnNew",
+     "ziel": "Neues Spiel",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 9,
+     "eingabe": "tippe btnGo",
+     "ziel": "Los",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 13.4,
+     "eingabe": "Test-Abkürzung: Ebene 3 direkt (KK.goto)",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 9,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 28.5,
+      "y": 5.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 14,
+     "bild": "hoch_002_ebene3.jpg"
+    },
+    {
+     "takt": 14,
+     "eingabe": "Test-Abkürzung: neben die Treppe gestellt",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 9,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 4,
+      "y": 9.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 15.2,
+     "bild": "hoch_003_vor_treppe.jpg"
+    },
+    {
+     "takt": 15.6,
+     "eingabe": "tippe Boden (255,460)",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 9,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 4.72,
+      "y": 9.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 17.3,
+     "bild": "hoch_004_ebenenwechsel_1.jpg"
+    },
+    {
+     "takt": 18.1,
+     "bild": "hoch_005_ebenenwechsel_2.jpg"
+    },
+    {
+     "takt": 18.8,
+     "bild": "hoch_006_ebenenwechsel_3.jpg"
+    },
+    {
+     "takt": 19.4,
+     "bild": "hoch_007_ebenenwechsel_4.jpg"
+    },
+    {
+     "takt": 21.3,
+     "bild": "hoch_008_ebene4_1.jpg"
+    },
+    {
+     "takt": 21.6,
+     "bild": "hoch_009_ebene4_2.jpg"
+    },
+    {
+     "takt": 22,
+     "bild": "hoch_010_ebene4_3.jpg"
+    },
+    {
+     "takt": 22.2,
+     "eingabe": "Test-Abkürzung: Schwert +8, 3 Tränke dazu (Boss-Kampf kürzer)",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 7.5,
+      "y": 40.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 22.3,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 22.5,
+     "bild": "hoch_011_Münzen_1.jpg"
+    },
+    {
+     "takt": 22.9,
+     "bild": "hoch_012_Münzen_2.jpg"
+    },
+    {
+     "takt": 23.3,
+     "bild": "hoch_013_Münzen_3.jpg"
+    },
+    {
+     "takt": 24.9,
+     "eingabe": "halte Finger (362,346) 1.2 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 7.5,
+      "y": 34.35,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 26.8,
+     "eingabe": "halte Finger (369,342) 1.2 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 7.5,
+      "y": 28.37,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 27.2,
+     "eingabe": "tippe Boden (318,382)",
+     "ziel": "Gegner bat",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 7.52,
+      "y": 28.2,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 28.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 1,
+      "ammo": 17,
+      "spec": 0.667,
+      "tr": 6,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 7.93,
+      "y": 25.08,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 28.6,
+     "ereignisse": [
+      "besiegt+1"
+     ]
+    },
+    {
+     "takt": 29.6,
+     "bild": "hoch_014_besiegt_1.jpg"
+    },
+    {
+     "takt": 30.9,
+     "bild": "hoch_015_besiegt_2.jpg"
+    },
+    {
+     "takt": 31.6,
+     "bild": "hoch_016_besiegt_3.jpg"
+    },
+    {
+     "takt": 32.7,
+     "eingabe": "halte Finger (166,456) 0.3 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 25,
+      "ammo": 17,
+      "spec": 1,
+      "tr": 6,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 8.48,
+      "y": 26.44,
+      "toasts": [
+       "🪄 Zauberstab! 2 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 32.9,
+     "ereignisse": [
+      "Münzen+24"
+     ]
+    },
+    {
+     "takt": 34.8,
+     "eingabe": "halte Finger (367,516) 1.2 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 25,
+      "ammo": 17,
+      "spec": 1,
+      "tr": 6,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 13.78,
+      "y": 26.46,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 36.5,
+     "eingabe": "halte Finger (355,455) 0.8 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 26,
+      "ammo": 17,
+      "spec": 1,
+      "tr": 6,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 17.33,
+      "y": 24.61,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 36.8,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 37.1,
+     "eingabe": "tippe bSpec",
+     "ziel": "Spezial",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 26,
+      "ammo": 17,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 17.27,
+      "y": 24.8,
+      "toasts": [
+       "🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 37.9,
+     "bild": "hoch_017_spezial_1.jpg"
+    },
+    {
+     "takt": 38.7,
+     "bild": "hoch_018_spezial_2.jpg"
+    },
+    {
+     "takt": 39.2,
+     "bild": "hoch_019_spezial_3.jpg"
+    },
+    {
+     "takt": 39.5,
+     "ereignisse": [
+      "besiegt+2",
+      "getroffen −2",
+      "Münzen+2",
+      "LEVEL 2"
+     ]
+    },
+    {
+     "takt": 39.8,
+     "bild": "hoch_020_besiegt_1.jpg"
+    },
+    {
+     "takt": 40.2,
+     "bild": "hoch_021_besiegt_2.jpg"
+    },
+    {
+     "takt": 40.6,
+     "bild": "hoch_022_besiegt_3.jpg"
+    },
+    {
+     "takt": 41.2,
+     "eingabe": "tippe skPill",
+     "ziel": "Talentpunkt (+N)",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 28,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 17.27,
+      "y": 24.81,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.",
+       "⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐",
+       "📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 42.4,
+     "bild": "hoch_023_talente.jpg"
+    },
+    {
+     "takt": 42.9,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 28,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 17.27,
+      "y": 24.81,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 43.4,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 28,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 17.27,
+      "y": 24.81,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 44.1,
+     "bild": "hoch_024_talente_verteilt.jpg"
+    },
+    {
+     "takt": 44.3,
+     "eingabe": "tippe btnBagClose",
+     "ziel": "Rucksack zu",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 28,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 17.27,
+      "y": 24.81,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 46,
+     "eingabe": "halte Finger (368,420) 0.9 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 28,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 19.75,
+      "y": 22.12,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 47.5,
+     "eingabe": "halte Finger (353,372) 1.0 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 29,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 20.57,
+      "y": 17,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 47.8,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 49,
+     "eingabe": "halte Finger (357,468) 0.9 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 29,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 24.37,
+      "y": 15.05,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 51,
+     "eingabe": "halte Finger (365,520) 1.2 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 41,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 30.66,
+      "y": 15.24,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 51.3,
+     "ereignisse": [
+      "Münzen+12"
+     ]
+    },
+    {
+     "takt": 51.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 43,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 30.67,
+      "y": 15.24,
+      "toasts": [
+       "⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 51.9,
+     "ereignisse": [
+      "besiegt+2",
+      "Münzen+2",
+      "LEVEL 3"
+     ]
+    },
+    {
+     "takt": 52.5,
+     "bild": "hoch_025_besiegt_1.jpg"
+    },
+    {
+     "takt": 53.1,
+     "bild": "hoch_026_besiegt_2.jpg"
+    },
+    {
+     "takt": 53.7,
+     "bild": "hoch_027_besiegt_3.jpg"
+    },
+    {
+     "takt": 54.3,
+     "eingabe": "tippe skPill",
+     "ziel": "Talentpunkt (+N)",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 50,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 30.67,
+      "y": 15.24,
+      "toasts": [
+       "⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 55.3,
+     "bild": "hoch_028_talente.jpg"
+    },
+    {
+     "takt": 55.8,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 50,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 30.67,
+      "y": 15.24,
+      "toasts": [],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 56.3,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 50,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 30.67,
+      "y": 15.24,
+      "toasts": [],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 57,
+     "bild": "hoch_029_talente_verteilt.jpg"
+    },
+    {
+     "takt": 57.3,
+     "eingabe": "tippe btnBagClose",
+     "ziel": "Rucksack zu",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 50,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 30.67,
+      "y": 15.24,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 57.8,
+     "ereignisse": [
+      "Münzen+7"
+     ]
+    },
+    {
+     "takt": 59.3,
+     "eingabe": "halte Finger (356,514) 1.2 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 50,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 36.35,
+      "y": 15.38,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 61.6,
+     "eingabe": "halte Finger (177,592) 1.6 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 50,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 36.38,
+      "y": 15.38,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 64,
+     "eingabe": "halte Finger (164,601) 1.7 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 50,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 36.38,
+      "y": 15.38,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 64.3,
+     "eingabe": "tippe Boden (164,601)",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 50,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 36.44,
+      "y": 15.38,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 68.1,
+     "eingabe": "halte Finger (34,460) 0.9 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 52,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.92,
+      "y": 25.64,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 68.3,
+     "ereignisse": [
+      "Münzen+2"
+     ]
+    },
+    {
+     "takt": 69.1,
+     "eingabe": "halte Finger (118,457) 0.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 52,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.26,
+      "y": 28.23,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 69.8,
+     "eingabe": "halte Finger (162,455) 0.3 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 52,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.57,
+      "y": 29.76,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 70.9,
+     "eingabe": "halte Finger (149,464) 0.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 52,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 39.97,
+      "y": 31.92,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 73.4,
+     "eingabe": "halte Finger (248,615) 1.8 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 52,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.34,
+      "y": 39.19,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 73.9,
+     "eingabe": "tippe Boden (179,600)",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 52,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 3,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.43,
+      "y": 39.36,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 74.3,
+     "eingabe": "tippe Boden (169,394)",
+     "ziel": "Gegner boss",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 52,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 3,
+      "kills": 5,
+      "schaden": 2,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.68,
+      "y": 40.9,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 74.7,
+     "bild": "hoch_030_boss_auftritt_1.jpg"
+    },
+    {
+     "takt": 75.3,
+     "bild": "hoch_031_boss_auftritt_2.jpg"
+    },
+    {
+     "takt": 75.9,
+     "bild": "hoch_032_boss_auftritt_3.jpg"
+    },
+    {
+     "takt": 76.5,
+     "bild": "hoch_033_boss_auftritt_4.jpg"
+    },
+    {
+     "takt": 79.3,
+     "bild": "hoch_034_boss_kampf_1.jpg"
+    },
+    {
+     "takt": 79.7,
+     "bild": "hoch_035_boss_kampf_2.jpg"
+    },
+    {
+     "takt": 80,
+     "bild": "hoch_036_boss_kampf_3.jpg"
+    },
+    {
+     "takt": 80.3,
+     "ereignisse": [
+      "getroffen −2"
+     ]
+    },
+    {
+     "takt": 80.6,
+     "bild": "hoch_037_getroffen_1.jpg"
+    },
+    {
+     "takt": 81.3,
+     "bild": "hoch_038_getroffen_2.jpg"
+    },
+    {
+     "takt": 81.7,
+     "bild": "hoch_039_getroffen_3.jpg"
+    },
+    {
+     "takt": 82,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 52,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 5,
+      "kills": 5,
+      "schaden": 6,
+      "boss": "Moosbart 228",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 40.14,
+      "y": 39.21,
+      "toasts": [],
+      "fenster": [],
+      "banner": "PHASE 2!"
+     }
+    },
+    {
+     "takt": 82.2,
+     "ereignisse": [
+      "getroffen −2"
+     ]
+    },
+    {
+     "takt": 82.5,
+     "bild": "hoch_040_getroffen_1.jpg"
+    },
+    {
+     "takt": 83,
+     "bild": "hoch_041_getroffen_2.jpg"
+    },
+    {
+     "takt": 83.3,
+     "bild": "hoch_042_getroffen_3.jpg"
+    },
+    {
+     "takt": 83.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 52,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 5,
+      "kills": 5,
+      "schaden": 6,
+      "boss": "Moosbart 228",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 35.06,
+      "y": 39.87,
+      "toasts": [],
+      "fenster": [],
+      "banner": "PHASE 2!"
+     }
+    },
+    {
+     "takt": 83.8,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 84.2,
+     "bild": "hoch_043_besiegt_1.jpg"
+    },
+    {
+     "takt": 84.7,
+     "bild": "hoch_044_besiegt_2.jpg"
+    },
+    {
+     "takt": 85.2,
+     "bild": "hoch_045_besiegt_3.jpg"
+    },
+    {
+     "takt": 85.3,
+     "eingabe": "tippe Boden (289,458)",
+     "ziel": "Gegner boss",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 2,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 54,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 6,
+      "gegner": 6,
+      "kills": 6,
+      "schaden": 8,
+      "boss": "Moosbart 228",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 35.09,
+      "y": 39.87,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 85.5,
+     "ereignisse": [
+      "getroffen −2",
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 85.9,
+     "bild": "hoch_046_getroffen_1.jpg"
+    },
+    {
+     "takt": 86.4,
+     "bild": "hoch_047_getroffen_2.jpg"
+    },
+    {
+     "takt": 86.9,
+     "bild": "hoch_048_getroffen_3.jpg"
+    },
+    {
+     "takt": 87.1,
+     "eingabe": "tippe bPot",
+     "ziel": "wenig Leben",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 57,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 4,
+      "kills": 8,
+      "schaden": 8,
+      "boss": "Moosbart 200",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.4,
+      "y": 39.57,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 87.3,
+     "ereignisse": [
+      "besiegt+2",
+      "Münzen+3"
+     ]
+    },
+    {
+     "takt": 87.5,
+     "bild": "hoch_049_besiegt_1.jpg"
+    },
+    {
+     "takt": 87.9,
+     "bild": "hoch_050_besiegt_2.jpg"
+    },
+    {
+     "takt": 88.3,
+     "bild": "hoch_051_besiegt_3.jpg"
+    },
+    {
+     "takt": 88.5,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 57,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 4,
+      "kills": 8,
+      "schaden": 8,
+      "boss": "Moosbart 172",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.4,
+      "y": 39.57,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 88.7,
+     "ereignisse": [
+      "getroffen −2"
+     ]
+    },
+    {
+     "takt": 89,
+     "bild": "hoch_052_getroffen_1.jpg"
+    },
+    {
+     "takt": 89.4,
+     "bild": "hoch_053_getroffen_2.jpg"
+    },
+    {
+     "takt": 89.8,
+     "bild": "hoch_054_getroffen_3.jpg"
+    },
+    {
+     "takt": 90.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 57,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 4,
+      "kills": 8,
+      "schaden": 10,
+      "boss": "Moosbart 130",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.17,
+      "y": 39.6,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 90.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 57,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 4,
+      "kills": 8,
+      "schaden": 10,
+      "boss": "Moosbart 130",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.17,
+      "y": 39.6,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 90.9,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 57,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 4,
+      "kills": 8,
+      "schaden": 10,
+      "boss": "Moosbart 102",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 36.81,
+      "y": 39.65,
+      "toasts": [],
+      "fenster": [],
+      "banner": "WUT-PHASE! 🔥"
+     }
+    },
+    {
+     "takt": 91.3,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 57,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 4,
+      "kills": 8,
+      "schaden": 10,
+      "boss": "Moosbart 102",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 36.7,
+      "y": 39.66,
+      "toasts": [],
+      "fenster": [],
+      "banner": "WUT-PHASE! 🔥"
+     }
+    },
+    {
+     "takt": 91.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 57,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 4,
+      "kills": 8,
+      "schaden": 10,
+      "boss": "Moosbart 102",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 36.7,
+      "y": 39.66,
+      "toasts": [],
+      "fenster": [],
+      "banner": "WUT-PHASE! 🔥"
+     }
+    },
+    {
+     "takt": 92.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 57,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 4,
+      "kills": 8,
+      "schaden": 10,
+      "boss": "Moosbart 102",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 36.7,
+      "y": 39.66,
+      "toasts": [],
+      "fenster": [],
+      "banner": "WUT-PHASE! 🔥"
+     }
+    },
+    {
+     "takt": 92.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 57,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 8,
+      "schaden": 10,
+      "boss": "Moosbart 102",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 36.7,
+      "y": 39.66,
+      "toasts": [],
+      "fenster": [],
+      "banner": "WUT-PHASE! 🔥"
+     }
+    },
+    {
+     "takt": 93.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 57,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 8,
+      "schaden": 10,
+      "boss": "Moosbart 88",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 36.7,
+      "y": 39.66,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 93.9,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 6,
+      "kills": 9,
+      "schaden": 10,
+      "boss": "Moosbart 74",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 35.97,
+      "y": 39.75,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 94.1,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 94.5,
+     "bild": "hoch_055_besiegt_1.jpg"
+    },
+    {
+     "takt": 94.9,
+     "bild": "hoch_056_besiegt_2.jpg"
+    },
+    {
+     "takt": 95.3,
+     "bild": "hoch_057_besiegt_3.jpg"
+    },
+    {
+     "takt": 95.4,
+     "eingabe": "tippe Boden (309,465)",
+     "ziel": "Gegner boss",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 6,
+      "kills": 9,
+      "schaden": 10,
+      "boss": "Moosbart 74",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 31.53,
+      "y": 40.33,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 96,
+     "eingabe": "tippe Boden (136,459)",
+     "ziel": "Gegner slime",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 6,
+      "kills": 9,
+      "schaden": 10,
+      "boss": "Moosbart 74",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.16,
+      "y": 40.01,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 96.5,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 59,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 5,
+      "kills": 10,
+      "schaden": 10,
+      "boss": "Moosbart 60",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.8,
+      "y": 40.47,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 96.7,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 97.1,
+     "bild": "hoch_058_besiegt_1.jpg"
+    },
+    {
+     "takt": 97.4,
+     "bild": "hoch_059_besiegt_2.jpg"
+    },
+    {
+     "takt": 97.9,
+     "bild": "hoch_060_besiegt_3.jpg"
+    },
+    {
+     "takt": 98.3,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 4,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 61,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 7,
+      "kills": 11,
+      "schaden": 12,
+      "boss": "Moosbart 46",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.58,
+      "y": 40.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 98.6,
+     "ereignisse": [
+      "besiegt+1",
+      "getroffen −2",
+      "Münzen+2"
+     ]
+    },
+    {
+     "takt": 99.1,
+     "bild": "hoch_061_besiegt_1.jpg"
+    },
+    {
+     "takt": 99.5,
+     "bild": "hoch_062_besiegt_2.jpg"
+    },
+    {
+     "takt": 99.8,
+     "bild": "hoch_063_besiegt_3.jpg"
+    },
+    {
+     "takt": 100.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 2,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 63,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 5,
+      "gegner": 6,
+      "kills": 12,
+      "schaden": 14,
+      "boss": "Moosbart 32",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.35,
+      "y": 40.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 100.3,
+     "ereignisse": [
+      "besiegt+1",
+      "getroffen −2",
+      "Münzen+2"
+     ]
+    },
+    {
+     "takt": 100.6,
+     "bild": "hoch_064_besiegt_1.jpg"
+    },
+    {
+     "takt": 101.1,
+     "bild": "hoch_065_besiegt_2.jpg"
+    },
+    {
+     "takt": 101.5,
+     "bild": "hoch_066_besiegt_3.jpg"
+    },
+    {
+     "takt": 101.7,
+     "eingabe": "tippe bPot",
+     "ziel": "wenig Leben",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 63,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 12,
+      "schaden": 14,
+      "boss": "Moosbart 32",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.35,
+      "y": 40.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 102.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 63,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 12,
+      "schaden": 14,
+      "boss": "Moosbart 18",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.35,
+      "y": 40.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 102.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 63,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 4,
+      "gegner": 6,
+      "kills": 12,
+      "schaden": 14,
+      "boss": "Moosbart 18",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.35,
+      "y": 40.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 102.9,
+     "ereignisse": [
+      "getroffen −2"
+     ]
+    },
+    {
+     "takt": 103.3,
+     "bild": "hoch_067_getroffen_1.jpg"
+    },
+    {
+     "takt": 103.6,
+     "bild": "hoch_068_getroffen_2.jpg"
+    },
+    {
+     "takt": 104,
+     "bild": "hoch_069_getroffen_3.jpg"
+    },
+    {
+     "takt": 104.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 9,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 64,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 13,
+      "schaden": 16,
+      "boss": "Moosbart 4",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.17,
+      "y": 40.67,
+      "toasts": [
+       "⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 104.4,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+1",
+      "LEVEL 4"
+     ]
+    },
+    {
+     "takt": 104.8,
+     "bild": "hoch_070_besiegt_1.jpg"
+    },
+    {
+     "takt": 105.2,
+     "bild": "hoch_071_besiegt_2.jpg"
+    },
+    {
+     "takt": 105.5,
+     "bild": "hoch_072_besiegt_3.jpg"
+    },
+    {
+     "takt": 105.9,
+     "eingabe": "tippe skPill",
+     "ziel": "Talentpunkt (+N)",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 65,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 13,
+      "schaden": 18,
+      "boss": "Moosbart 4",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.17,
+      "y": 40.67,
+      "toasts": [
+       "⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 106.9,
+     "bild": "hoch_073_talente.jpg"
+    },
+    {
+     "takt": 107.2,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 65,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 13,
+      "schaden": 18,
+      "boss": "Moosbart 4",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.17,
+      "y": 40.67,
+      "toasts": [
+       "⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 107.8,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 65,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 13,
+      "schaden": 18,
+      "boss": "Moosbart 4",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.17,
+      "y": 40.67,
+      "toasts": [],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 108.4,
+     "bild": "hoch_074_talente_verteilt.jpg"
+    },
+    {
+     "takt": 108.8,
+     "eingabe": "tippe btnBagClose",
+     "ziel": "Rucksack zu",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 65,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 13,
+      "schaden": 18,
+      "boss": "Moosbart 4",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 34.17,
+      "y": 40.67,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 109.3,
+     "ereignisse": [
+      "getroffen −2",
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 109.7,
+     "bild": "hoch_075_getroffen_1.jpg"
+    },
+    {
+     "takt": 110.2,
+     "bild": "hoch_076_getroffen_2.jpg"
+    },
+    {
+     "takt": 110.6,
+     "bild": "hoch_077_getroffen_3.jpg"
+    },
+    {
+     "takt": 110.8,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 5,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 65,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 4,
+      "gegner": 7,
+      "kills": 13,
+      "schaden": 20,
+      "boss": "Moosbart 4",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 33.85,
+      "y": 41.33,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 111,
+     "ereignisse": [
+      "getroffen −2"
+     ]
+    },
+    {
+     "takt": 111.2,
+     "bild": "hoch_078_getroffen_1.jpg"
+    },
+    {
+     "takt": 111.6,
+     "bild": "hoch_079_getroffen_2.jpg"
+    },
+    {
+     "takt": 112,
+     "bild": "hoch_080_getroffen_3.jpg"
+    },
+    {
+     "takt": 112.2,
+     "eingabe": "tippe Boden (319,398)",
+     "ziel": "Gegner boss",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 3,
+      "maxHp": 9,
+      "lvl": 4,
+      "gold": 65,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 4,
+      "gegner": 8,
+      "kills": 13,
+      "schaden": 22,
+      "boss": "Moosbart 4",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 31.83,
+      "y": 45.57,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 112.4,
+     "ereignisse": [
+      "getroffen −2"
+     ]
+    },
+    {
+     "takt": 112.6,
+     "bild": "hoch_081_getroffen_1.jpg"
+    },
+    {
+     "takt": 113.1,
+     "bild": "hoch_082_getroffen_2.jpg"
+    },
+    {
+     "takt": 113.5,
+     "bild": "hoch_083_getroffen_3.jpg"
+    },
+    {
+     "takt": 113.8,
+     "eingabe": "tippe bPot",
+     "ziel": "wenig Leben",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 67,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 4,
+      "gegner": 2,
+      "kills": 15,
+      "schaden": 22,
+      "boss": null,
+      "phase": 0,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 32.95,
+      "y": 43.11,
+      "toasts": [],
+      "fenster": [],
+      "banner": "MOOSBART BESIEGT!"
+     }
+    },
+    {
+     "takt": 114,
+     "ereignisse": [
+      "besiegt+2",
+      "Münzen+2",
+      "LEVEL 5"
+     ]
+    },
+    {
+     "takt": 114.5,
+     "bild": "hoch_084_besiegt_1.jpg"
+    },
+    {
+     "takt": 115.2,
+     "bild": "hoch_085_besiegt_2.jpg"
+    },
+    {
+     "takt": 115.6,
+     "bild": "hoch_086_besiegt_3.jpg"
+    },
+    {
+     "takt": 116.5,
+     "eingabe": "tippe skPill",
+     "ziel": "Talentpunkt (+N)",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 94,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 2,
+      "kills": 15,
+      "schaden": 22,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 32.95,
+      "y": 43.1,
+      "toasts": [
+       "🦌Neues Kostüm: Waldhüter!epischAnziehen",
+       "💪 Du bist schon topfit!"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 117.7,
+     "bild": "hoch_087_talente.jpg"
+    },
+    {
+     "takt": 118.1,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 94,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 2,
+      "kills": 15,
+      "schaden": 22,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 32.95,
+      "y": 43.1,
+      "toasts": [
+       "🦌Neues Kostüm: Waldhüter!epischAnziehen",
+       "💪 Du bist schon topfit!"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 118.7,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 94,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 2,
+      "kills": 15,
+      "schaden": 22,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 32.95,
+      "y": 43.1,
+      "toasts": [
+       "🦌Neues Kostüm: Waldhüter!epischAnziehen",
+       "💪 Du bist schon topfit!",
+       "🍄 Pilzhut! Sieht super aus · ❤️+2"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 119.5,
+     "bild": "hoch_088_talente_verteilt.jpg"
+    },
+    {
+     "takt": 119.8,
+     "eingabe": "tippe btnBagClose",
+     "ziel": "Rucksack zu",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 95,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 4,
+      "gegner": 2,
+      "kills": 15,
+      "schaden": 22,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 32.95,
+      "y": 43.1,
+      "toasts": [
+       "🦌Neues Kostüm: Waldhüter!epischAnziehen",
+       "🍄 Pilzhut! Sieht super aus · ❤️+2"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 120.4,
+     "bild": "hoch_089_boss_sieg_1.jpg"
+    },
+    {
+     "takt": 121,
+     "bild": "hoch_090_boss_sieg_2.jpg"
+    },
+    {
+     "takt": 121.7,
+     "bild": "hoch_091_boss_sieg_3.jpg"
+    },
+    {
+     "takt": 122.3,
+     "bild": "hoch_092_boss_sieg_4.jpg"
+    },
+    {
+     "takt": 122.8,
+     "bild": "hoch_093_boss_sieg_5.jpg"
+    },
+    {
+     "takt": 125.5,
+     "bild": "hoch_094_treppe_offen_1.jpg"
+    },
+    {
+     "takt": 125.9,
+     "bild": "hoch_095_treppe_offen_2.jpg"
+    },
+    {
+     "takt": 126.6,
+     "bild": "hoch_096_treppe_offen_3.jpg"
+    },
+    {
+     "takt": 129.5,
+     "eingabe": "Test-Abkürzung: Ebene 5, 3 ❤️, 0 🧪, 4 Schleime daneben — Spieler tut nichts",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 5,
+      "name": "Die Singenden Kristallgrotten",
+      "hp": 3,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 0,
+      "gegner": 14,
+      "kills": 15,
+      "schaden": 22,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 30.5,
+      "y": 32.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 132.2,
+     "bild": "hoch_097_gefahr.jpg"
+    },
+    {
+     "takt": 132.6,
+     "bild": "hoch_098_niederlage_naht.jpg"
+    },
+    {
+     "takt": 133.9,
+     "bild": "hoch_099_niederlage_naht.jpg"
+    },
+    {
+     "takt": 135.2,
+     "bild": "hoch_100_niederlage_naht.jpg"
+    },
+    {
+     "takt": 136.9,
+     "bild": "hoch_101_niederlage_1.jpg"
+    },
+    {
+     "takt": 137.2,
+     "bild": "hoch_102_niederlage_2.jpg"
+    },
+    {
+     "takt": 137.5,
+     "bild": "hoch_103_niederlage_3.jpg"
+    },
+    {
+     "takt": 137.5,
+     "eingabe": "Niederlage",
+     "ziel": "",
+     "zustand": {
+      "screen": "dead",
+      "ebene": 5,
+      "name": "Die Singenden Kristallgrotten",
+      "hp": 0,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 0,
+      "gegner": 14,
+      "kills": 15,
+      "schaden": 26,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 30.51,
+      "y": 32.27,
+      "toasts": [],
+      "fenster": [
+       "scrDead"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 137.8,
+     "eingabe": "tippe btnRevive",
+     "ziel": "Weiterspielen nach Niederlage",
+     "zustand": {
+      "screen": "dead",
+      "ebene": 5,
+      "name": "Die Singenden Kristallgrotten",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 14,
+      "kills": 15,
+      "schaden": 26,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 30.51,
+      "y": 32.27,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 140.2,
+     "bild": "hoch_104_nach_niederlage_stadt_1.jpg"
+    },
+    {
+     "takt": 140.5,
+     "bild": "hoch_105_nach_niederlage_stadt_2.jpg"
+    },
+    {
+     "takt": 141,
+     "bild": "hoch_106_nach_niederlage_stadt_3.jpg"
+    },
+    {
+     "takt": 143.8,
+     "eingabe": "Test-Abkürzung: Ebene 20 (KK.goto)",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 12,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2145",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 12.5,
+      "y": 10.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 143.9,
+     "bild": "hoch_107_ebene20.jpg"
+    },
+    {
+     "takt": 144,
+     "eingabe": "Test-Abkürzung: in die Arena gestellt, unverwundbar",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 12,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2145",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 46,
+      "y": 46,
+      "toasts": [
+       "Besiege den Kellerkönig — dann öffnet sich das ✨ 20. Portal!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 149.9,
+     "bild": "hoch_108_koenig_auftritt_1.jpg"
+    },
+    {
+     "takt": 150.6,
+     "bild": "hoch_109_koenig_auftritt_2.jpg"
+    },
+    {
+     "takt": 151.2,
+     "bild": "hoch_110_koenig_auftritt_3.jpg"
+    },
+    {
+     "takt": 154,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 13,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2145",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 154.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2129",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 155,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2113",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 155.5,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2113",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 156,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2097",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 156.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2097",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 156.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2081",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 157.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2081",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 157.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2065",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 158.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2065",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 158.5,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2033",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 158.9,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2033",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 159.3,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2017",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 159.7,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2017",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 160.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2017",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 160.5,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 2001",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 160.9,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 19,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 1985",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 161.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 19,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 1985",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 161.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 19,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 1985",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 161.9,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 5,
+      "gold": 96,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 19,
+      "kills": 15,
+      "schaden": 26,
+      "boss": "Kellerkönig 1969",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 162.5,
+     "bild": "hoch_111_koenig_kampf_1.jpg"
+    },
+    {
+     "takt": 162.9,
+     "bild": "hoch_112_koenig_kampf_2.jpg"
+    },
+    {
+     "takt": 163.4,
+     "bild": "hoch_113_koenig_kampf_3.jpg"
+    },
+    {
+     "takt": 163.7,
+     "eingabe": "Test-Abkürzung: Kellerkönig besiegt (KK.kill)",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 14,
+      "maxHp": 14,
+      "lvl": 7,
+      "gold": 97,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 12,
+      "kills": 16,
+      "schaden": 26,
+      "boss": null,
+      "phase": 0,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 164.3,
+     "bild": "hoch_114_koenig_sieg_1.jpg"
+    },
+    {
+     "takt": 165.1,
+     "bild": "hoch_115_koenig_sieg_2.jpg"
+    },
+    {
+     "takt": 165.9,
+     "bild": "hoch_116_koenig_sieg_3.jpg"
+    },
+    {
+     "takt": 166.8,
+     "bild": "hoch_117_koenig_sieg_4.jpg"
+    },
+    {
+     "takt": 170.2,
+     "bild": "hoch_118_sieg_bildschirm_1.jpg"
+    },
+    {
+     "takt": 170.6,
+     "bild": "hoch_119_sieg_bildschirm_2.jpg"
+    },
+    {
+     "takt": 171,
+     "bild": "hoch_120_sieg_bildschirm_3.jpg"
+    },
+    {
+     "takt": 171,
+     "eingabe": "Siegesbildschirm",
+     "ziel": "",
+     "zustand": {
+      "screen": "win",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 16,
+      "maxHp": 16,
+      "lvl": 7,
+      "gold": 172,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 2,
+      "gegner": 12,
+      "kills": 16,
+      "schaden": 26,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [
+       "🔥Neues Kostüm: Phönix!mythisch ✨Anziehen",
+       "👑 Königskrone! Sieht super aus · ❤️+2"
+      ],
+      "fenster": [
+       "scrWin"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 171.3,
+     "eingabe": "tippe btnWinMenu",
+     "ziel": "Zum Menü",
+     "zustand": {
+      "screen": "menu",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 16,
+      "maxHp": 16,
+      "lvl": 7,
+      "gold": 172,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 2,
+      "gegner": 12,
+      "kills": 16,
+      "schaden": 26,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [
+       "🔥Neues Kostüm: Phönix!mythisch ✨Anziehen",
+       "👑 Königskrone! Sieht super aus · ❤️+2"
+      ],
+      "fenster": [
+       "scrMenu"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 172.8,
+     "bild": "hoch_121_menue_nach_sieg.jpg"
+    },
+    {
+     "takt": 173,
+     "eingabe": "tippe btnNew",
+     "ziel": "Neues Spiel nach Sieg",
+     "zustand": {
+      "screen": "menu",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 16,
+      "maxHp": 16,
+      "lvl": 7,
+      "gold": 172,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 2,
+      "gegner": 12,
+      "kills": 16,
+      "schaden": 26,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [
+       "⭐ Level 6! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase",
+       "⭐ Level 7! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrConfirm"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 174.1,
+     "bild": "hoch_122_neu_frage.jpg"
+    },
+    {
+     "takt": 174.2,
+     "eingabe": "tippe btnYes",
+     "ziel": "Ja, ersetzen",
+     "zustand": {
+      "screen": "create",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 16,
+      "maxHp": 16,
+      "lvl": 7,
+      "gold": 172,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 2,
+      "gegner": 12,
+      "kills": 16,
+      "schaden": 26,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [
+       "⭐ Level 6! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase",
+       "⭐ Level 7! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 175.3,
+     "eingabe": "tippe btnGo",
+     "ziel": "Los",
+     "zustand": {
+      "screen": "create",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 16,
+      "maxHp": 16,
+      "lvl": 7,
+      "gold": 172,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 2,
+      "gegner": 12,
+      "kills": 16,
+      "schaden": 26,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [
+       "⭐ Level 7! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 178,
+     "bild": "hoch_123_neustart_1.jpg"
+    },
+    {
+     "takt": 178.3,
+     "bild": "hoch_124_neustart_2.jpg"
+    },
+    {
+     "takt": 178.6,
+     "bild": "hoch_125_neustart_3.jpg"
+    },
+    {
+     "takt": 178.7,
+     "eingabe": "Neustart fertig",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 26,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 0,
+      "oma": "Hallo Wölkchen! Ich bin Oma Pilzhut. 👆 Tipp irgendwo auf den Boden, um zu laufe",
+      "x": 16.5,
+      "y": 13.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    }
+   ],
+   "fehler": [],
+   "abbruch": null,
+   "knoepfe": {
+    "btnNew": {
+     "w": 328,
+     "h": 56,
+     "x": 31,
+     "y": 422
+    },
+    "btnGo": {
+     "w": 336,
+     "h": 56,
+     "x": 27,
+     "y": 763
+    },
+    "bAtk": {
+     "w": 86,
+     "h": 86,
+     "x": 292,
+     "y": 742
+    },
+    "bSpec": {
+     "w": 77,
+     "h": 77,
+     "x": 159,
+     "y": 609
+    },
+    "skPill": {
+     "w": 28,
+     "h": 16,
+     "x": 55,
+     "y": 51
+    },
+    "btnBagClose": {
+     "w": 328,
+     "h": 56,
+     "x": 31,
+     "y": 763
+    },
+    "bDash": {
+     "w": 64,
+     "h": 64,
+     "x": 304,
+     "y": 660
+    },
+    "bPot": {
+     "w": 58,
+     "h": 58,
+     "x": 228,
+     "y": 678
+    },
+    "btnRevive": {
+     "w": 328,
+     "h": 56,
+     "x": 31,
+     "y": 440
+    },
+    "btnWinMenu": {
+     "w": 328,
+     "h": 58,
+     "x": 31,
+     "y": 605
+    },
+    "btnYes": {
+     "w": 328,
+     "h": 56,
+     "x": 31,
+     "y": 404
+    }
+   },
+   "dauer": 178.7
+  },
+  "quer": {
+   "spur": [
+    {
+     "takt": 2.8,
+     "eingabe": "geladen",
+     "ziel": "",
+     "zustand": {
+      "screen": "menu",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrMenu"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 3.1,
+     "bild": "quer_001_menue.jpg"
+    },
+    {
+     "takt": 3.9,
+     "eingabe": "tippe btnNew",
+     "ziel": "Neues Spiel",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 4.8,
+     "eingabe": "tippe btnGo",
+     "ziel": "Los",
+     "zustand": {
+      "screen": "create",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": -1,
+      "oma": "",
+      "x": 16.9,
+      "y": 11.9,
+      "toasts": [],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 9,
+     "eingabe": "Test-Abkürzung: Ebene 3 direkt (KK.goto)",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 9,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 33.5,
+      "y": 32.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 9.4,
+     "bild": "quer_002_ebene3.jpg"
+    },
+    {
+     "takt": 9.4,
+     "eingabe": "Test-Abkürzung: neben die Treppe gestellt",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 9,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 32,
+      "y": 16.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 10.4,
+     "bild": "quer_003_vor_treppe.jpg"
+    },
+    {
+     "takt": 10.6,
+     "eingabe": "tippe Boden (487,271)",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 3,
+      "name": "Der Glühwürmchen-Hain",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 3,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 9,
+      "kills": 0,
+      "schaden": 0,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 32.06,
+      "y": 16.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 14.1,
+     "eingabe": "halte Finger (698,100) 2.2 s",
+     "ziel": "Treppe",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 5,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 18.37,
+      "y": 33.19,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 15,
+     "bild": "quer_004_ebenenwechsel_1.jpg"
+    },
+    {
+     "takt": 15.5,
+     "bild": "quer_005_ebenenwechsel_2.jpg"
+    },
+    {
+     "takt": 16,
+     "bild": "quer_006_ebenenwechsel_3.jpg"
+    },
+    {
+     "takt": 16.6,
+     "bild": "quer_007_ebenenwechsel_4.jpg"
+    },
+    {
+     "takt": 18.4,
+     "bild": "quer_008_ebene4_1.jpg"
+    },
+    {
+     "takt": 18.8,
+     "bild": "quer_009_ebene4_2.jpg"
+    },
+    {
+     "takt": 19.2,
+     "bild": "quer_010_ebene4_3.jpg"
+    },
+    {
+     "takt": 19.3,
+     "eingabe": "Test-Abkürzung: Schwert +8, 3 Tränke dazu (Boss-Kampf kürzer)",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 5,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 18.36,
+      "y": 33.15,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 19.3,
+     "ereignisse": [
+      "Münzen+5"
+     ]
+    },
+    {
+     "takt": 19.6,
+     "bild": "quer_011_Münzen_1.jpg"
+    },
+    {
+     "takt": 20.1,
+     "bild": "quer_012_Münzen_2.jpg"
+    },
+    {
+     "takt": 20.4,
+     "bild": "quer_013_Münzen_3.jpg"
+    },
+    {
+     "takt": 22.4,
+     "eingabe": "halte Finger (497,82) 1.8 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 5,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 15.38,
+      "y": 26.2,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 22.8,
+     "eingabe": "tippe Boden (317,196)",
+     "ziel": "Gegner slime",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 5,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 0,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 15.21,
+      "y": 26.2,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 23.3,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 5,
+      "ammo": 16,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 6,
+      "kills": 1,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 14.07,
+      "y": 26.29,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 23.6,
+     "ereignisse": [
+      "besiegt+1"
+     ]
+    },
+    {
+     "takt": 23.9,
+     "bild": "quer_014_besiegt_1.jpg"
+    },
+    {
+     "takt": 24.4,
+     "bild": "quer_015_besiegt_2.jpg"
+    },
+    {
+     "takt": 24.8,
+     "bild": "quer_016_besiegt_3.jpg"
+    },
+    {
+     "takt": 25.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 16,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 5,
+      "kills": 2,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 13.75,
+      "y": 26.32,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 25.4,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+11",
+      "LEVEL 2"
+     ]
+    },
+    {
+     "takt": 25.6,
+     "bild": "quer_017_besiegt_1.jpg"
+    },
+    {
+     "takt": 25.9,
+     "bild": "quer_018_besiegt_2.jpg"
+    },
+    {
+     "takt": 26.3,
+     "bild": "quer_019_besiegt_3.jpg"
+    },
+    {
+     "takt": 26.6,
+     "eingabe": "tippe skPill",
+     "ziel": "Talentpunkt (+N)",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 16,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 5,
+      "kills": 2,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 13.75,
+      "y": 26.32,
+      "toasts": [
+       "⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 27.6,
+     "bild": "quer_020_talente.jpg"
+    },
+    {
+     "takt": 27.9,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 16,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 5,
+      "kills": 2,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 13.75,
+      "y": 26.32,
+      "toasts": [
+       "⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 28.3,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 16,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 5,
+      "kills": 2,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 13.75,
+      "y": 26.32,
+      "toasts": [
+       "⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 28.9,
+     "bild": "quer_021_talente_verteilt.jpg"
+    },
+    {
+     "takt": 29.2,
+     "eingabe": "tippe btnBagClose",
+     "ziel": "Rucksack zu",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 16,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 5,
+      "kills": 2,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 13.75,
+      "y": 26.32,
+      "toasts": [
+       "⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐",
+       "✨ Glitzerstein! Blasen-Schaden +1"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 31.5,
+     "eingabe": "halte Finger (595,145) 1.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 16,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 5,
+      "kills": 2,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 12.29,
+      "y": 19.95,
+      "toasts": [
+       "✨ Glitzerstein! Blasen-Schaden +1"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 31.9,
+     "eingabe": "tippe Boden (534,129)",
+     "ziel": "Gegner slime",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 16,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 5,
+      "kills": 2,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 12.24,
+      "y": 19.76,
+      "toasts": [
+       "✨ Glitzerstein! Blasen-Schaden +1"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 32.5,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 7,
+      "maxHp": 7,
+      "lvl": 2,
+      "gold": 16,
+      "ammo": 19,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 5,
+      "kills": 2,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 11.71,
+      "y": 16.92,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 33.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 16,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 11.28,
+      "y": 15.85,
+      "toasts": [
+       "⚔️ Schärfer! Schaden +1 (jetzt 14)"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 33.4,
+     "ereignisse": [
+      "besiegt+1",
+      "LEVEL 3"
+     ]
+    },
+    {
+     "takt": 33.9,
+     "bild": "quer_022_besiegt_1.jpg"
+    },
+    {
+     "takt": 34.2,
+     "bild": "quer_023_besiegt_2.jpg"
+    },
+    {
+     "takt": 34.6,
+     "bild": "quer_024_besiegt_3.jpg"
+    },
+    {
+     "takt": 34.9,
+     "eingabe": "tippe skPill",
+     "ziel": "Talentpunkt (+N)",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 17,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 11.28,
+      "y": 15.85,
+      "toasts": [
+       "⚔️ Schärfer! Schaden +1 (jetzt 14)"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 36.1,
+     "bild": "quer_025_talente.jpg"
+    },
+    {
+     "takt": 36.6,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 17,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 11.28,
+      "y": 15.85,
+      "toasts": [
+       "⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 37.1,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 17,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 11.28,
+      "y": 15.85,
+      "toasts": [
+       "⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 37.9,
+     "bild": "quer_026_talente_verteilt.jpg"
+    },
+    {
+     "takt": 38.1,
+     "eingabe": "tippe btnBagClose",
+     "ziel": "Rucksack zu",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 17,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 11.28,
+      "y": 15.85,
+      "toasts": [
+       "⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 38.6,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 40.4,
+     "eingabe": "halte Finger (495,368) 1.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 18,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 16.6,
+      "y": 19.34,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 40.7,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 42.5,
+     "eingabe": "halte Finger (450,363) 1.4 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 19,
+      "ammo": 20,
+      "spec": 0,
+      "tr": 7,
+      "gegner": 4,
+      "kills": 3,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 22.04,
+      "y": 23.42,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 42.7,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 44.7,
+     "eingabe": "halte Finger (588,367) 1.8 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 20,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 3,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 28.26,
+      "y": 24.32,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 44.9,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 45.3,
+     "bild": "quer_027_besiegt_1.jpg"
+    },
+    {
+     "takt": 45.7,
+     "bild": "quer_028_besiegt_2.jpg"
+    },
+    {
+     "takt": 46.1,
+     "bild": "quer_029_besiegt_3.jpg"
+    },
+    {
+     "takt": 46.3,
+     "eingabe": "tippe Boden (601,262)",
+     "ziel": "Gegner wichtel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 23,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 3,
+      "kills": 4,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 28.7,
+      "y": 24.07,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 46.5,
+     "ereignisse": [
+      "Münzen+3"
+     ]
+    },
+    {
+     "takt": 46.7,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 25,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 30.38,
+      "y": 23.09,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 46.9,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+2"
+     ]
+    },
+    {
+     "takt": 47.4,
+     "bild": "quer_030_besiegt_1.jpg"
+    },
+    {
+     "takt": 47.9,
+     "bild": "quer_031_besiegt_2.jpg"
+    },
+    {
+     "takt": 48.3,
+     "bild": "quer_032_besiegt_3.jpg"
+    },
+    {
+     "takt": 48.6,
+     "ereignisse": [
+      "Münzen+4"
+     ]
+    },
+    {
+     "takt": 49.4,
+     "eingabe": "halte Finger (363,273) 0.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 30,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 32.85,
+      "y": 24.45,
+      "toasts": [
+       "📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack."
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 49.6,
+     "ereignisse": [
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 50.4,
+     "eingabe": "halte Finger (358,277) 0.6 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 30,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 33.14,
+      "y": 27.6,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 51.5,
+     "eingabe": "halte Finger (359,276) 0.6 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 30,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 33.44,
+      "y": 30.85,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 53.5,
+     "eingabe": "halte Finger (419,363) 1.5 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 30,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 2,
+      "kills": 5,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 37.7,
+      "y": 36.58,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 55.1,
+     "eingabe": "halte Finger (459,366) 1.2 s",
+     "ziel": "Boss-Arena",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 30,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 3,
+      "kills": 5,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.57,
+      "y": 39.37,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 55.4,
+     "eingabe": "tippe Boden (407,219)",
+     "ziel": "Gegner boss",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 8,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 30,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 3,
+      "kills": 5,
+      "schaden": 0,
+      "boss": "Moosbart 354",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.64,
+      "y": 39.45,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 55.9,
+     "bild": "quer_033_boss_auftritt_1.jpg"
+    },
+    {
+     "takt": 56.6,
+     "bild": "quer_034_boss_auftritt_2.jpg"
+    },
+    {
+     "takt": 57.3,
+     "bild": "quer_035_boss_auftritt_3.jpg"
+    },
+    {
+     "takt": 57.8,
+     "bild": "quer_036_boss_auftritt_4.jpg"
+    },
+    {
+     "takt": 60.7,
+     "bild": "quer_037_boss_kampf_1.jpg"
+    },
+    {
+     "takt": 61.1,
+     "bild": "quer_038_boss_kampf_2.jpg"
+    },
+    {
+     "takt": 61.5,
+     "bild": "quer_039_boss_kampf_3.jpg"
+    },
+    {
+     "takt": 61.7,
+     "ereignisse": [
+      "getroffen −2"
+     ]
+    },
+    {
+     "takt": 61.9,
+     "bild": "quer_040_getroffen_1.jpg"
+    },
+    {
+     "takt": 62.3,
+     "bild": "quer_041_getroffen_2.jpg"
+    },
+    {
+     "takt": 62.9,
+     "bild": "quer_042_getroffen_3.jpg"
+    },
+    {
+     "takt": 63.4,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 4,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 204",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 41.48,
+      "y": 39.39,
+      "toasts": [],
+      "fenster": [],
+      "banner": "PHASE 2!"
+     }
+    },
+    {
+     "takt": 63.6,
+     "ereignisse": [
+      "besiegt+1",
+      "Münzen+1"
+     ]
+    },
+    {
+     "takt": 64.2,
+     "bild": "quer_043_besiegt_1.jpg"
+    },
+    {
+     "takt": 64.6,
+     "bild": "quer_044_besiegt_2.jpg"
+    },
+    {
+     "takt": 65.2,
+     "bild": "quer_045_besiegt_3.jpg"
+    },
+    {
+     "takt": 65.3,
+     "eingabe": "tippe Boden (378,182)",
+     "ziel": "Gegner boss",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 4,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 204",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.34,
+      "y": 40.93,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 65.7,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 4,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 204",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.76,
+      "y": 40.35,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 66.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 6,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 179",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.9,
+      "y": 40.05,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 66.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 6,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 179",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.89,
+      "y": 40.05,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 67.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 164",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.82,
+      "y": 40.02,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 67.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 134",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.82,
+      "y": 40.02,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 68.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 119",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.82,
+      "y": 40.02,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 68.5,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 119",
+      "phase": 2,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 42.82,
+      "y": 40.02,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 69,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 89",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.08,
+      "y": 40.11,
+      "toasts": [],
+      "fenster": [],
+      "banner": "WUT-PHASE! 🔥"
+     }
+    },
+    {
+     "takt": 69.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 89",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.27,
+      "y": 40.18,
+      "toasts": [],
+      "fenster": [],
+      "banner": "WUT-PHASE! 🔥"
+     }
+    },
+    {
+     "takt": 69.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 89",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.27,
+      "y": 40.18,
+      "toasts": [],
+      "fenster": [],
+      "banner": "WUT-PHASE! 🔥"
+     }
+    },
+    {
+     "takt": 70.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 89",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.27,
+      "y": 40.18,
+      "toasts": [],
+      "fenster": [],
+      "banner": "WUT-PHASE! 🔥"
+     }
+    },
+    {
+     "takt": 70.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 89",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.27,
+      "y": 40.18,
+      "toasts": [],
+      "fenster": [],
+      "banner": "WUT-PHASE! 🔥"
+     }
+    },
+    {
+     "takt": 71.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 74",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.27,
+      "y": 40.18,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 71.6,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 19,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 7,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 74",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 43.96,
+      "y": 40.42,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 72.1,
+     "eingabe": "tippe bBub",
+     "ziel": "Gegner mittel",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 18,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 74",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.7,
+      "y": 41.95,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 72.5,
+     "eingabe": "tippe Boden (411,203)",
+     "ziel": "Gegner boss",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 18,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 63",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.29,
+      "y": 41.65,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 73.1,
+     "eingabe": "tippe bDash",
+     "ziel": "raus aus Warnkreis",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 18,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 48",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.53,
+      "y": 42.54,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 73.4,
+     "eingabe": "tippe Boden (432,168)",
+     "ziel": "Gegner boss",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 18,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 48",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.69,
+      "y": 44.6,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 73.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 18,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 33",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.7,
+      "y": 44.27,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 74.3,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 18,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 3",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.7,
+      "y": 44.27,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 74.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Gegner nah",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 6,
+      "maxHp": 8,
+      "lvl": 3,
+      "gold": 31,
+      "ammo": 18,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 8,
+      "kills": 6,
+      "schaden": 2,
+      "boss": "Moosbart 3",
+      "phase": 3,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.7,
+      "y": 44.27,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 75,
+     "ereignisse": [
+      "besiegt+2",
+      "Münzen+1",
+      "LEVEL 5"
+     ]
+    },
+    {
+     "takt": 75.5,
+     "bild": "quer_046_besiegt_1.jpg"
+    },
+    {
+     "takt": 76,
+     "bild": "quer_047_besiegt_2.jpg"
+    },
+    {
+     "takt": 77.1,
+     "bild": "quer_048_besiegt_3.jpg"
+    },
+    {
+     "takt": 77.5,
+     "eingabe": "tippe skPill",
+     "ziel": "Talentpunkt (+N)",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 2,
+      "kills": 8,
+      "schaden": 2,
+      "boss": null,
+      "phase": 0,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.7,
+      "y": 44.27,
+      "toasts": [],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 78.6,
+     "bild": "quer_049_talente.jpg"
+    },
+    {
+     "takt": 79.2,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 2,
+      "kills": 8,
+      "schaden": 2,
+      "boss": null,
+      "phase": 0,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.7,
+      "y": 44.27,
+      "toasts": [
+       "⭐ Level 5! +2 Talentpunkte — tipp oben links auf ⭐",
+       "📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.",
+       "⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 79.7,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 2,
+      "kills": 8,
+      "schaden": 2,
+      "boss": null,
+      "phase": 0,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.7,
+      "y": 44.27,
+      "toasts": [
+       "⭐ Level 5! +2 Talentpunkte — tipp oben links auf ⭐",
+       "📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.",
+       "⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 80.6,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 2,
+      "kills": 8,
+      "schaden": 2,
+      "boss": null,
+      "phase": 0,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.7,
+      "y": 44.27,
+      "toasts": [
+       "⭐ Level 5! +2 Talentpunkte — tipp oben links auf ⭐",
+       "📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.",
+       "⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 81.2,
+     "eingabe": "tippe Talent +",
+     "ziel": "",
+     "zustand": {
+      "screen": "bag",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 32,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 2,
+      "kills": 8,
+      "schaden": 2,
+      "boss": null,
+      "phase": 0,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.7,
+      "y": 44.27,
+      "toasts": [],
+      "fenster": [
+       "scrBag"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 81.9,
+     "bild": "quer_050_talente_verteilt.jpg"
+    },
+    {
+     "takt": 82.1,
+     "eingabe": "tippe btnBagClose",
+     "ziel": "Rucksack zu",
+     "zustand": {
+      "screen": "play",
+      "ebene": 4,
+      "name": "Moosbarts Wurzelthron",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 33,
+      "ammo": 20,
+      "spec": 0.333,
+      "tr": 7,
+      "gegner": 2,
+      "kills": 8,
+      "schaden": 2,
+      "boss": null,
+      "phase": 0,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 45.7,
+      "y": 44.27,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 82.8,
+     "bild": "quer_051_boss_sieg_1.jpg"
+    },
+    {
+     "takt": 83.5,
+     "bild": "quer_052_boss_sieg_2.jpg"
+    },
+    {
+     "takt": 84.1,
+     "bild": "quer_053_boss_sieg_3.jpg"
+    },
+    {
+     "takt": 84.8,
+     "bild": "quer_054_boss_sieg_4.jpg"
+    },
+    {
+     "takt": 85.4,
+     "bild": "quer_055_boss_sieg_5.jpg"
+    },
+    {
+     "takt": 88.3,
+     "bild": "quer_056_treppe_offen_1.jpg"
+    },
+    {
+     "takt": 88.7,
+     "bild": "quer_057_treppe_offen_2.jpg"
+    },
+    {
+     "takt": 89.1,
+     "bild": "quer_058_treppe_offen_3.jpg"
+    },
+    {
+     "takt": 92,
+     "eingabe": "Test-Abkürzung: Ebene 5, 3 ❤️, 0 🧪, 4 Schleime daneben — Spieler tut nichts",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 5,
+      "name": "Die Singenden Kristallgrotten",
+      "hp": 3,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 0,
+      "gegner": 14,
+      "kills": 8,
+      "schaden": 2,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 39.5,
+      "y": 28.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 92.3,
+     "bild": "quer_059_gefahr.jpg"
+    },
+    {
+     "takt": 92.7,
+     "bild": "quer_060_niederlage_naht.jpg"
+    },
+    {
+     "takt": 94,
+     "bild": "quer_061_niederlage_naht.jpg"
+    },
+    {
+     "takt": 95.3,
+     "bild": "quer_062_niederlage_naht.jpg"
+    },
+    {
+     "takt": 96.7,
+     "bild": "quer_063_niederlage_1.jpg"
+    },
+    {
+     "takt": 97,
+     "bild": "quer_064_niederlage_2.jpg"
+    },
+    {
+     "takt": 97.3,
+     "bild": "quer_065_niederlage_3.jpg"
+    },
+    {
+     "takt": 97.3,
+     "eingabe": "Niederlage",
+     "ziel": "",
+     "zustand": {
+      "screen": "dead",
+      "ebene": 5,
+      "name": "Die Singenden Kristallgrotten",
+      "hp": 0,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 0,
+      "gegner": 14,
+      "kills": 8,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 39.48,
+      "y": 28.73,
+      "toasts": [],
+      "fenster": [
+       "scrDead"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 97.6,
+     "eingabe": "tippe btnRevive",
+     "ziel": "Weiterspielen nach Niederlage",
+     "zustand": {
+      "screen": "dead",
+      "ebene": 5,
+      "name": "Die Singenden Kristallgrotten",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 14,
+      "kills": 8,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 39.48,
+      "y": 28.73,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 99.8,
+     "bild": "quer_066_nach_niederlage_stadt_1.jpg"
+    },
+    {
+     "takt": 100.2,
+     "bild": "quer_067_nach_niederlage_stadt_2.jpg"
+    },
+    {
+     "takt": 100.5,
+     "bild": "quer_068_nach_niederlage_stadt_3.jpg"
+    },
+    {
+     "takt": 103.3,
+     "eingabe": "Test-Abkürzung: Ebene 20 (KK.goto)",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 12,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2145",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 21.5,
+      "y": 43.5,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 103.5,
+     "bild": "quer_069_ebene20.jpg"
+    },
+    {
+     "takt": 103.5,
+     "eingabe": "Test-Abkürzung: in die Arena gestellt, unverwundbar",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 12,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2145",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 46,
+      "y": 46,
+      "toasts": [
+       "Besiege den Kellerkönig — dann öffnet sich das ✨ 20. Portal!"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 109.9,
+     "bild": "quer_070_koenig_auftritt_1.jpg"
+    },
+    {
+     "takt": 110.6,
+     "bild": "quer_071_koenig_auftritt_2.jpg"
+    },
+    {
+     "takt": 111.3,
+     "bild": "quer_072_koenig_auftritt_3.jpg"
+    },
+    {
+     "takt": 113.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2128",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 114.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2128",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 114.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2111",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 115.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2111",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 115.5,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2094",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 116,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2094",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 116.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2094",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 116.7,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2060",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 117.1,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2043",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 117.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2043",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 118,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2026",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 118.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2026",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 118.8,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2026",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 119.2,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 2009",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 119.6,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 16,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 1992",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 120,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 19,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 1992",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 120.4,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 19,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 1958",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 120.9,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 19,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 1958",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 121.3,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 19,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 1924",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 121.7,
+     "eingabe": "tippe bAtk",
+     "ziel": "Kellerkönig hauen",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 10,
+      "maxHp": 10,
+      "lvl": 5,
+      "gold": 58,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 19,
+      "kills": 8,
+      "schaden": 6,
+      "boss": "Kellerkönig 1924",
+      "phase": 1,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 122.1,
+     "bild": "quer_073_koenig_kampf_1.jpg"
+    },
+    {
+     "takt": 122.4,
+     "bild": "quer_074_koenig_kampf_2.jpg"
+    },
+    {
+     "takt": 122.7,
+     "bild": "quer_075_koenig_kampf_3.jpg"
+    },
+    {
+     "takt": 122.8,
+     "eingabe": "Test-Abkürzung: Kellerkönig besiegt (KK.kill)",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 12,
+      "maxHp": 12,
+      "lvl": 7,
+      "gold": 59,
+      "ammo": 20,
+      "spec": 0.667,
+      "tr": 1,
+      "gegner": 12,
+      "kills": 9,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "versiegelt",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [],
+      "fenster": [],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 123.2,
+     "bild": "quer_076_koenig_sieg_1.jpg"
+    },
+    {
+     "takt": 123.9,
+     "bild": "quer_077_koenig_sieg_2.jpg"
+    },
+    {
+     "takt": 124.7,
+     "bild": "quer_078_koenig_sieg_3.jpg"
+    },
+    {
+     "takt": 125.4,
+     "bild": "quer_079_koenig_sieg_4.jpg"
+    },
+    {
+     "takt": 128.7,
+     "bild": "quer_080_sieg_bildschirm_1.jpg"
+    },
+    {
+     "takt": 129.2,
+     "bild": "quer_081_sieg_bildschirm_2.jpg"
+    },
+    {
+     "takt": 129.6,
+     "bild": "quer_082_sieg_bildschirm_3.jpg"
+    },
+    {
+     "takt": 129.6,
+     "eingabe": "Siegesbildschirm",
+     "ziel": "",
+     "zustand": {
+      "screen": "win",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 14,
+      "maxHp": 14,
+      "lvl": 7,
+      "gold": 134,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 2,
+      "gegner": 12,
+      "kills": 9,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [
+       "🔥Neues Kostüm: Phönix!mythisch ✨Anziehen"
+      ],
+      "fenster": [
+       "scrWin"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 129.9,
+     "eingabe": "tippe btnWinMenu",
+     "ziel": "Zum Menü",
+     "zustand": {
+      "screen": "menu",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 14,
+      "maxHp": 14,
+      "lvl": 7,
+      "gold": 134,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 2,
+      "gegner": 12,
+      "kills": 9,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [
+       "🔥Neues Kostüm: Phönix!mythisch ✨Anziehen"
+      ],
+      "fenster": [
+       "scrMenu"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 131.2,
+     "bild": "quer_083_menue_nach_sieg.jpg"
+    },
+    {
+     "takt": 131.4,
+     "eingabe": "tippe btnNew",
+     "ziel": "Neues Spiel nach Sieg",
+     "zustand": {
+      "screen": "menu",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 14,
+      "maxHp": 14,
+      "lvl": 7,
+      "gold": 134,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 2,
+      "gegner": 12,
+      "kills": 9,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [
+       "🔥Neues Kostüm: Phönix!mythisch ✨Anziehen"
+      ],
+      "fenster": [
+       "scrConfirm"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 132.4,
+     "bild": "quer_084_neu_frage.jpg"
+    },
+    {
+     "takt": 132.6,
+     "eingabe": "tippe btnYes",
+     "ziel": "Ja, ersetzen",
+     "zustand": {
+      "screen": "create",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 14,
+      "maxHp": 14,
+      "lvl": 7,
+      "gold": 134,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 2,
+      "gegner": 12,
+      "kills": 9,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [
+       "⭐ Level 7! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 133.6,
+     "eingabe": "tippe btnGo",
+     "ziel": "Los",
+     "zustand": {
+      "screen": "create",
+      "ebene": 20,
+      "name": "Der Thronsaal des Kellerkönigs",
+      "hp": 14,
+      "maxHp": 14,
+      "lvl": 7,
+      "gold": 134,
+      "ammo": 20,
+      "spec": 1,
+      "tr": 2,
+      "gegner": 12,
+      "kills": 9,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": "offen",
+      "tut": -1,
+      "oma": "",
+      "x": 44.53,
+      "y": 44.53,
+      "toasts": [
+       "⭐ Level 7! +2 Talentpunkte — tipp oben links auf ⭐"
+      ],
+      "fenster": [
+       "scrCreate"
+      ],
+      "banner": ""
+     }
+    },
+    {
+     "takt": 136.2,
+     "bild": "quer_085_neustart_1.jpg"
+    },
+    {
+     "takt": 136.7,
+     "bild": "quer_086_neustart_2.jpg"
+    },
+    {
+     "takt": 137.2,
+     "bild": "quer_087_neustart_3.jpg"
+    },
+    {
+     "takt": 137.2,
+     "eingabe": "Neustart fertig",
+     "ziel": "",
+     "zustand": {
+      "screen": "play",
+      "ebene": 0,
+      "name": "Koboldstadt",
+      "hp": 6,
+      "maxHp": 6,
+      "lvl": 1,
+      "gold": 0,
+      "ammo": 15,
+      "spec": 0,
+      "tr": 3,
+      "gegner": 0,
+      "kills": 0,
+      "schaden": 6,
+      "boss": null,
+      "phase": 0,
+      "treppe": null,
+      "tut": 0,
+      "oma": "Hallo Murmeltier! Ich bin Oma Pilzhut. 👆 Tipp irgendwo auf den Boden, um zu lau",
+      "x": 16.5,
+      "y": 13.5,
+      "toasts": [
+       "⭐ Level 6! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase"
+      ],
+      "fenster": [],
+      "banner": ""
+     }
+    }
+   ],
+   "fehler": [],
+   "abbruch": null,
+   "knoepfe": {
+    "btnNew": {
+     "w": 317,
+     "h": 46,
+     "x": 428,
+     "y": 140
+    },
+    "btnGo": {
+     "w": 776,
+     "h": 56,
+     "x": 34,
+     "y": 313
+    },
+    "bBub": {
+     "w": 64,
+     "h": 64,
+     "x": 664,
+     "y": 304
+    },
+    "bAtk": {
+     "w": 86,
+     "h": 86,
+     "x": 746,
+     "y": 288
+    },
+    "skPill": {
+     "w": 30,
+     "h": 16,
+     "x": 54,
+     "y": 51
+    },
+    "btnBagClose": {
+     "w": 776,
+     "h": 56,
+     "x": 34,
+     "y": 313
+    },
+    "bDash": {
+     "w": 64,
+     "h": 64,
+     "x": 758,
+     "y": 206
+    },
+    "btnRevive": {
+     "w": 386,
+     "h": 56,
+     "x": 229,
+     "y": 212
+    },
+    "btnWinMenu": {
+     "w": 317,
+     "h": 48,
+     "x": 428,
+     "y": 272
+    },
+    "btnYes": {
+     "w": 386,
+     "h": 56,
+     "x": 229,
+     "y": 176
+    }
+   },
+   "dauer": 137.2
+  }
+ }
+}

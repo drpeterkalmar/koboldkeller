@@ -43,7 +43,8 @@ let qWarte = -1, qVerschoben = 0;
 function stufeSetzen(q) { setQuality(q); fxBudget(q); try { localStorage.setItem(AUTO_KEY, JSON.stringify({ q, t: Date.now() })); } catch (e) { } }
 for (const k of ["sterntipp", "losknopf"]) document.body.classList.toggle(k, SPASS[k]);
 document.body.classList.toggle("schmuck", SCHMUCK);                                  // n2: Verschönerungen (CSS-Teil)
-document.body.classList.toggle("querfenster", IDEE.quer);                             // n2: quer ohne Scrollen
+document.body.classList.toggle("querfenster", IDEE.quer);
+document.body.classList.toggle("meldungen", IDEE.meldungen);                             // n2: quer ohne Scrollen
 if (SCHMUCK) document.addEventListener("pointerdown", (ev) => {                       // n2 S10: Knopf-Welle
   const b = ev.target && ev.target.closest && ev.target.closest(".skill"); if (!b) return;
   b.classList.remove("welle"); void b.offsetWidth; b.classList.add("welle");
@@ -69,7 +70,7 @@ G.hooks = {
     if (!G.demo) UI.showTut(G.depth === 0 && G.tutStep >= 0 ? G.tutStep : -1);
     if (!G.demo && G.depth === 1 && G.deepest <= 1) setTimeout(() => UI.toast("🔎 Finde die Treppe ⬇️ — tipp auf Gegner zum Angreifen!"), 1400);
     // n2 (?abzweig=0 = aus): die Mutprobe gleich ankündigen — Wahl in der ersten Minute: Risiko + Belohnung oder sicher weiter
-    if (!G.demo && G.depth === 1 && G.L.mut && !G.L.mut.ansage) { G.L.mut.ansage = true; setTimeout(() => { if (G.depth === 1 && G.L.mut && !G.L.mut.hint) UI.toast("💎 Ganz in der Nähe: eine Mutprobe-Truhe hinter Pieks-Platten. Traust du dich — oder sicher zur Treppe?"); }, 4200); }
+    if (!G.demo && G.depth === 1 && G.L.mut && !G.L.mut.ansage) { G.L.mut.ansage = true; setTimeout(() => { if (G.depth === 1 && G.L.mut && !G.L.mut.hint) UI.toast("💎 Mutprobe: Truhe hinter Pieks-Platten — trau dich oder sicher zur Treppe?"); }, 4200); }
     perfReset();
     TK.zuruecksetzen(); ZB.vergiss(); AUTO.schonen(2);    // Technik: neue Ebene → nichts überblenden, Ladespitze nicht werten
     // fester Takt: das erste Bild nach dem Wechsel rechnet evtl. noch keinen Schritt → den Weg-Pfeil der alten Ebene sofort

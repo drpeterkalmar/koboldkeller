@@ -1,0 +1,282 @@
+Gruppe g1_n2b, Seed 7, Regler ''
+Bild #N = Dateiname (Name sagt, wann das Bild entstand; „_1/_2/_3“ = Serie in ~0,3 s Abstand)
+#1 = hoch_001_menue.jpg
+#2 = hoch_002_editor.jpg
+#3 = hoch_003_gewuerfelt.jpg
+#4 = hoch_004_stadt_start_1.jpg
+#5 = hoch_005_stadt_start_2.jpg
+#6 = hoch_006_stadt_start_3.jpg
+#7 = hoch_007_oma_0.jpg
+#8 = hoch_008_oma_1.jpg
+#9 = hoch_009_oma_2.jpg
+#10 = hoch_010_blasen_1.jpg
+#11 = hoch_011_blasen_2.jpg
+#12 = hoch_012_blasen_3.jpg
+#13 = hoch_013_oma_3.jpg
+#14 = hoch_014_sprung_1.jpg
+#15 = hoch_015_sprung_2.jpg
+#16 = hoch_016_sprung_3.jpg
+#17 = hoch_017_oma_4.jpg
+#18 = hoch_018_spezial_1.jpg
+#19 = hoch_019_spezial_2.jpg
+#20 = hoch_020_spezial_3.jpg
+#21 = hoch_021_oma_5.jpg
+#22 = hoch_022_weg_zum_portal.jpg
+#23 = hoch_023_oma_-1.jpg
+#24 = hoch_024_keller_ankunft_1.jpg
+#25 = hoch_025_keller_ankunft_2.jpg
+#26 = hoch_026_keller_ankunft_3.jpg
+#27 = hoch_027_keller_1_1.jpg
+#28 = hoch_028_keller_1_2.jpg
+#29 = hoch_029_keller_1_3.jpg
+#30 = hoch_030_ebene_1.jpg
+#31 = hoch_031_ebene_2.jpg
+#32 = hoch_032_ebene_3.jpg
+#33 = hoch_033_nach_60s_1.jpg
+#34 = hoch_034_nach_60s_2.jpg
+#35 = hoch_035_nach_60s_3.jpg
+#36 = quer_001_menue.jpg
+#37 = quer_002_editor.jpg
+#38 = quer_003_gewuerfelt.jpg
+#39 = quer_004_stadt_start_1.jpg
+#40 = quer_005_stadt_start_2.jpg
+#41 = quer_006_stadt_start_3.jpg
+#42 = quer_007_oma_0.jpg
+#43 = quer_008_oma_1.jpg
+#44 = quer_009_oma_2.jpg
+#45 = quer_010_blasen_1.jpg
+#46 = quer_011_blasen_2.jpg
+#47 = quer_012_blasen_3.jpg
+#48 = quer_013_oma_3.jpg
+#49 = quer_014_sprung_1.jpg
+#50 = quer_015_sprung_2.jpg
+#51 = quer_016_sprung_3.jpg
+#52 = quer_017_oma_4.jpg
+#53 = quer_018_spezial_1.jpg
+#54 = quer_019_spezial_2.jpg
+#55 = quer_020_spezial_3.jpg
+#56 = quer_021_oma_5.jpg
+#57 = quer_022_weg_zum_portal.jpg
+#58 = quer_023_oma_-1.jpg
+#59 = quer_024_keller_ankunft_1.jpg
+#60 = quer_025_keller_ankunft_2.jpg
+#61 = quer_026_keller_ankunft_3.jpg
+#62 = quer_027_keller_1_1.jpg
+#63 = quer_028_keller_1_2.jpg
+#64 = quer_029_keller_1_3.jpg
+#65 = quer_030_ebene_1.jpg
+#66 = quer_031_ebene_2.jpg
+#67 = quer_032_ebene_3.jpg
+#68 = quer_033_nach_60s_1.jpg
+#69 = quer_034_nach_60s_2.jpg
+#70 = quer_035_nach_60s_3.jpg
+
+Spur (Sekunde | Eingabe | Ziel | Zustand: Bildschirm, Ebene, ❤️, Level, Münzen, 🫧, ✨, Gegner, Besiegt, Boss, Treppe, Oma-Text, Fenster, Meldungen):
+== hoch (Abbruch: None, Seitenfehler: 0, Knopfgrößen px: btnNew 328×56, btnDice 54×54, btnGo 336×56, bBub 64×64, bDash 64×64, bSpec 77×77, bAtk 86×86, skPill 28×16, btnBagClose 328×56)
+   2.9 | geladen |  | menu, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrMenu'], Meldungen: []
+   3.2 | Bild #1
+   4.4 | tippe btnNew | Neues Spiel | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   5.3 | Bild #2
+   5.6 | tippe btnDice | Würfeln | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   6.3 | Bild #3
+   6.6 | tippe btnGo | Los | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   8.6 | Bild #4
+     9 | Bild #5
+   9.4 | Bild #6
+   9.5 | Oma-Schritt 0 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Hallo Honigbär! Ich bin Oma Pilzhut. 👆 Tipp irgendwo auf den Boden, um zu laufe, Fenster: [], Meldungen: []
+   9.7 | Bild #7
+   9.7 | tippe Boden (218,269) | laufen | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Hallo Honigbär! Ich bin Oma Pilzhut. 👆 Tipp irgendwo auf den Boden, um zu laufe, Fenster: [], Meldungen: []
+  10.7 | Oma-Schritt 1 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Super! Jetzt hau die Strohwichtel mit ⚔️ — dein Rundumschlag trifft ALLES rund u, Fenster: [], Meldungen: []
+  10.9 | Bild #8
+  11.1 | tippe Boden (163,460) | Strohwichtel | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Super! Jetzt hau die Strohwichtel mit ⚔️ — dein Rundumschlag trifft ALLES rund u, Fenster: [], Meldungen: []
+  12.1 | tippe Boden (128,463) | Strohwichtel | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Super! Jetzt hau die Strohwichtel mit ⚔️ — dein Rundumschlag trifft ALLES rund u, Fenster: [], Meldungen: []
+    13 | tippe Boden (132,461) | Strohwichtel | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Klasse! Drück 🫧 — die Seifenblasen fliegen von selbst zum Gegner. Jeder Schuss , Fenster: [], Meldungen: []
+  13.8 | Oma-Schritt 2 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Klasse! Drück 🫧 — die Seifenblasen fliegen von selbst zum Gegner. Jeder Schuss , Fenster: [], Meldungen: []
+    14 | Bild #9
+  14.2 | tippe bBub | Blasen | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Mit 💨 springst du blitzschnell weg vom Gegner. Probier's aus!, Fenster: [], Meldungen: []
+  14.4 | Bild #10
+  14.7 | Bild #11
+    15 | Bild #12
+  15.6 | Oma-Schritt 3 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Mit 💨 springst du blitzschnell weg vom Gegner. Probier's aus!, Fenster: [], Meldungen: []
+  15.7 | Bild #13
+  15.9 | tippe bDash | Sprung | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨1, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  16.3 | Bild #14
+  16.6 | Bild #15
+    17 | Bild #16
+  17.5 | Oma-Schritt 4 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨1, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Hier, 3 Glitzerpilze von mir! 🍄 Pilze füllen deine Spezial-Leiste. Ist sie voll, Fenster: [], Meldungen: []
+  17.7 | Bild #17
+    18 | tippe bSpec | Spezial | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  18.3 | Bild #18
+  18.7 | Bild #19
+  19.1 | Bild #20
+  19.9 | Oma-Schritt 5 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  20.1 | Bild #21
+  21.1 | halte Finger (31,439) 0.8 s | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  21.9 | Bild #22
+  22.2 | tippe Boden (95,462) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  22.8 | Oma-Schritt -1 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  23.3 | Bild #23
+  23.4 | tippe Boden (265,276) | laufen | play, E1, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  24.9 | Bild #24
+  26.2 | Bild #25
+  27.5 | Bild #26
+  29.6 | Bild #27
+  30.1 | Bild #28
+  30.7 | Bild #29
+  31.2 | Bild #30
+  31.9 | Bild #31
+  32.4 | Bild #32
+    33 | halte Finger (139,458) 0.4 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  34.2 | halte Finger (139,458) 0.4 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  35.8 | halte Finger (25,362) 1.1 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  38.5 | halte Finger (326,206) 2.2 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙2, 🫧16, ✨0.333, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  38.8 | Ereignisse: Münzen+2
+  41.2 | halte Finger (292,206) 2.2 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙3, 🫧16, ✨0.333, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  41.5 | Ereignisse: Münzen+1
+  42.6 | halte Finger (354,390) 0.9 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙4, 🫧16, ✨0.333, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  42.9 | Ereignisse: Münzen+1
+    43 | tippe Boden (262,386) | Gegner bat | play, E1, ❤️6/6, Lv1, 🪙4, 🫧16, ✨0.333, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  43.5 | tippe bAtk | Gegner nah | play, E1, ❤️6/6, Lv1, 🪙4, 🫧20, ✨0.333, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.']
+  43.8 | Ereignisse: besiegt+2
+  45.7 | halte Finger (365,585) 1.7 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙7, 🫧20, ✨0.333, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.']
+    46 | Ereignisse: Münzen+3
+    47 | halte Finger (353,430) 0.8 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙8, 🫧20, ✨0.333, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⚔️ Schärfer! Schaden +1 (jetzt 5)']
+  47.3 | Ereignisse: Münzen+1
+  47.5 | tippe bBub | Gegner mittel | play, E1, ❤️6/6, Lv1, 🪙11, 🫧19, ✨0.333, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⚔️ Schärfer! Schaden +1 (jetzt 5)']
+  47.8 | Ereignisse: besiegt+1, Münzen+3
+  48.9 | halte Finger (356,417) 0.8 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙13, 🫧20, ✨0.667, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⚔️ Schärfer! Schaden +1 (jetzt 5)', '📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+  49.2 | Ereignisse: Münzen+2
+  50.6 | halte Finger (361,496) 1.1 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙13, 🫧20, ✨0.667, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+  52.1 | halte Finger (355,492) 1.0 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙13, 🫧20, ✨0.667, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  52.4 | Ereignisse: Ebene 2
+  53.8 | halte Finger (362,513) 1.2 s | Boss-Arena | play, E2, ❤️6/6, Lv1, 🪙13, 🫧20, ✨0.667, Gegner 8, besiegt 3, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  55.5 | halte Finger (365,515) 1.2 s | Boss-Arena | play, E2, ❤️6/6, Lv1, 🪙13, 🫧20, ✨0.667, Gegner 8, besiegt 3, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  57.2 | halte Finger (366,354) 1.1 s | Boss-Arena | play, E2, ❤️6/6, Lv1, 🪙13, 🫧20, ✨0.667, Gegner 8, besiegt 3, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  58.8 | halte Finger (367,358) 1.1 s | Boss-Arena | play, E2, ❤️6/6, Lv1, 🪙13, 🫧20, ✨0.667, Gegner 8, besiegt 3, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  59.3 | tippe bBub | Gegner mittel | play, E2, ❤️6/6, Lv1, 🪙14, 🫧19, ✨0.667, Gegner 8, besiegt 3, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  59.6 | Ereignisse: Münzen+1
+  59.7 | tippe bBub | Gegner mittel | play, E2, ❤️6/6, Lv1, 🪙14, 🫧19, ✨0.667, Gegner 8, besiegt 3, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  60.1 | tippe Boden (245,374) | Gegner wichtel | play, E2, ❤️6/6, Lv1, 🪙14, 🫧19, ✨0.667, Gegner 8, besiegt 3, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  60.4 | Ereignisse: besiegt+1, LEVEL 2
+  60.8 | tippe skPill | Talentpunkt (+N) | bag, E2, ❤️7/7, Lv2, 🪙14, 🫧20, ✨0.667, Gegner 7, besiegt 4, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  61.5 | tippe Talent + |  | bag, E2, ❤️7/7, Lv2, 🪙14, 🫧20, ✨0.667, Gegner 7, besiegt 4, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+    62 | tippe Talent + |  | bag, E2, ❤️7/7, Lv2, 🪙14, 🫧20, ✨0.667, Gegner 7, besiegt 4, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  62.5 | tippe btnBagClose | Rucksack zu | play, E2, ❤️7/7, Lv2, 🪙14, 🫧20, ✨0.667, Gegner 7, besiegt 4, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  63.2 | tippe Boden (216,568) | Gegner wichtel | play, E2, ❤️7/7, Lv2, 🪙14, 🫧20, ✨0.667, Gegner 7, besiegt 4, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+    66 | tippe Boden (44,449) | Gegner wichtel | play, E2, ❤️7/7, Lv2, 🪙15, 🫧20, ✨0.667, Gegner 7, besiegt 4, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['✨ Glitzerstein! Blasen-Schaden +1']
+  66.3 | Ereignisse: besiegt+1, Münzen+3
+  67.8 | halte Finger (167,550) 1.2 s | Boss-Arena | play, E2, ❤️7/7, Lv2, 🪙18, 🫧20, ✨0.667, Gegner 6, besiegt 5, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['✨ Glitzerstein! Blasen-Schaden +1']
+    68 | Ereignisse: Münzen+1
+  69.2 | halte Finger (165,511) 0.8 s | Boss-Arena | play, E2, ❤️7/7, Lv2, 🪙18, 🫧20, ✨0.667, Gegner 6, besiegt 5, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  69.6 | Bild #33
+    70 | Bild #34
+  70.3 | Bild #35
+  70.4 | 60 s um |  | play, E2, ❤️7/7, Lv2, 🪙18, 🫧20, ✨0.667, Gegner 6, besiegt 5, Boss Schlabbo 127, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+== quer (Abbruch: None, Seitenfehler: 0, Knopfgrößen px: btnNew 646×46, btnDice 54×54, btnGo 776×56, bBub 64×64, bDash 64×64, bSpec 77×77, bAtk 86×86, skPill 31×17, btnBagClose 776×56)
+   2.5 | geladen |  | menu, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrMenu'], Meldungen: []
+   2.7 | Bild #36
+   3.4 | tippe btnNew | Neues Spiel | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   4.4 | Bild #37
+   4.6 | tippe btnDice | Würfeln | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   5.4 | Bild #38
+   5.6 | tippe btnGo | Los | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   7.6 | Bild #39
+     8 | Bild #40
+   8.4 | Bild #41
+   8.4 | Oma-Schritt 0 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Hallo Räupchen! Ich bin Oma Pilzhut. 👆 Tipp irgendwo auf den Boden, um zu laufe, Fenster: [], Meldungen: []
+   8.6 | Bild #42
+   8.7 | tippe Boden (589,124) | laufen | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Hallo Räupchen! Ich bin Oma Pilzhut. 👆 Tipp irgendwo auf den Boden, um zu laufe, Fenster: [], Meldungen: []
+   9.7 | Oma-Schritt 1 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Super! Jetzt hau die Strohwichtel mit ⚔️ — dein Rundumschlag trifft ALLES rund u, Fenster: [], Meldungen: []
+   9.8 | Bild #43
+    10 | tippe Boden (443,332) | Strohwichtel | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Super! Jetzt hau die Strohwichtel mit ⚔️ — dein Rundumschlag trifft ALLES rund u, Fenster: [], Meldungen: []
+  10.9 | tippe Boden (435,279) | Strohwichtel | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Super! Jetzt hau die Strohwichtel mit ⚔️ — dein Rundumschlag trifft ALLES rund u, Fenster: [], Meldungen: []
+  11.7 | Oma-Schritt 2 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Klasse! Drück 🫧 — die Seifenblasen fliegen von selbst zum Gegner. Jeder Schuss , Fenster: [], Meldungen: []
+  11.9 | Bild #44
+  12.2 | tippe bBub | Blasen | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Mit 💨 springst du blitzschnell weg vom Gegner. Probier's aus!, Fenster: [], Meldungen: []
+  12.4 | Bild #45
+  12.7 | Bild #46
+    13 | Bild #47
+  13.5 | Oma-Schritt 3 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Mit 💨 springst du blitzschnell weg vom Gegner. Probier's aus!, Fenster: [], Meldungen: []
+  13.7 | Bild #48
+  13.9 | tippe bDash | Sprung | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨1, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  14.2 | Bild #49
+  14.5 | Bild #50
+  14.9 | Bild #51
+  15.5 | Oma-Schritt 4 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨1, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Hier, 3 Glitzerpilze von mir! 🍄 Pilze füllen deine Spezial-Leiste. Ist sie voll, Fenster: [], Meldungen: []
+  15.7 | Bild #52
+  15.9 | tippe bSpec | Spezial | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: [], Meldungen: []
+  16.1 | Bild #53
+  16.4 | Bild #54
+  16.9 | Bild #55
+  17.6 | Oma-Schritt 5 |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  17.8 | Bild #56
+  18.4 | halte Finger (370,229) 0.3 s | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  19.7 | halte Finger (355,226) 0.4 s | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  21.1 | halte Finger (367,233) 0.3 s | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  21.8 | Bild #57
+  22.3 | halte Finger (369,236) 0.3 s | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  23.5 | halte Finger (367,236) 0.3 s | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  24.6 | halte Finger (370,236) 0.3 s | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  25.9 | halte Finger (354,235) 0.4 s | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  27.1 | halte Finger (366,236) 0.3 s | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  27.9 | tippe Boden (355,246) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  28.6 | tippe Boden (361,245) | Portal 1 | play, E0, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Perfekt! 💧 Der Brunnen heilt dich. Beim Level-Aufstieg gibt's ⭐ Talentpunkte — , Fenster: [], Meldungen: []
+  29.4 | Oma-Schritt -1 |  | play, E1, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  29.7 | Bild #58
+  30.2 | Bild #59
+  30.8 | Bild #60
+  31.2 | Bild #61
+  33.1 | Bild #62
+  33.5 | Bild #63
+  33.9 | Bild #64
+  34.3 | Bild #65
+  34.7 | Bild #66
+  35.1 | Bild #67
+    37 | halte Finger (540,364) 1.6 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['💎 Mutprobe: Truhe hinter Pieks-Platten — trau dich oder sicher zur Treppe?']
+    38 | halte Finger (356,270) 0.5 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['💎 Mutprobe: Truhe hinter Pieks-Platten — trau dich oder sicher zur Treppe?']
+    39 | halte Finger (358,270) 0.5 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['💎 Mutprobe! Truhe mit Upgrade hinter den Pieks-Platten']
+  40.2 | halte Finger (357,270) 0.5 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['💎 Mutprobe! Truhe mit Upgrade hinter den Pieks-Platten']
+  40.6 | tippe bAtk | Gegner nah | play, E1, ❤️6/6, Lv1, 🪙0, 🫧16, ✨0, Gegner 7, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['💎 Mutprobe! Truhe mit Upgrade hinter den Pieks-Platten']
+  40.9 | Ereignisse: besiegt+1
+  41.1 | tippe Boden (421,295) | Gegner slime | play, E1, ❤️6/6, Lv1, 🪙0, 🫧18, ✨0, Gegner 6, besiegt 1, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['💎 Mutprobe! Truhe mit Upgrade hinter den Pieks-Platten']
+  41.4 | Ereignisse: Münzen+2
+  41.7 | tippe bAtk | Gegner nah | play, E1, ❤️6/6, Lv1, 🪙2, 🫧18, ✨0, Gegner 6, besiegt 1, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['💎 Mutprobe! Truhe mit Upgrade hinter den Pieks-Platten', '📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.']
+  42.2 | tippe bAtk | Gegner nah | play, E1, ❤️6/6, Lv1, 🪙2, 🫧20, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.']
+  42.5 | Ereignisse: besiegt+1
+  43.2 | halte Finger (367,264) 0.4 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙3, 🫧20, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.']
+  43.5 | Ereignisse: Münzen+1
+  44.2 | halte Finger (357,268) 0.5 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙3, 🫧20, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.']
+  45.3 | halte Finger (359,268) 0.5 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙3, 🫧20, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack.']
+  46.3 | halte Finger (356,269) 0.5 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙3, 🫧20, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack.']
+  47.4 | halte Finger (358,268) 0.5 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙3, 🫧20, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack.', '🪄 Zauberstab! 2 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!']
+  48.4 | halte Finger (359,268) 0.5 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙3, 🫧20, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🪄 Zauberstab! 2 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!']
+  49.2 | halte Finger (363,227) 0.4 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙3, 🫧20, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🪄 Zauberstab! 2 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!']
+  51.1 | halte Finger (275,139) 1.4 s | Treppe | play, E1, ❤️6/6, Lv1, 🪙3, 🫧20, ✨0, Gegner 5, besiegt 2, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  53.6 | halte Finger (271,86) 1.9 s | Treppe | play, E1, ❤️7/7, Lv2, 🪙4, 🫧20, ✨0.333, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  53.9 | Ereignisse: besiegt+1, Münzen+1, LEVEL 2
+  54.2 | tippe skPill | Talentpunkt (+N) | bag, E1, ❤️7/7, Lv2, 🪙4, 🫧20, ✨0.333, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+    55 | tippe Talent + |  | bag, E1, ❤️7/7, Lv2, 🪙4, 🫧20, ✨0.333, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  55.6 | tippe Talent + |  | bag, E1, ❤️7/7, Lv2, 🪙4, 🫧20, ✨0.333, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+    56 | tippe btnBagClose | Rucksack zu | play, E1, ❤️7/7, Lv2, 🪙4, 🫧20, ✨0.333, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  56.6 | Ereignisse: Münzen+3
+  58.3 | halte Finger (454,114) 1.4 s | Treppe | play, E1, ❤️7/7, Lv2, 🪙7, 🫧20, ✨0.667, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  60.6 | halte Finger (256,103) 1.8 s | Treppe | play, E1, ❤️7/7, Lv2, 🪙7, 🫧20, ✨0.667, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+    61 | tippe bBub | Gegner mittel | play, E1, ❤️7/7, Lv2, 🪙7, 🫧19, ✨0.667, Gegner 4, besiegt 3, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  61.3 | Ereignisse: besiegt+1
+  62.8 | halte Finger (497,133) 1.3 s | Treppe | play, E1, ❤️7/7, Lv2, 🪙8, 🫧20, ✨0.667, Gegner 3, besiegt 4, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+  63.1 | Ereignisse: Münzen+1
+  63.5 | tippe bAtk | Gegner nah | play, E1, ❤️7/7, Lv2, 🪙9, 🫧20, ✨0.667, Gegner 2, besiegt 5, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+  63.8 | Ereignisse: besiegt+1, Münzen+1
+  65.6 | halte Finger (570,130) 1.5 s | Treppe | play, E1, ❤️7/7, Lv2, 🪙11, 🫧20, ✨0.667, Gegner 2, besiegt 5, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!']
+  65.9 | Ereignisse: Münzen+2
+    66 | tippe Boden (483,147) | Gegner wichtel | play, E1, ❤️7/7, Lv2, 🪙11, 🫧20, ✨0.667, Gegner 2, besiegt 5, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!']
+  66.4 | tippe Boden (432,178) | Gegner wichtel | play, E1, ❤️7/7, Lv2, 🪙11, 🫧20, ✨0.667, Gegner 2, besiegt 5, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!']
+  66.9 | tippe bAtk | Gegner nah | play, E1, ❤️7/7, Lv2, 🪙12, 🫧20, ✨0.667, Gegner 1, besiegt 6, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!']
+  67.1 | Ereignisse: besiegt+1, Münzen+3
+  67.3 | tippe Boden (504,196) | Treppe | play, E1, ❤️7/7, Lv2, 🪙16, 🫧20, ✨0.667, Gegner 1, besiegt 6, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!', '🪄 Zauberstab! 4 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!']
+  67.6 | Ereignisse: Münzen+3
+    70 | halte Finger (593,153) 1.4 s | Treppe | play, E2, ❤️7/7, Lv2, 🪙17, 🫧20, ✨1, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  70.7 | Bild #68
+  71.1 | Bild #69
+  71.6 | Bild #70
+  71.7 | 60 s um |  | play, E2, ❤️7/7, Lv2, 🪙17, 🫧20, ✨1, Gegner 8, besiegt 6, Boss Schlabbo 138, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []

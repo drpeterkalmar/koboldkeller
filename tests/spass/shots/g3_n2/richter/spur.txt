@@ -1,0 +1,682 @@
+Gruppe g3_n2, Seed 7, Regler ''
+Bild #N = Dateiname (Name sagt, wann das Bild entstand; „_1/_2/_3“ = Serie in ~0,3 s Abstand)
+#1 = hoch_001_menue.jpg
+#2 = hoch_002_ebene3.jpg
+#3 = hoch_003_vor_treppe.jpg
+#4 = hoch_004_ebenenwechsel_1.jpg
+#5 = hoch_005_ebenenwechsel_2.jpg
+#6 = hoch_006_ebenenwechsel_3.jpg
+#7 = hoch_007_ebenenwechsel_4.jpg
+#8 = hoch_008_ebene4_1.jpg
+#9 = hoch_009_ebene4_2.jpg
+#10 = hoch_010_ebene4_3.jpg
+#11 = hoch_011_getroffen_1.jpg
+#12 = hoch_012_getroffen_2.jpg
+#13 = hoch_013_getroffen_3.jpg
+#14 = hoch_014_besiegt_1.jpg
+#15 = hoch_015_besiegt_2.jpg
+#16 = hoch_016_besiegt_3.jpg
+#17 = hoch_017_besiegt_1.jpg
+#18 = hoch_018_besiegt_2.jpg
+#19 = hoch_019_besiegt_3.jpg
+#20 = hoch_020_talente.jpg
+#21 = hoch_021_talente_verteilt.jpg
+#22 = hoch_022_besiegt_1.jpg
+#23 = hoch_023_besiegt_2.jpg
+#24 = hoch_024_besiegt_3.jpg
+#25 = hoch_025_boss_auftritt_1.jpg
+#26 = hoch_026_boss_auftritt_2.jpg
+#27 = hoch_027_boss_auftritt_3.jpg
+#28 = hoch_028_boss_auftritt_4.jpg
+#29 = hoch_029_boss_kampf_1.jpg
+#30 = hoch_030_boss_kampf_2.jpg
+#31 = hoch_031_boss_kampf_3.jpg
+#32 = hoch_032_getroffen_1.jpg
+#33 = hoch_033_getroffen_2.jpg
+#34 = hoch_034_getroffen_3.jpg
+#35 = hoch_035_getroffen_1.jpg
+#36 = hoch_036_getroffen_2.jpg
+#37 = hoch_037_getroffen_3.jpg
+#38 = hoch_038_besiegt_1.jpg
+#39 = hoch_039_besiegt_2.jpg
+#40 = hoch_040_besiegt_3.jpg
+#41 = hoch_041_getroffen_1.jpg
+#42 = hoch_042_getroffen_2.jpg
+#43 = hoch_043_getroffen_3.jpg
+#44 = hoch_044_besiegt_1.jpg
+#45 = hoch_045_besiegt_2.jpg
+#46 = hoch_046_besiegt_3.jpg
+#47 = hoch_047_besiegt_1.jpg
+#48 = hoch_048_besiegt_2.jpg
+#49 = hoch_049_besiegt_3.jpg
+#50 = hoch_050_besiegt_1.jpg
+#51 = hoch_051_besiegt_2.jpg
+#52 = hoch_052_besiegt_3.jpg
+#53 = hoch_053_talente.jpg
+#54 = hoch_054_talente_verteilt.jpg
+#55 = hoch_055_getroffen_1.jpg
+#56 = hoch_056_getroffen_2.jpg
+#57 = hoch_057_getroffen_3.jpg
+#58 = hoch_058_besiegt_1.jpg
+#59 = hoch_059_besiegt_2.jpg
+#60 = hoch_060_besiegt_3.jpg
+#61 = hoch_061_besiegt_1.jpg
+#62 = hoch_062_besiegt_2.jpg
+#63 = hoch_063_besiegt_3.jpg
+#64 = hoch_064_talente.jpg
+#65 = hoch_065_talente_verteilt.jpg
+#66 = hoch_066_boss_sieg_1.jpg
+#67 = hoch_067_boss_sieg_2.jpg
+#68 = hoch_068_boss_sieg_3.jpg
+#69 = hoch_069_boss_sieg_4.jpg
+#70 = hoch_070_boss_sieg_5.jpg
+#71 = hoch_071_treppe_offen_1.jpg
+#72 = hoch_072_treppe_offen_2.jpg
+#73 = hoch_073_treppe_offen_3.jpg
+#74 = hoch_074_gefahr.jpg
+#75 = hoch_075_niederlage_naht.jpg
+#76 = hoch_076_niederlage_naht.jpg
+#77 = hoch_077_niederlage_1.jpg
+#78 = hoch_078_niederlage_2.jpg
+#79 = hoch_079_niederlage_3.jpg
+#80 = hoch_080_nach_niederlage_stadt_1.jpg
+#81 = hoch_081_nach_niederlage_stadt_2.jpg
+#82 = hoch_082_nach_niederlage_stadt_3.jpg
+#83 = hoch_083_ebene20.jpg
+#84 = hoch_084_koenig_auftritt_1.jpg
+#85 = hoch_085_koenig_auftritt_2.jpg
+#86 = hoch_086_koenig_auftritt_3.jpg
+#87 = hoch_087_koenig_kampf_1.jpg
+#88 = hoch_088_koenig_kampf_2.jpg
+#89 = hoch_089_koenig_kampf_3.jpg
+#90 = hoch_090_koenig_sieg_1.jpg
+#91 = hoch_091_koenig_sieg_2.jpg
+#92 = hoch_092_koenig_sieg_3.jpg
+#93 = hoch_093_koenig_sieg_4.jpg
+#94 = hoch_094_sieg_bildschirm_1.jpg
+#95 = hoch_095_sieg_bildschirm_2.jpg
+#96 = hoch_096_sieg_bildschirm_3.jpg
+#97 = hoch_097_menue_nach_sieg.jpg
+#98 = hoch_098_neu_frage.jpg
+#99 = hoch_099_neustart_1.jpg
+#100 = hoch_100_neustart_2.jpg
+#101 = hoch_101_neustart_3.jpg
+#102 = quer_001_menue.jpg
+#103 = quer_002_ebene3.jpg
+#104 = quer_003_vor_treppe.jpg
+#105 = quer_004_ebenenwechsel_1.jpg
+#106 = quer_005_ebenenwechsel_2.jpg
+#107 = quer_006_ebenenwechsel_3.jpg
+#108 = quer_007_ebenenwechsel_4.jpg
+#109 = quer_008_ebene4_1.jpg
+#110 = quer_009_ebene4_2.jpg
+#111 = quer_010_ebene4_3.jpg
+#112 = quer_011_ebene_1.jpg
+#113 = quer_012_ebene_2.jpg
+#114 = quer_013_ebene_3.jpg
+#115 = quer_014_besiegt_1.jpg
+#116 = quer_015_besiegt_2.jpg
+#117 = quer_016_besiegt_3.jpg
+#118 = quer_017_besiegt_1.jpg
+#119 = quer_018_besiegt_2.jpg
+#120 = quer_019_besiegt_3.jpg
+#121 = quer_020_talente.jpg
+#122 = quer_021_talente_verteilt.jpg
+#123 = quer_022_besiegt_1.jpg
+#124 = quer_023_besiegt_2.jpg
+#125 = quer_024_besiegt_3.jpg
+#126 = quer_025_besiegt_1.jpg
+#127 = quer_026_besiegt_2.jpg
+#128 = quer_027_besiegt_3.jpg
+#129 = quer_028_besiegt_1.jpg
+#130 = quer_029_besiegt_2.jpg
+#131 = quer_030_besiegt_3.jpg
+#132 = quer_031_talente.jpg
+#133 = quer_032_talente_verteilt.jpg
+#134 = quer_033_besiegt_1.jpg
+#135 = quer_034_besiegt_2.jpg
+#136 = quer_035_besiegt_3.jpg
+#137 = quer_036_besiegt_1.jpg
+#138 = quer_037_besiegt_2.jpg
+#139 = quer_038_besiegt_3.jpg
+#140 = quer_039_boss_auftritt_1.jpg
+#141 = quer_040_boss_auftritt_2.jpg
+#142 = quer_041_boss_auftritt_3.jpg
+#143 = quer_042_boss_auftritt_4.jpg
+#144 = quer_043_boss_kampf_1.jpg
+#145 = quer_044_boss_kampf_2.jpg
+#146 = quer_045_boss_kampf_3.jpg
+#147 = quer_046_getroffen_1.jpg
+#148 = quer_047_getroffen_2.jpg
+#149 = quer_048_getroffen_3.jpg
+#150 = quer_049_besiegt_1.jpg
+#151 = quer_050_besiegt_2.jpg
+#152 = quer_051_besiegt_3.jpg
+#153 = quer_052_talente.jpg
+#154 = quer_053_talente_verteilt.jpg
+#155 = quer_054_besiegt_1.jpg
+#156 = quer_055_besiegt_2.jpg
+#157 = quer_056_besiegt_3.jpg
+#158 = quer_057_besiegt_1.jpg
+#159 = quer_058_besiegt_2.jpg
+#160 = quer_059_besiegt_3.jpg
+#161 = quer_060_besiegt_1.jpg
+#162 = quer_061_besiegt_2.jpg
+#163 = quer_062_besiegt_3.jpg
+#164 = quer_063_talente.jpg
+#165 = quer_064_talente_verteilt.jpg
+#166 = quer_065_boss_sieg_1.jpg
+#167 = quer_066_boss_sieg_2.jpg
+#168 = quer_067_boss_sieg_3.jpg
+#169 = quer_068_boss_sieg_4.jpg
+#170 = quer_069_boss_sieg_5.jpg
+#171 = quer_070_treppe_offen_1.jpg
+#172 = quer_071_treppe_offen_2.jpg
+#173 = quer_072_treppe_offen_3.jpg
+#174 = quer_073_gefahr.jpg
+#175 = quer_074_niederlage_naht.jpg
+#176 = quer_075_niederlage_naht.jpg
+#177 = quer_076_niederlage_naht.jpg
+#178 = quer_077_niederlage_1.jpg
+#179 = quer_078_niederlage_2.jpg
+#180 = quer_079_niederlage_3.jpg
+#181 = quer_080_nach_niederlage_stadt_1.jpg
+#182 = quer_081_nach_niederlage_stadt_2.jpg
+#183 = quer_082_nach_niederlage_stadt_3.jpg
+#184 = quer_083_ebene20.jpg
+#185 = quer_084_koenig_auftritt_1.jpg
+#186 = quer_085_koenig_auftritt_2.jpg
+#187 = quer_086_koenig_auftritt_3.jpg
+#188 = quer_087_koenig_kampf_1.jpg
+#189 = quer_088_koenig_kampf_2.jpg
+#190 = quer_089_koenig_kampf_3.jpg
+#191 = quer_090_koenig_sieg_1.jpg
+#192 = quer_091_koenig_sieg_2.jpg
+#193 = quer_092_koenig_sieg_3.jpg
+#194 = quer_093_koenig_sieg_4.jpg
+#195 = quer_094_sieg_bildschirm_1.jpg
+#196 = quer_095_sieg_bildschirm_2.jpg
+#197 = quer_096_sieg_bildschirm_3.jpg
+#198 = quer_097_menue_nach_sieg.jpg
+#199 = quer_098_neu_frage.jpg
+#200 = quer_099_neustart_1.jpg
+#201 = quer_100_neustart_2.jpg
+#202 = quer_101_neustart_3.jpg
+
+Spur (Sekunde | Eingabe | Ziel | Zustand: Bildschirm, Ebene, ❤️, Level, Münzen, 🫧, ✨, Gegner, Besiegt, Boss, Treppe, Oma-Text, Fenster, Meldungen):
+== hoch (Abbruch: None, Seitenfehler: 0, Knopfgrößen px: btnNew 328×56, btnGo 336×56, bBub 64×64, skPill 29×16, btnBagClose 328×56, bDash 64×64, bAtk 86×86, bPot 58×58, btnRevive 328×56, btnWinMenu 328×58, btnYes 328×56)
+   2.7 | geladen |  | menu, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrMenu'], Meldungen: []
+     3 | Bild #1
+     4 | tippe btnNew | Neues Spiel | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   4.8 | tippe btnGo | Los | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+     9 | Test-Abkürzung: Ebene 3 direkt (KK.goto) |  | play, E3, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 9, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+   9.2 | Bild #2
+   9.2 | Test-Abkürzung: neben die Treppe gestellt |  | play, E3, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 9, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  10.2 | Bild #3
+  10.4 | tippe Boden (271,468) | Treppe | play, E3, ❤️6/6, Lv1, 🪙2, 🫧15, ✨0, Gegner 9, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  11.7 | Bild #4
+  12.1 | Bild #5
+  12.6 | Bild #6
+    13 | Bild #7
+  14.7 | Bild #8
+  14.9 | Bild #9
+  15.2 | Bild #10
+  15.2 | Test-Abkürzung: Schwert +8, 3 Tränke dazu (Boss-Kampf kürzer) |  | play, E4, ❤️5/6, Lv1, 🪙2, 🫧15, ✨0, Gegner 7, besiegt 0, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  15.2 | Ereignisse: getroffen −1, Münzen+2
+  15.4 | Bild #11
+  15.6 | Bild #12
+  15.9 | Bild #13
+  17.2 | halte Finger (361,365) 1.0 s | Boss-Arena | play, E4, ❤️5/6, Lv1, 🪙2, 🫧15, ✨0, Gegner 7, besiegt 0, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  18.6 | halte Finger (356,367) 1.0 s | Boss-Arena | play, E4, ❤️5/6, Lv1, 🪙2, 🫧15, ✨0, Gegner 7, besiegt 0, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  20.1 | halte Finger (357,390) 0.9 s | Boss-Arena | play, E4, ❤️5/6, Lv1, 🪙4, 🫧15, ✨0.333, Gegner 7, besiegt 0, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  20.3 | Ereignisse: Münzen+2
+  21.5 | halte Finger (360,381) 1.0 s | Boss-Arena | play, E4, ❤️5/6, Lv1, 🪙5, 🫧15, ✨0.667, Gegner 7, besiegt 0, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  21.8 | Ereignisse: Münzen+1
+    23 | halte Finger (355,364) 1.0 s | Boss-Arena | play, E4, ❤️5/6, Lv1, 🪙5, 🫧15, ✨0.667, Gegner 7, besiegt 0, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  23.2 | Ereignisse: Münzen+1
+  23.4 | tippe Boden (25,309) | Gegner bat | play, E4, ❤️5/6, Lv1, 🪙6, 🫧15, ✨0.667, Gegner 7, besiegt 0, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  23.6 | Ereignisse: Münzen+1
+  23.8 | tippe bBub | Gegner mittel | play, E4, ❤️5/6, Lv1, 🪙7, 🫧14, ✨0.667, Gegner 7, besiegt 0, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  24.1 | tippe Boden (162,393) | Gegner bat | play, E4, ❤️5/6, Lv1, 🪙7, 🫧14, ✨0.667, Gegner 7, besiegt 0, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  24.4 | Ereignisse: besiegt+1
+  24.7 | Bild #14
+    25 | Bild #15
+  25.4 | Bild #16
+  26.5 | halte Finger (360,428) 0.8 s | Boss-Arena | play, E4, ❤️5/6, Lv1, 🪙10, 🫧16, ✨0.667, Gegner 6, besiegt 1, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.']
+  26.7 | Ereignisse: Münzen+3
+    28 | halte Finger (369,475) 1.0 s | Boss-Arena | play, E4, ❤️5/6, Lv1, 🪙10, 🫧16, ✨0.667, Gegner 6, besiegt 1, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  28.3 | tippe Boden (271,547) | Gegner slime | play, E4, ❤️5/6, Lv1, 🪙10, 🫧16, ✨0.667, Gegner 6, besiegt 1, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  28.6 | tippe Boden (236,520) | Gegner slime | play, E4, ❤️5/6, Lv1, 🪙10, 🫧16, ✨0.667, Gegner 6, besiegt 1, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  28.8 | Ereignisse: Münzen+11
+  28.9 | tippe Boden (206,475) | Gegner slime | play, E4, ❤️5/6, Lv1, 🪙21, 🫧16, ✨0.667, Gegner 6, besiegt 1, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  29.1 | Ereignisse: besiegt+1, LEVEL 2
+  29.6 | Bild #17
+    30 | Bild #18
+  30.5 | Bild #19
+  30.8 | tippe skPill | Talentpunkt (+N) | bag, E4, ❤️7/7, Lv2, 🪙23, 🫧18, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack.', '⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  31.7 | Bild #20
+  32.1 | tippe Talent + |  | bag, E4, ❤️7/7, Lv2, 🪙23, 🫧18, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['📖 Neu im Sammelalbum: Schleim! Schau in den 🎒 Rucksack.', '⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  32.6 | tippe Talent + |  | bag, E4, ❤️7/7, Lv2, 🪙23, 🫧18, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: []
+  33.2 | Bild #21
+  33.3 | tippe btnBagClose | Rucksack zu | play, E4, ❤️7/7, Lv2, 🪙23, 🫧18, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  33.9 | Ereignisse: Münzen+2
+  35.5 | halte Finger (172,572) 1.4 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙23, 🫧18, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  37.4 | halte Finger (172,572) 1.4 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙23, 🫧18, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  37.7 | tippe Boden (172,572) | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙23, 🫧18, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  38.6 | tippe bBub | Gegner mittel | play, E4, ❤️7/7, Lv2, 🪙23, 🫧17, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+    39 | tippe bBub | Gegner mittel | play, E4, ❤️7/7, Lv2, 🪙23, 🫧17, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  40.2 | halte Finger (153,457) 0.4 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙23, 🫧17, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  41.1 | halte Finger (153,457) 0.4 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙23, 🫧17, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  43.2 | halte Finger (171,593) 1.6 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙23, 🫧17, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  45.3 | halte Finger (168,594) 1.6 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙23, 🫧17, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  45.6 | tippe Boden (349,357) | Gegner slime | play, E4, ❤️7/7, Lv2, 🪙23, 🫧17, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+    46 | tippe bBub | Gegner mittel | play, E4, ❤️7/7, Lv2, 🪙23, 🫧16, ✨0.667, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  46.2 | Ereignisse: besiegt+1
+  46.6 | Bild #22
+    47 | Bild #23
+  47.3 | Bild #24
+  47.5 | tippe Boden (123,463) | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙24, 🫧18, ✨0.667, Gegner 4, besiegt 3, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  47.7 | Ereignisse: Münzen+1
+    50 | halte Finger (175,591) 1.6 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙24, 🫧18, ✨0.667, Gegner 4, besiegt 3, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  52.1 | halte Finger (169,594) 1.6 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙24, 🫧18, ✨0.667, Gegner 4, besiegt 3, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  52.5 | tippe Boden (169,594) | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙24, 🫧18, ✨0.667, Gegner 4, besiegt 3, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+    54 | Ereignisse: Münzen+1
+  55.1 | halte Finger (160,455) 0.4 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙25, 🫧18, ✨0.667, Gegner 4, besiegt 3, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  57.3 | halte Finger (213,594) 1.7 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙25, 🫧18, ✨0.667, Gegner 4, besiegt 3, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  57.7 | tippe Boden (197,597) | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙25, 🫧18, ✨0.667, Gegner 4, besiegt 3, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  58.3 | tippe Boden (180,400) | Gegner boss | play, E4, ❤️7/7, Lv2, 🪙25, 🫧18, ✨0.667, Gegner 5, besiegt 3, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  58.6 | Bild #25
+  59.2 | Bild #26
+  59.7 | Bild #27
+  60.4 | Bild #28
+  63.3 | Bild #29
+  63.6 | Bild #30
+  64.1 | Bild #31
+  64.3 | Ereignisse: getroffen −2
+  64.6 | Bild #32
+    65 | Bild #33
+  65.4 | Bild #34
+  65.6 | tippe bDash | raus aus Warnkreis | play, E4, ❤️3/7, Lv2, 🪙25, 🫧18, ✨0.667, Gegner 7, besiegt 3, Boss Moosbart 237, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  65.8 | Ereignisse: getroffen −2
+  66.2 | Bild #35
+  66.6 | Bild #36
+    67 | Bild #37
+  67.1 | tippe bAtk | Gegner nah | play, E4, ❤️3/7, Lv2, 🪙25, 🫧18, ✨0.667, Gegner 7, besiegt 3, Boss Moosbart 237, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  67.4 | Ereignisse: besiegt+1
+  67.7 | Bild #38
+  68.1 | Bild #39
+  68.5 | Bild #40
+  68.6 | tippe Boden (289,435) | Gegner boss | play, E4, ❤️3/7, Lv2, 🪙25, 🫧19, ✨0.667, Gegner 6, besiegt 4, Boss Moosbart 237, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+  68.8 | Ereignisse: getroffen −2
+  71.3 | Bild #41
+  71.6 | Bild #42
+    72 | Bild #43
+  72.2 | tippe bDash | raus aus Warnkreis | play, E4, ❤️1/7, Lv2, 🪙25, 🫧19, ✨0.667, Gegner 6, besiegt 4, Boss Moosbart 211, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+  72.7 | tippe bPot | wenig Leben | play, E4, ❤️5/7, Lv2, 🪙25, 🫧19, ✨0.667, Gegner 6, besiegt 4, Boss Moosbart 211, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+    73 | tippe Boden (314,430) | Gegner boss | play, E4, ❤️5/7, Lv2, 🪙25, 🫧19, ✨0.667, Gegner 6, besiegt 4, Boss Moosbart 211, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+  73.4 | tippe Boden (247,422) | Gegner boss | play, E4, ❤️5/7, Lv2, 🪙25, 🫧19, ✨0.667, Gegner 6, besiegt 4, Boss Moosbart 211, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+  73.9 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙25, 🫧20, ✨0.667, Gegner 5, besiegt 5, Boss Moosbart 185, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+  74.1 | Ereignisse: besiegt+1
+  74.3 | Bild #44
+  74.7 | Bild #45
+    75 | Bild #46
+  75.1 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙26, 🫧20, ✨0.667, Gegner 7, besiegt 5, Boss Moosbart 185, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  75.3 | Ereignisse: Münzen+1
+  75.6 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙26, 🫧20, ✨0.667, Gegner 7, besiegt 5, Boss Moosbart 172, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+    76 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙26, 🫧20, ✨0.667, Gegner 7, besiegt 5, Boss Moosbart 159, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  76.4 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙26, 🫧20, ✨0.667, Gegner 7, besiegt 5, Boss Moosbart 159, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  76.9 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙26, 🫧20, ✨0.667, Gegner 7, besiegt 5, Boss Moosbart 133, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  77.3 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙26, 🫧20, ✨0.667, Gegner 7, besiegt 5, Boss Moosbart 133, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  77.8 | tippe bDash | raus aus Warnkreis | play, E4, ❤️5/7, Lv2, 🪙26, 🫧20, ✨0.667, Gegner 7, besiegt 5, Boss Moosbart 133, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  78.3 | tippe bBub | Gegner mittel | play, E4, ❤️5/7, Lv2, 🪙26, 🫧19, ✨0.667, Gegner 7, besiegt 5, Boss Moosbart 133, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  78.8 | tippe bBub | Gegner mittel | play, E4, ❤️5/7, Lv2, 🪙26, 🫧19, ✨0.667, Gegner 7, besiegt 5, Boss Moosbart 133, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  79.2 | tippe Boden (263,378) | Gegner wichtel | play, E4, ❤️5/7, Lv2, 🪙26, 🫧19, ✨0.667, Gegner 7, besiegt 5, Boss Moosbart 133, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  79.8 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙26, 🫧20, ✨0.667, Gegner 6, besiegt 6, Boss Moosbart 133, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+    80 | Ereignisse: besiegt+1
+  80.3 | Bild #47
+  80.7 | Bild #48
+    81 | Bild #49
+  81.3 | tippe bBub | Gegner mittel | play, E4, ❤️5/7, Lv2, 🪙26, 🫧19, ✨0.667, Gegner 8, besiegt 6, Boss Moosbart 133, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  81.7 | tippe Boden (105,401) | Gegner boss | play, E4, ❤️5/7, Lv2, 🪙26, 🫧19, ✨0.667, Gegner 8, besiegt 6, Boss Moosbart 133, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  82.1 | tippe Boden (156,413) | Gegner boss | play, E4, ❤️5/7, Lv2, 🪙26, 🫧19, ✨0.667, Gegner 8, besiegt 6, Boss Moosbart 133, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  82.6 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙26, 🫧19, ✨0.667, Gegner 9, besiegt 6, Boss Moosbart 120, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  83.1 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙26, 🫧19, ✨0.667, Gegner 9, besiegt 6, Boss Moosbart 107, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  83.7 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙26, 🫧19, ✨0.667, Gegner 9, besiegt 6, Boss Moosbart 107, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  84.1 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙26, 🫧19, ✨0.667, Gegner 9, besiegt 6, Boss Moosbart 107, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  84.7 | tippe bAtk | Gegner nah | play, E4, ❤️5/7, Lv2, 🪙26, 🫧19, ✨0.667, Gegner 9, besiegt 6, Boss Moosbart 107, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  84.9 | Ereignisse: besiegt+1, LEVEL 3
+  85.4 | Bild #50
+  85.9 | Bild #51
+  86.3 | Bild #52
+  86.7 | tippe skPill | Talentpunkt (+N) | bag, E4, ❤️6/8, Lv3, 🪙27, 🫧20, ✨0.667, Gegner 10, besiegt 7, Boss Moosbart 81, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase']
+  87.6 | Bild #53
+  87.9 | tippe Talent + |  | bag, E4, ❤️6/8, Lv3, 🪙27, 🫧20, ✨0.667, Gegner 10, besiegt 7, Boss Moosbart 81, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase']
+  88.5 | tippe Talent + |  | bag, E4, ❤️6/8, Lv3, 🪙27, 🫧20, ✨0.667, Gegner 10, besiegt 7, Boss Moosbart 81, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase']
+  89.2 | Bild #54
+  89.4 | tippe btnBagClose | Rucksack zu | play, E4, ❤️6/8, Lv3, 🪙27, 🫧20, ✨0.667, Gegner 10, besiegt 7, Boss Moosbart 81, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  89.9 | Ereignisse: getroffen −2, Münzen+1
+  90.2 | Bild #55
+  90.6 | Bild #56
+    91 | Bild #57
+  91.2 | tippe bAtk | Gegner nah | play, E4, ❤️6/8, Lv3, 🪙27, 🫧20, ✨0.667, Gegner 10, besiegt 7, Boss Moosbart 25, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  91.6 | tippe bAtk | Gegner nah | play, E4, ❤️6/8, Lv3, 🪙27, 🫧20, ✨0.667, Gegner 10, besiegt 7, Boss Moosbart 25, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  91.9 | tippe bDash | raus aus Warnkreis | play, E4, ❤️6/8, Lv3, 🪙27, 🫧20, ✨0.667, Gegner 10, besiegt 7, Boss Moosbart 11, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  92.4 | tippe bAtk | Gegner nah | play, E4, ❤️6/8, Lv3, 🪙28, 🫧20, ✨0.667, Gegner 9, besiegt 8, Boss Moosbart 11, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  92.6 | Ereignisse: besiegt+1, Münzen+1
+    93 | Bild #58
+  93.4 | Bild #59
+  93.9 | Bild #60
+    94 | tippe Boden (94,409) | Gegner boss | play, E4, ❤️6/8, Lv3, 🪙28, 🫧20, ✨0.667, Gegner 9, besiegt 8, Boss Moosbart 11, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  94.3 | tippe Boden (172,417) | Gegner boss | play, E4, ❤️6/8, Lv3, 🪙28, 🫧20, ✨0.667, Gegner 9, besiegt 8, Boss Moosbart 11, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  94.6 | Ereignisse: besiegt+1, Münzen+1, LEVEL 4
+  95.1 | Bild #61
+  95.6 | Bild #62
+    96 | Bild #63
+  96.4 | tippe skPill | Talentpunkt (+N) | bag, E4, ❤️9/9, Lv4, 🪙48, 🫧20, ✨0.667, Gegner 4, besiegt 9, Boss None, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: []
+  97.4 | Bild #64
+  97.8 | tippe Talent + |  | bag, E4, ❤️9/9, Lv4, 🪙48, 🫧20, ✨0.667, Gegner 4, besiegt 9, Boss None, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐']
+  98.3 | tippe Talent + |  | bag, E4, ❤️9/9, Lv4, 🪙48, 🫧20, ✨0.667, Gegner 4, besiegt 9, Boss None, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐']
+  98.8 | Bild #65
+  99.2 | tippe btnBagClose | Rucksack zu | play, E4, ❤️9/9, Lv4, 🪙55, 🫧20, ✨1, Gegner 4, besiegt 9, Boss None, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐', '🦌Neues Kostüm: Waldhüter!epischAnziehen', '✨ Spezialangriff bereit! Drück den ✨-Knopf!']
+  99.9 | Bild #66
+ 100.7 | Bild #67
+ 101.4 | Bild #68
+   102 | Bild #69
+ 102.6 | Bild #70
+ 105.4 | Bild #71
+ 105.8 | Bild #72
+ 106.2 | Bild #73
+ 108.9 | Test-Abkürzung: Ebene 5, 3 ❤️, 0 🧪, 4 Schleime daneben — Spieler tut nichts |  | play, E5, ❤️3/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 14, besiegt 9, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+ 109.2 | Bild #74
+ 109.9 | Bild #75
+ 111.3 | Bild #76
+ 113.7 | Bild #77
+   114 | Bild #78
+ 114.4 | Bild #79
+ 114.4 | Niederlage |  | dead, E5, ❤️0/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 14, besiegt 9, Boss None, Treppe offen, Oma: -, Fenster: ['scrDead'], Meldungen: []
+ 114.6 | tippe btnRevive | Weiterspielen nach Niederlage | dead, E5, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 14, besiegt 9, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+   117 | Bild #80
+ 117.5 | Bild #81
+   118 | Bild #82
+ 120.6 | Test-Abkürzung: Ebene 20 (KK.goto) |  | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 12, besiegt 9, Boss Kellerkönig 2106, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+   121 | Bild #83
+   121 | Test-Abkürzung: in die Arena gestellt, unverwundbar |  | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 12, besiegt 9, Boss Kellerkönig 2106, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['Besiege den Kellerkönig — dann öffnet sich das ✨ 20. Portal!']
+ 127.4 | Bild #84
+ 128.1 | Bild #85
+ 128.7 | Bild #86
+ 131.2 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 2106, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 131.8 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 2090, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 132.3 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 2074, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 132.7 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 2074, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 133.1 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 2074, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 133.5 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 2058, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 133.9 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 2058, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 134.4 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 2042, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 134.8 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 2026, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 135.2 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 2026, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 135.8 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 1994, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 136.2 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 1994, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 136.7 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 16, besiegt 9, Boss Kellerkönig 1962, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 137.1 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 19, besiegt 9, Boss Kellerkönig 1962, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 137.6 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 19, besiegt 9, Boss Kellerkönig 1962, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+   138 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 19, besiegt 9, Boss Kellerkönig 1946, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 138.4 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 19, besiegt 9, Boss Kellerkönig 1946, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 138.9 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 19, besiegt 9, Boss Kellerkönig 1930, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 139.4 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 19, besiegt 9, Boss Kellerkönig 1930, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 139.8 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️11/11, Lv4, 🪙72, 🫧20, ✨1, Gegner 19, besiegt 9, Boss Kellerkönig 1914, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 140.4 | Bild #87
+ 140.8 | Bild #88
+ 141.2 | Bild #89
+ 141.2 | Test-Abkürzung: Kellerkönig besiegt (KK.kill) |  | play, E20, ❤️14/14, Lv7, 🪙73, 🫧20, ✨1, Gegner 12, besiegt 10, Boss None, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 141.9 | Bild #90
+ 142.7 | Bild #91
+ 143.4 | Bild #92
+ 144.3 | Bild #93
+ 147.4 | Bild #94
+ 147.8 | Bild #95
+ 148.5 | Bild #96
+ 148.5 | Siegesbildschirm |  | win, E20, ❤️16/16, Lv7, 🪙153, 🫧20, ✨1, Gegner 12, besiegt 10, Boss None, Treppe offen, Oma: -, Fenster: ['scrWin'], Meldungen: ['🔥Neues Kostüm: Phönix!mythisch ✨Anziehen']
+ 148.7 | tippe btnWinMenu | Zum Menü | menu, E20, ❤️16/16, Lv7, 🪙153, 🫧20, ✨1, Gegner 12, besiegt 10, Boss None, Treppe offen, Oma: -, Fenster: ['scrMenu'], Meldungen: ['🔥Neues Kostüm: Phönix!mythisch ✨Anziehen']
+ 150.3 | Bild #97
+ 150.6 | tippe btnNew | Neues Spiel nach Sieg | menu, E20, ❤️16/16, Lv7, 🪙153, 🫧20, ✨1, Gegner 12, besiegt 10, Boss None, Treppe offen, Oma: -, Fenster: ['scrConfirm'], Meldungen: ['🔥Neues Kostüm: Phönix!mythisch ✨Anziehen']
+ 151.6 | Bild #98
+ 151.8 | tippe btnYes | Ja, ersetzen | create, E20, ❤️16/16, Lv7, 🪙153, 🫧20, ✨1, Gegner 12, besiegt 10, Boss None, Treppe offen, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+ 152.9 | tippe btnGo | Los | create, E20, ❤️16/16, Lv7, 🪙153, 🫧20, ✨1, Gegner 12, besiegt 10, Boss None, Treppe offen, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+ 155.2 | Bild #99
+ 155.6 | Bild #100
+ 156.1 | Bild #101
+ 156.1 | Neustart fertig |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Hallo Räupchen! Ich bin Oma Pilzhut. 👆 Tipp irgendwo auf den Boden, um zu laufe, Fenster: [], Meldungen: []
+== quer (Abbruch: None, Seitenfehler: 0, Knopfgrößen px: btnNew 317×46, btnGo 776×56, bBub 64×64, skPill 31×17, btnBagClose 776×56, bAtk 86×86, bDash 64×64, btnRevive 386×56, btnWinMenu 317×48, btnYes 386×56)
+   2.2 | geladen |  | menu, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrMenu'], Meldungen: []
+   2.4 | Bild #102
+     3 | tippe btnNew | Neues Spiel | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+   3.8 | tippe btnGo | Los | create, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+     8 | Test-Abkürzung: Ebene 3 direkt (KK.goto) |  | play, E3, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 9, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+   8.2 | Bild #103
+   8.2 | Test-Abkürzung: neben die Treppe gestellt |  | play, E3, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 9, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+   9.2 | Bild #104
+   9.4 | tippe Boden (487,271) | Treppe | play, E3, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 9, besiegt 0, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  10.6 | Bild #105
+    11 | Bild #106
+  11.5 | Bild #107
+  11.9 | Bild #108
+  13.6 | Bild #109
+  13.8 | Bild #110
+  14.1 | Bild #111
+  14.1 | Test-Abkürzung: Schwert +8, 3 Tränke dazu (Boss-Kampf kürzer) |  | play, E4, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 7, besiegt 0, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  14.3 | Bild #112
+  14.5 | Bild #113
+  14.8 | Bild #114
+  16.8 | halte Finger (632,344) 1.7 s | Boss-Arena | play, E4, ❤️6/6, Lv1, 🪙1, 🫧17, ✨0, Gegner 6, besiegt 1, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Wichtel! Schau in den 🎒 Rucksack.']
+    17 | Ereignisse: besiegt+1, Münzen+1
+  17.3 | Bild #115
+  17.8 | Bild #116
+  18.1 | Bild #117
+  19.5 | halte Finger (628,238) 1.2 s | Boss-Arena | play, E4, ❤️6/6, Lv1, 🪙6, 🫧17, ✨0, Gegner 6, besiegt 1, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  19.7 | Ereignisse: Münzen+5
+  19.9 | tippe Boden (592,154) | Gegner bat | play, E4, ❤️6/6, Lv1, 🪙6, 🫧17, ✨0, Gegner 6, besiegt 1, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  20.3 | tippe Boden (546,182) | Gegner bat | play, E4, ❤️6/6, Lv1, 🪙6, 🫧17, ✨0, Gegner 6, besiegt 1, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  20.7 | tippe bBub | Gegner mittel | play, E4, ❤️7/7, Lv2, 🪙6, 🫧18, ✨0, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.', '⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐']
+  20.9 | Ereignisse: besiegt+1, LEVEL 2
+  21.3 | Bild #118
+  21.6 | Bild #119
+  22.1 | Bild #120
+  22.3 | tippe skPill | Talentpunkt (+N) | bag, E4, ❤️7/7, Lv2, 🪙11, 🫧18, ✨0, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.', '⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐', '⚔️ NEUE WAFFE: Sternenschwert! (Schaden 13)']
+  23.3 | Bild #121
+  23.6 | tippe Talent + |  | bag, E4, ❤️7/7, Lv2, 🪙11, 🫧18, ✨0, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['📖 Neu im Sammelalbum: Fledermaus! Schau in den 🎒 Rucksack.', '⭐ Level 2! +2 Talentpunkte — tipp oben links auf ⭐', '⚔️ NEUE WAFFE: Sternenschwert! (Schaden 13)']
+  24.2 | tippe Talent + |  | bag, E4, ❤️7/7, Lv2, 🪙11, 🫧18, ✨0, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['⚔️ NEUE WAFFE: Sternenschwert! (Schaden 13)']
+  24.7 | Bild #122
+  24.9 | tippe btnBagClose | Rucksack zu | play, E4, ❤️7/7, Lv2, 🪙11, 🫧18, ✨0, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  25.4 | Ereignisse: Münzen+5
+  26.8 | halte Finger (592,188) 1.1 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙12, 🫧18, ✨0, Gegner 5, besiegt 2, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  27.1 | Ereignisse: Münzen+1
+  28.8 | halte Finger (647,303) 1.5 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙12, 🫧20, ✨0, Gegner 4, besiegt 3, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+    29 | Ereignisse: besiegt+1
+  29.2 | Bild #123
+  29.6 | Bild #124
+    30 | Bild #125
+  30.1 | tippe Boden (639,295) | Gegner bat | play, E4, ❤️7/7, Lv2, 🪙14, 🫧20, ✨0, Gegner 4, besiegt 3, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  30.4 | Ereignisse: Münzen+2
+  30.6 | tippe bBub | Gegner mittel | play, E4, ❤️7/7, Lv2, 🪙14, 🫧19, ✨0, Gegner 4, besiegt 3, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  31.1 | tippe bAtk | Gegner nah | play, E4, ❤️7/7, Lv2, 🪙14, 🫧20, ✨0, Gegner 3, besiegt 4, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  31.3 | Ereignisse: besiegt+1
+  31.6 | Bild #126
+    32 | Bild #127
+  32.4 | Bild #128
+  32.6 | Ereignisse: Münzen+3
+  34.4 | halte Finger (642,314) 1.5 s | Boss-Arena | play, E4, ❤️7/7, Lv2, 🪙17, 🫧20, ✨0, Gegner 3, besiegt 4, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  34.7 | tippe Boden (535,343) | Gegner bat | play, E4, ❤️7/7, Lv2, 🪙17, 🫧20, ✨0, Gegner 3, besiegt 4, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+    35 | tippe Boden (481,363) | Gegner bat | play, E4, ❤️7/7, Lv2, 🪙17, 🫧20, ✨0, Gegner 3, besiegt 4, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+    36 | tippe Boden (610,306) | Gegner wichtel | play, E4, ❤️7/7, Lv2, 🪙17, 🫧20, ✨0, Gegner 3, besiegt 4, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  36.3 | tippe Boden (569,322) | Gegner wichtel | play, E4, ❤️7/7, Lv2, 🪙17, 🫧20, ✨0, Gegner 3, besiegt 4, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  36.5 | Ereignisse: Münzen+1
+  36.6 | tippe Boden (555,199) | Gegner bat | play, E4, ❤️7/7, Lv2, 🪙18, 🫧20, ✨0, Gegner 3, besiegt 4, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  36.9 | tippe Boden (491,218) | Gegner bat | play, E4, ❤️7/7, Lv2, 🪙18, 🫧20, ✨0, Gegner 3, besiegt 4, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  37.2 | Ereignisse: besiegt+1, Münzen+1, LEVEL 3
+  37.6 | Bild #129
+    38 | Bild #130
+  38.4 | Bild #131
+  38.7 | tippe skPill | Talentpunkt (+N) | bag, E4, ❤️8/8, Lv3, 🪙24, 🫧20, ✨0, Gegner 2, besiegt 5, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase']
+  39.5 | Bild #132
+  39.7 | tippe Talent + |  | bag, E4, ❤️8/8, Lv3, 🪙24, 🫧20, ✨0, Gegner 2, besiegt 5, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase']
+  40.2 | tippe Talent + |  | bag, E4, ❤️8/8, Lv3, 🪙24, 🫧20, ✨0, Gegner 2, besiegt 5, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['⭐ Level 3! +2 Talentpunkte — tipp oben links auf ⭐ · 🫧+1 Blase']
+  40.7 | Bild #133
+  40.9 | tippe btnBagClose | Rucksack zu | play, E4, ❤️8/8, Lv3, 🪙24, 🫧20, ✨0, Gegner 2, besiegt 5, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  41.4 | Ereignisse: Münzen+5
+  41.5 | tippe Boden (515,344) | Gegner wichtel | play, E4, ❤️8/8, Lv3, 🪙24, 🫧20, ✨0, Gegner 2, besiegt 5, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  41.8 | tippe Boden (462,318) | Gegner wichtel | play, E4, ❤️8/8, Lv3, 🪙24, 🫧20, ✨0, Gegner 2, besiegt 5, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  42.2 | tippe bBub | Gegner mittel | play, E4, ❤️8/8, Lv3, 🪙24, 🫧19, ✨0, Gegner 2, besiegt 5, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  42.6 | tippe bAtk | Gegner nah | play, E4, ❤️8/8, Lv3, 🪙24, 🫧20, ✨0, Gegner 1, besiegt 6, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  42.8 | Ereignisse: besiegt+1
+  43.2 | Bild #134
+  43.5 | Bild #135
+    44 | Bild #136
+  45.5 | halte Finger (364,353) 1.4 s | Boss-Arena | play, E4, ❤️8/8, Lv3, 🪙30, 🫧20, ✨0, Gegner 1, besiegt 6, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  45.7 | Ereignisse: Münzen+6
+  46.5 | halte Finger (359,268) 0.5 s | Boss-Arena | play, E4, ❤️8/8, Lv3, 🪙30, 🫧20, ✨0, Gegner 1, besiegt 6, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  47.3 | halte Finger (365,260) 0.4 s | Boss-Arena | play, E4, ❤️8/8, Lv3, 🪙31, 🫧20, ✨0, Gegner 1, besiegt 6, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  47.6 | Ereignisse: Münzen+1
+  48.2 | halte Finger (366,256) 0.4 s | Boss-Arena | play, E4, ❤️8/8, Lv3, 🪙31, 🫧20, ✨0, Gegner 1, besiegt 6, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  48.7 | tippe bAtk | Gegner nah | play, E4, ❤️8/8, Lv3, 🪙32, 🫧20, ✨0, Gegner 1, besiegt 6, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  48.9 | Ereignisse: besiegt+1, Münzen+2
+  49.2 | Bild #137
+  49.6 | Bild #138
+  50.1 | Bild #139
+  50.7 | halte Finger (359,258) 0.4 s | Boss-Arena | play, E4, ❤️8/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 0, besiegt 7, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['✨ Glitzerstein! Blasen-Schaden +1']
+  50.9 | Ereignisse: Münzen+8
+  51.5 | halte Finger (366,256) 0.4 s | Boss-Arena | play, E4, ❤️8/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 0, besiegt 7, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['✨ Glitzerstein! Blasen-Schaden +1', '🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!']
+  52.4 | halte Finger (357,261) 0.5 s | Boss-Arena | play, E4, ❤️8/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 0, besiegt 7, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['✨ Glitzerstein! Blasen-Schaden +1', '🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!']
+  53.4 | halte Finger (362,270) 0.5 s | Boss-Arena | play, E4, ❤️8/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 0, besiegt 7, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['🪄 Zauberstab! 3 Seifenblasen pro Schuss (kostet trotzdem nur 1 🫧)!']
+  54.4 | halte Finger (356,280) 0.6 s | Boss-Arena | play, E4, ❤️8/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 0, besiegt 7, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  55.7 | halte Finger (362,303) 0.8 s | Boss-Arena | play, E4, ❤️8/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 0, besiegt 7, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  57.2 | halte Finger (483,366) 1.0 s | Boss-Arena | play, E4, ❤️8/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 0, besiegt 7, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  58.1 | halte Finger (464,363) 0.5 s | Boss-Arena | play, E4, ❤️8/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 1, besiegt 7, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  58.4 | tippe Boden (403,207) | Gegner boss | play, E4, ❤️8/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 1, besiegt 7, Boss Moosbart 354, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  58.8 | Bild #140
+  59.4 | Bild #141
+  59.9 | Bild #142
+  60.5 | Bild #143
+  63.3 | Bild #144
+  63.7 | Bild #145
+  64.1 | Bild #146
+  64.3 | Ereignisse: getroffen −2
+  64.7 | Bild #147
+  65.2 | Bild #148
+  65.6 | Bild #149
+  65.8 | tippe bAtk | Gegner nah | play, E4, ❤️6/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 3, besiegt 7, Boss Moosbart 204, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  66.3 | tippe bAtk | Gegner nah | play, E4, ❤️6/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 3, besiegt 7, Boss Moosbart 204, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  66.7 | tippe bAtk | Gegner nah | play, E4, ❤️6/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 3, besiegt 7, Boss Moosbart 204, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  67.1 | tippe bAtk | Gegner nah | play, E4, ❤️6/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 3, besiegt 7, Boss Moosbart 204, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  67.5 | tippe bDash | raus aus Warnkreis | play, E4, ❤️6/8, Lv3, 🪙41, 🫧20, ✨0, Gegner 3, besiegt 7, Boss Moosbart 189, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+    68 | tippe bBub | Gegner mittel | play, E4, ❤️6/8, Lv3, 🪙41, 🫧19, ✨0, Gegner 5, besiegt 7, Boss Moosbart 189, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  68.3 | tippe Boden (385,178) | Gegner boss | play, E4, ❤️6/8, Lv3, 🪙41, 🫧19, ✨0, Gegner 5, besiegt 7, Boss Moosbart 189, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  68.7 | tippe Boden (411,207) | Gegner boss | play, E4, ❤️6/8, Lv3, 🪙41, 🫧19, ✨0, Gegner 5, besiegt 7, Boss Moosbart 176, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+    69 | tippe bBub | Gegner mittel | play, E4, ❤️6/8, Lv3, 🪙41, 🫧18, ✨0, Gegner 5, besiegt 7, Boss Moosbart 176, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  69.5 | tippe bAtk | Gegner nah | play, E4, ❤️6/8, Lv3, 🪙41, 🫧18, ✨0, Gegner 5, besiegt 7, Boss Moosbart 147, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  69.9 | tippe bAtk | Gegner nah | play, E4, ❤️9/9, Lv4, 🪙41, 🫧19, ✨0, Gegner 4, besiegt 8, Boss Moosbart 132, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐']
+  70.1 | Ereignisse: besiegt+1, LEVEL 4
+  70.4 | Bild #150
+  70.7 | Bild #151
+  71.2 | Bild #152
+  71.5 | tippe skPill | Talentpunkt (+N) | bag, E4, ❤️9/9, Lv4, 🪙41, 🫧19, ✨0, Gegner 4, besiegt 8, Boss Moosbart 102, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: []
+  72.4 | Bild #153
+  72.7 | tippe Talent + |  | bag, E4, ❤️9/9, Lv4, 🪙41, 🫧19, ✨0, Gegner 4, besiegt 8, Boss Moosbart 102, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: []
+  73.2 | tippe Talent + |  | bag, E4, ❤️9/9, Lv4, 🪙41, 🫧19, ✨0, Gegner 4, besiegt 8, Boss Moosbart 102, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: []
+  73.9 | Bild #154
+  74.1 | tippe btnBagClose | Rucksack zu | play, E4, ❤️9/9, Lv4, 🪙41, 🫧19, ✨0, Gegner 4, besiegt 8, Boss Moosbart 102, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐']
+  74.9 | tippe bAtk | Gegner nah | play, E4, ❤️9/9, Lv4, 🪙41, 🫧20, ✨0, Gegner 3, besiegt 9, Boss Moosbart 102, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐']
+  75.1 | Ereignisse: besiegt+1
+  75.4 | Bild #155
+  75.8 | Bild #156
+  76.2 | Bild #157
+  76.4 | tippe bAtk | Gegner nah | play, E4, ❤️9/9, Lv4, 🪙41, 🫧20, ✨0, Gegner 3, besiegt 9, Boss Moosbart 86, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐']
+  76.9 | tippe bDash | raus aus Warnkreis | play, E4, ❤️9/9, Lv4, 🪙41, 🫧20, ✨0, Gegner 6, besiegt 9, Boss Moosbart 54, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['⭐ Level 4! +2 Talentpunkte — tipp oben links auf ⭐']
+  77.3 | tippe bBub | Gegner mittel | play, E4, ❤️9/9, Lv4, 🪙41, 🫧19, ✨0, Gegner 6, besiegt 9, Boss Moosbart 54, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  77.7 | tippe bBub | Gegner mittel | play, E4, ❤️9/9, Lv4, 🪙41, 🫧19, ✨0, Gegner 6, besiegt 9, Boss Moosbart 54, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  78.2 | tippe bBub | Gegner mittel | play, E4, ❤️9/9, Lv4, 🪙41, 🫧18, ✨0, Gegner 6, besiegt 9, Boss Moosbart 41, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  78.6 | tippe Boden (404,187) | Gegner boss | play, E4, ❤️9/9, Lv4, 🪙41, 🫧18, ✨0, Gegner 6, besiegt 9, Boss Moosbart 41, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+    79 | tippe Boden (416,219) | Gegner boss | play, E4, ❤️9/9, Lv4, 🪙41, 🫧18, ✨0, Gegner 6, besiegt 9, Boss Moosbart 27, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  79.2 | Ereignisse: besiegt+1
+  79.5 | Bild #158
+  79.9 | Bild #159
+  80.4 | Bild #160
+  80.6 | tippe bDash | raus aus Warnkreis | play, E4, ❤️10/10, Lv5, 🪙41, 🫧20, ✨0, Gegner 0, besiegt 11, Boss None, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+  80.9 | Ereignisse: besiegt+1, LEVEL 5
+  81.3 | Bild #161
+  81.6 | Bild #162
+  82.2 | Bild #163
+  82.6 | tippe skPill | Talentpunkt (+N) | bag, E4, ❤️12/12, Lv5, 🪙73, 🫧20, ✨0.333, Gegner 0, besiegt 11, Boss None, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['🦌Neues Kostüm: Waldhüter!epischAnziehen']
+  83.4 | Bild #164
+  83.7 | tippe Talent + |  | bag, E4, ❤️12/12, Lv5, 🪙73, 🫧20, ✨0.333, Gegner 0, besiegt 11, Boss None, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['🦌Neues Kostüm: Waldhüter!epischAnziehen', '🍄 Pilzhut! Sieht super aus · ❤️+2', '⭐ Level 5! +2 Talentpunkte — tipp oben links auf ⭐']
+  84.3 | tippe Talent + |  | bag, E4, ❤️12/12, Lv5, 🪙73, 🫧20, ✨0.333, Gegner 0, besiegt 11, Boss None, Treppe versiegelt, Oma: -, Fenster: ['scrBag'], Meldungen: ['🦌Neues Kostüm: Waldhüter!epischAnziehen', '🍄 Pilzhut! Sieht super aus · ❤️+2', '⭐ Level 5! +2 Talentpunkte — tipp oben links auf ⭐']
+  84.8 | Bild #165
+  85.1 | tippe btnBagClose | Rucksack zu | play, E4, ❤️12/12, Lv5, 🪙75, 🫧20, ✨0.333, Gegner 0, besiegt 11, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: ['🦌Neues Kostüm: Waldhüter!epischAnziehen', '🍄 Pilzhut! Sieht super aus · ❤️+2', '⭐ Level 5! +2 Talentpunkte — tipp oben links auf ⭐']
+  85.7 | Bild #166
+  86.4 | Bild #167
+    87 | Bild #168
+  87.6 | Bild #169
+  88.2 | Bild #170
+    91 | Bild #171
+  91.4 | Bild #172
+  91.8 | Bild #173
+  94.5 | Test-Abkürzung: Ebene 5, 3 ❤️, 0 🧪, 4 Schleime daneben — Spieler tut nichts |  | play, E5, ❤️3/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 14, besiegt 11, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+  94.9 | Bild #174
+  95.5 | Bild #175
+  96.8 | Bild #176
+  98.3 | Bild #177
+  99.7 | Bild #178
+ 100.1 | Bild #179
+ 100.5 | Bild #180
+ 100.5 | Niederlage |  | dead, E5, ❤️0/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 14, besiegt 11, Boss None, Treppe offen, Oma: -, Fenster: ['scrDead'], Meldungen: []
+ 100.8 | tippe btnRevive | Weiterspielen nach Niederlage | dead, E5, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 14, besiegt 11, Boss None, Treppe offen, Oma: -, Fenster: [], Meldungen: []
+ 103.1 | Bild #181
+ 103.5 | Bild #182
+ 103.9 | Bild #183
+ 106.6 | Test-Abkürzung: Ebene 20 (KK.goto) |  | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 12, besiegt 11, Boss Kellerkönig 2145, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+   107 | Bild #184
+ 107.1 | Test-Abkürzung: in die Arena gestellt, unverwundbar |  | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 12, besiegt 11, Boss Kellerkönig 2145, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: ['Besiege den Kellerkönig — dann öffnet sich das ✨ 20. Portal!']
+ 113.1 | Bild #185
+ 113.9 | Bild #186
+ 114.6 | Bild #187
+   117 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2128, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 117.4 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2128, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 117.9 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2111, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 118.3 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2111, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 118.7 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2111, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 119.1 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2094, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 119.5 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2077, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 119.9 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2077, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 120.2 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2077, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 120.6 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2043, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 120.9 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2043, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 121.3 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2026, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 121.6 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2026, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 121.9 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2009, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 122.3 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 2009, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 122.7 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 16, besiegt 11, Boss Kellerkönig 1992, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 123.2 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 19, besiegt 11, Boss Kellerkönig 1975, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 123.6 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 19, besiegt 11, Boss Kellerkönig 1975, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+   124 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 19, besiegt 11, Boss Kellerkönig 1958, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 124.3 | tippe bAtk | Kellerkönig hauen | play, E20, ❤️12/12, Lv5, 🪙77, 🫧20, ✨0.333, Gegner 19, besiegt 11, Boss Kellerkönig 1958, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+ 124.8 | Bild #188
+ 125.2 | Bild #189
+ 125.6 | Bild #190
+ 125.6 | Test-Abkürzung: Kellerkönig besiegt (KK.kill) |  | play, E20, ❤️14/14, Lv7, 🪙78, 🫧20, ✨0.333, Gegner 12, besiegt 12, Boss None, Treppe versiegelt, Oma: -, Fenster: [], Meldungen: []
+   126 | Bild #191
+ 126.7 | Bild #192
+ 127.6 | Bild #193
+ 128.4 | Bild #194
+ 131.1 | Bild #195
+ 131.7 | Bild #196
+ 132.5 | Bild #197
+ 132.5 | Siegesbildschirm |  | win, E20, ❤️16/16, Lv7, 🪙148, 🫧20, ✨1, Gegner 12, besiegt 12, Boss None, Treppe offen, Oma: -, Fenster: ['scrWin'], Meldungen: ['🔥Neues Kostüm: Phönix!mythisch ✨Anziehen']
+ 132.7 | tippe btnWinMenu | Zum Menü | menu, E20, ❤️16/16, Lv7, 🪙148, 🫧20, ✨1, Gegner 12, besiegt 12, Boss None, Treppe offen, Oma: -, Fenster: ['scrMenu'], Meldungen: ['🔥Neues Kostüm: Phönix!mythisch ✨Anziehen']
+ 134.2 | Bild #198
+ 134.3 | tippe btnNew | Neues Spiel nach Sieg | menu, E20, ❤️16/16, Lv7, 🪙148, 🫧20, ✨1, Gegner 12, besiegt 12, Boss None, Treppe offen, Oma: -, Fenster: ['scrConfirm'], Meldungen: ['🔥Neues Kostüm: Phönix!mythisch ✨Anziehen']
+ 135.4 | Bild #199
+ 135.5 | tippe btnYes | Ja, ersetzen | create, E20, ❤️16/16, Lv7, 🪙148, 🫧20, ✨1, Gegner 12, besiegt 12, Boss None, Treppe offen, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+ 136.5 | tippe btnGo | Los | create, E20, ❤️16/16, Lv7, 🪙148, 🫧20, ✨1, Gegner 12, besiegt 12, Boss None, Treppe offen, Oma: -, Fenster: ['scrCreate'], Meldungen: []
+ 138.8 | Bild #200
+ 139.2 | Bild #201
+ 139.6 | Bild #202
+ 139.6 | Neustart fertig |  | play, E0, ❤️6/6, Lv1, 🪙0, 🫧15, ✨0, Gegner 0, besiegt 0, Boss None, Treppe None, Oma: Hallo Schoki! Ich bin Oma Pilzhut. 👆 Tipp irgendwo auf den Boden, um zu laufen , Fenster: [], Meldungen: []

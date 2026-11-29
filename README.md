@@ -228,6 +228,12 @@ node tests/node/vorlage.test.mjs --zeigen          # v14: Messgrößen (Monte-Ca
 zusätzlich im reinen Software-Raster (Worst Case). Playwright wird global gesucht (`npm root -g`, nvm).
 
 ## Changelog
+- **v14.11 (29.11.2026)** — nach Richter-Runden: Meldungs-Ruhe (höchstens 2, quer 1; `?meldungen=0`), keine Meldungen des alten Laufs im
+  neuen Spiel, Kobold hinter dem Boss deutlicher (`?koboldvorn=0`), Talente quer ohne Abschneiden, Blenden-Titel nicht doppelt.
+- **v14.10 (29.11.2026, [BERICHT_spielspass-koboldkeller-n2-umsetzen-grafik.md](BERICHT_spielspass-koboldkeller-n2-umsetzen-grafik.md))** — Spielspaß-Ideen +
+  Verschönerungen: Mutprobe auf Ebene 1 (`?abzweig=0`), neuer Moosbart (`?moosbart=0`), Blende mit Ebenen-Name (`?blende=0`), Fenster quer
+  ohne Scrollen (`?querfenster=0`), 10 Verschönerungen in `src/schmuck.js` + CSS (`?schmuck=0` = v14.9, `?deko=0` = v12).
+  Prüfungen: `node tests/n2/n2_check.mjs`, `node tests/n2/fenster.mjs`, `node tests/n2/live_check.mjs`, `node tests/node/mutprobe.test.mjs --zeigen`.
 - **v14.9 (28.11.2026, [BERICHT_spielspass-koboldkeller-n1.md](BERICHT_spielspass-koboldkeller-n1.md))** — Spielspaß-Prüfung: 5 Mechanik-/Lesbarkeits-Reparaturen
   hinter Reglern, Skript-Spieler + Richter-Mappe unter `tests/spass/`.
 - **v14 (13.10.2026, [V14_VORLAGEN_BERICHT.md](V14_VORLAGEN_BERICHT.md))** — Vorlagen: 14.1 Bedarfs-Beute + Upgrade-Garantie ·

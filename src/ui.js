@@ -27,7 +27,10 @@ export function hideScreens() { for (const s of SCREENS) $(s).classList.add("hid
 const toasts = [];
 export function toast(msg) {
   // Spielspaß-Prüfung: während einer großen Einblendung warten Meldungen (sonst liegen sie unlesbar übereinander)
-  if (SPASS.bannerruhe) { const w = (G.cardUntil || 0) - performance.now(); if (w > 0) { setTimeout(() => toast(msg), w + 60); return; } }
+  if (SPASS.bannerruhe) { const w = (G.cardUntil || 0) - performance.now(); if (w > 0) { const gen = toastGen; setTimeout(() => { if (!IDEE.meldungen || gen === toastGen) toast(msg); }, w + 60); return; } }
+  // n2 (?meldungen=0 = wie v14.9): höchstens 2 Meldungen gleichzeitig (quer 1). Die neue kommt sofort (Rückmeldung auf Eingaben wie
+  // „Keine Blasen“), die älteste geht dafür (Warten ließ Level-Meldungen zu spät erscheinen, n2-Richter Runde 3)
+  if (IDEE.meldungen && G.screen === "play") while (toasts.length && toastSichtbar() >= toastMax()) toasts.shift().remove();
   const box = $("toasts");
   const el = document.createElement("div");
   el.className = "toast"; el.textContent = msg;
@@ -35,7 +38,10 @@ export function toast(msg) {
   while (toasts.length > 3) toasts.shift().remove();
   setTimeout(() => { el.classList.add("out"); setTimeout(() => { el.remove(); const i = toasts.indexOf(el); if (i >= 0) toasts.splice(i, 1); }, 380); }, 2800);
 }
-export function clearToasts() { for (const t of toasts) t.remove(); toasts.length = 0; }
+let toastGen = 0;                                          // n2: neues Spiel/neue Ebene → aufgeschobene Meldungen des alten Laufs verfallen
+const toastSichtbar = () => $("toasts").querySelectorAll(".toast:not(.out)").length;   // auch Kostüm-Karten zählen
+const toastMax = () => innerWidth > innerHeight && innerHeight <= 520 ? 1 : 2;
+export function clearToasts() { for (const t of toasts) t.remove(); toasts.length = 0; toastGen++; }
 
 // ---------- Titelkarte ----------
 export function banner(title, sub, kind = "", lvl = false) {
@@ -334,6 +340,7 @@ function begin(prof) {
   G.demo = false;
   UI.ed = null; stopPreview();
   resetInput();
+  if (IDEE.meldungen) clearToasts();                         // n2: keine Meldungen des alten Kobolds im neuen Spiel
   fade(() => { startGame(prof); hideScreens(); G.screen = "play"; });
 }
 
@@ -353,7 +360,12 @@ export function openBag(focus) {
   if (G.screen !== "play") return;
   G.screen = "bag"; resetInput();
   renderBag(); show("scrBag"); SFX.click();
-  if (focus === "skills") { const el = $("skillBox"); if (el) el.scrollIntoView({ block: "start" }); }
+  if (focus === "skills") {
+    const el = $("skillBox");
+    // n2: quer stehen die Talente (bei freien Punkten oben) samt Kopfzeile ganz im Fenster → nicht hineinscrollen, sonst ist der Kopf abgeschnitten
+    const querOben = IDEE.quer && G.p && G.p.skPts > 0 && innerWidth > innerHeight && innerHeight <= 520;
+    if (el && !querOben) el.scrollIntoView({ block: "start" });
+  }
 }
 function closeBag() { G.screen = "play"; hideScreens(); }
 const f1 = n => (Math.round(n * 10) / 10).toString().replace(".", ",");

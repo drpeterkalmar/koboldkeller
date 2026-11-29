@@ -1036,7 +1036,7 @@ function triggers(dt) {
   // Spielspaß n2: Mutprobe — einmal ansagen, sobald die Truhe in Sichtweite ist
   if (L.mut && !L.mut.hint && Math.hypot(L.mut.x - p.x, L.mut.y - p.y) < 7.5) {
     L.mut.hint = true; G.stats.mutGesehen = (G.stats.mutGesehen || 0) + 1;
-    H().toast("💎 Mutprobe! Hinter den Pieks-Platten wartet eine Truhe mit Upgrade — oder sicher weiter zur Treppe ⬇️");
+    H().toast("💎 Mutprobe! Truhe mit Upgrade hinter den Pieks-Platten");
   }
 }
 function openChest(pr) {
