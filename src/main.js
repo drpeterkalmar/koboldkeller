@@ -1,5 +1,5 @@
 /* main.js — Boot, Game-Loop, Verdrahtung, Debug-API window.KK (MIT) */
-import { VERSION, SPECIES, PLAYER, MAX_DEPTH, levelName, makeLook, MYTHS, URLQ, SPASS } from "./config.js";
+import { VERSION, SPECIES, PLAYER, MAX_DEPTH, levelName, makeLook, MYTHS, URLQ, SPASS, SCHMUCK, IDEE } from "./config.js";
 import { artCount } from "./art.js";
 import { G, startGame, enterLevel, update, tutUpdate, save, attack, bubbles, dodge, potion, special, killEnt, winGame, makeEnt, makeElite, gainXp, finishTut, recalc, skillUp, skillReset, setLook, magnetOf, unlockMyth, lookForSave } from "./game.js";
 import { R, initRender, resize, setLevel, snapCamera, prewarm, draw, setQuality, toScreen, chunksBereit, workerZustand } from "./render.js";
@@ -42,6 +42,12 @@ const AUTO = new Automatik2D({ stufen: R.qScales.length, start: R.q, aktiv: AUTO
 let qWarte = -1, qVerschoben = 0;
 function stufeSetzen(q) { setQuality(q); fxBudget(q); try { localStorage.setItem(AUTO_KEY, JSON.stringify({ q, t: Date.now() })); } catch (e) { } }
 for (const k of ["sterntipp", "losknopf"]) document.body.classList.toggle(k, SPASS[k]);
+document.body.classList.toggle("schmuck", SCHMUCK);                                  // n2: Verschönerungen (CSS-Teil)
+document.body.classList.toggle("querfenster", IDEE.quer);                             // n2: quer ohne Scrollen
+if (SCHMUCK) document.addEventListener("pointerdown", (ev) => {                       // n2 S10: Knopf-Welle
+  const b = ev.target && ev.target.closest && ev.target.closest(".skill"); if (!b) return;
+  b.classList.remove("welle"); void b.offsetWidth; b.classList.add("welle");
+}, { capture: true, passive: true });
 if (AUTO_ON) {                                              // letzte Stufe dieses Geräts (höchstens 30 Tage alt) als Start
   try { const s = JSON.parse(localStorage.getItem(AUTO_KEY) || "null"); if (s && s.q > 0 && Date.now() - s.t < 30 * 864e5) { setQuality(s.q); fxBudget(R.q); AUTO.festsetzen(R.q); } } catch (e) { }
 }
@@ -62,6 +68,8 @@ G.hooks = {
     UI.showBoss(null);
     if (!G.demo) UI.showTut(G.depth === 0 && G.tutStep >= 0 ? G.tutStep : -1);
     if (!G.demo && G.depth === 1 && G.deepest <= 1) setTimeout(() => UI.toast("🔎 Finde die Treppe ⬇️ — tipp auf Gegner zum Angreifen!"), 1400);
+    // n2 (?abzweig=0 = aus): die Mutprobe gleich ankündigen — Wahl in der ersten Minute: Risiko + Belohnung oder sicher weiter
+    if (!G.demo && G.depth === 1 && G.L.mut && !G.L.mut.ansage) { G.L.mut.ansage = true; setTimeout(() => { if (G.depth === 1 && G.L.mut && !G.L.mut.hint) UI.toast("💎 Ganz in der Nähe: eine Mutprobe-Truhe hinter Pieks-Platten. Traust du dich — oder sicher zur Treppe?"); }, 4200); }
     perfReset();
     TK.zuruecksetzen(); ZB.vergiss(); AUTO.schonen(2);    // Technik: neue Ebene → nichts überblenden, Ladespitze nicht werten
     // fester Takt: das erste Bild nach dem Wechsel rechnet evtl. noch keinen Schritt → den Weg-Pfeil der alten Ebene sofort
@@ -69,7 +77,7 @@ G.hooks = {
     if (TAKT) guideInput();
   },
   // Technik E4: hinter der Blende backt der Worker die neue Ebene; die Blende bleibt zu, bis die nächsten Chunks da sind
-  fade: (cb) => UI.fade(() => { UI.clearToasts(); R.blende = true; cb(); }, null, () => { const w = chunksBereit(); if (!w) { R.blende = false; return null; } return w.finally(() => { R.blende = false; }); }),
+  fade: (cb) => UI.fade(() => { UI.clearToasts(); R.blende = true; cb(); UI.fadeInfo(); }, null, () => { const w = chunksBereit(); if (!w) { R.blende = false; return null; } return w.finally(() => { R.blende = false; }); }),
   boss: (e) => UI.showBoss(e),
   win: (rec, hall) => UI.showWin(rec, hall),
   dead: () => UI.showDead(),

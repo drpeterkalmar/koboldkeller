@@ -619,3 +619,40 @@ function farthest(rooms, df, S, skip) {
 function corridor(m, a, b, rnd) {
   for (const [x, y] of gangKacheln(a, b, rnd() < 0.5 ? 0 : 1)) carve(m, x, y);
 }
+
+// ---------- Spielspaß n2 (?abzweig=0 = aus): Mutprobe auf Ebene 1 ----------
+// Eine echte Wahl in der ersten Minute: In einem Nachbarraum des Eingangs steht eine Truhe in einer Ecke, abgeschirmt von einer
+// L-förmigen Reihe Pieks-Platten (Abstand 2). Wer mutig ist (Takt abpassen oder 💨 drüber), bekommt eine sichere Upgrade-Truhe;
+// der Weg zur Treppe führt nicht durch die Platten. Liest die Karte nur (eigener Zufall) — Karte, Gegner, Beute bleiben gleich.
+// Liefert { chest:{x,y}, plates:[{x,y}], room } oder null.
+export function placeMutprobe(L, rnd) {
+  const m = L.map, S = m.w, rooms = L.rooms;
+  if (!rooms || !rooms.length) return null;
+  const df = distField(m, Math.floor(L.entry.x), Math.floor(L.entry.y));
+  const cand = [];
+  rooms.forEach((r, i) => {
+    if (r.entry || r.stairs || r.arena || r.w < 5 || r.h < 5) return;
+    const dd = df[Math.floor(r.cy) * S + Math.floor(r.cx)];
+    if (!(dd > 0) || dd > 50) return;
+    // Türen = begehbare Kacheln außerhalb des Raums, die an eine Raum-Kachel grenzen
+    const inR = (x, y) => x >= r.x && x < r.x + r.w && y >= r.y && y < r.y + r.h;
+    const doors = [];
+    for (let y = r.y - 1; y <= r.y + r.h; y++) for (let x = r.x - 1; x <= r.x + r.w; x++) {
+      if (inR(x, y) || x < 0 || y < 0 || x >= S || y >= S || m.block[y * S + x]) continue;
+      if (inR(x + 1, y) || inR(x - 1, y) || inR(x, y + 1) || inR(x, y - 1)) doors.push([x, y]);
+    }
+    for (const [cx, cy, sx, sy] of [[r.x, r.y, 1, 1], [r.x + r.w - 1, r.y, -1, 1], [r.x, r.y + r.h - 1, 1, -1], [r.x + r.w - 1, r.y + r.h - 1, -1, -1]]) {
+      // keine Tür darf in den geschützten 2×2-Winkel oder auf die Platten führen (sonst ginge man außen herum)
+      const nah = doors.some(([x, y]) => { const dx = (x - cx) * sx, dy = (y - cy) * sy; return dx >= -1 && dy >= -1 && dx <= 3 && dy <= 3; });
+      if (nah) continue;
+      const plates = [];
+      for (let k = 0; k <= 2; k++) { plates.push({ x: cx + sx * 2 + 0.5, y: cy + sy * k + 0.5 }); if (k < 2) plates.push({ x: cx + sx * k + 0.5, y: cy + sy * 2 + 0.5 }); }
+      if (plates.some(p => m.block[Math.floor(p.y) * S + Math.floor(p.x)])) continue;
+      if (Math.hypot(cx + 0.5 - L.stairs.x, cy + 0.5 - L.stairs.y) < 4) continue;
+      cand.push({ room: i, chest: { x: cx + 0.5, y: cy + 0.5 }, plates, dd: dd + rnd() * 3 });
+    }
+  });
+  if (!cand.length) return null;
+  cand.sort((a, b) => a.dd - b.dd);
+  return cand[0];
+}

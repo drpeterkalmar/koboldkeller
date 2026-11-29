@@ -214,6 +214,8 @@ export const ARROW = {
 export const URLQ = _q;
 // v13: Deko (Boden-/Wand-Details, Licht, Partikel, Rückmeldung) — A/B: ?deko=0 = Aussehen wie v12
 export const DEKO = _q.get("deko") !== "0";
+// n2 (29.11.2026): Verschönerungen S1–S10 (src/schmuck.js + style.css body.schmuck) — ?schmuck=0 = Aussehen wie v14.9, ?deko=0 = wie v12
+export const SCHMUCK = DEKO && _q.get("schmuck") !== "0";
 // ---------- v14: Vorlagen (VORLAGEN.md) — EINE Parametergruppe für alle neuen Mechaniken. Jeder Regler mit 0 bzw. „alt“
 // stellt genau das v13-Verhalten her. Die reinen Regeln dazu stehen in src/vorlage.js (in Node getestet). ----------
 export const VORLAGE = {
@@ -273,6 +275,13 @@ export const SPASS = {
   silhouette: _qn("silhouette", 1) > 0,   // Kobold hinter einem Boss bleibt durchscheinend sichtbar
   losknopf: _qn("losknopf", 1) > 0,       // quer: „Los geht's!“ ohne Scrollen sichtbar (klebt unten im Figuren-Fenster)
   blitzfrei: _qn("blitzfrei", 1) > 0,     // Qualitäts-Automatik wechselt die Bildgröße vor dem Zeichnen (kein leeres Bild)
+};
+// Spielspaß n2 (29.11.2026, BERICHT_spielspass-koboldkeller-n2-umsetzen-grafik.md): Ideen aus der Prüfung n1, je ?name=0 = wie v14.9
+export const IDEE = {
+  abzweig: _qn("abzweig", 1) > 0,         // Ebene 1: Mutprobe-Truhe hinter einer Pieks-Platten-Reihe neben dem sicheren Weg
+  moosbart: _qn("moosbart", 1) > 0,       // Moosbart: Rinde statt grüner Kobold-Haut, Zweig-Geweih statt Kobold-Ohren, Moos-Bart
+  blende: _qn("blende", 1) > 0,           // Blende beim Ebenenwechsel zeigt Ebenen-Name + Weltfarbe (auch quer) statt Schwarz
+  quer: _qn("querfenster", 1) > 0,        // quer: Talent-, Sieg- und Menüfenster passen ohne Scrollen (enger gesetzt)
 };
 export const GEHEIM = { an: _qn("geheim", 1) > 0, ab: 5, max: 0.5, groesse: [4, 5], schlaege: 2 };
 export const geheimChance = d => d < GEHEIM.ab ? 0 : GEHEIM.max * (d - GEHEIM.ab + 1) / (20 - GEHEIM.ab + 1);

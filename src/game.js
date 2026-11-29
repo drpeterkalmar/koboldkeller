@@ -12,10 +12,10 @@
 import {
   PLAYER, ENEMIES, POOLS, BIOMES, BOSS_HAT, HATS, MEGA, MAX_DEPTH, biomeOf, weaponOf, CAP, AMMO, CAP_GOLD, MAGNET, OMA,
   HOME_PORTAL_HIDE_S, SPECIAL, SKILLS, SKILL_MAX, SKILL_PER_LEVEL, makeLook, lookSave, levelBiome, levelName, diffOf,
-  ARENA, MINIS, BOSSES, bossKindOf, WALLTRAP, WALLTRAP_LOOK, MYTHS, MYTH_BY_ID, MYTH_FX, mythOfBoss, URLQ, VORLAGE, GLANZ_BY_ID, GEHEIM, geheimChance,
+  ARENA, MINIS, BOSSES, bossKindOf, WALLTRAP, WALLTRAP_LOOK, MYTHS, MYTH_BY_ID, MYTH_FX, mythOfBoss, URLQ, VORLAGE, GLANZ_BY_ID, GEHEIM, geheimChance, IDEE,
 } from "./config.js";
 import { beuteKill, beuteTruhe, beuteTopf, taktEbene, taktFund, taktSicher, gegnerXp, xpGewinn, xpNaechster, zuckt, schreckOpfer, kegelZiel, albumNeu, glanzWurf } from "./vorlage.js";
-import { buildTown, buildDungeon, findPath, moveEnt, canStand, nearestFree, lineFree, isBlocked, placeWallTraps, TOWN_WORLD_COL } from "./world.js";
+import { buildTown, buildDungeon, findPath, moveEnt, canStand, nearestFree, lineFree, isBlocked, placeWallTraps, placeMutprobe, TOWN_WORLD_COL } from "./world.js";
 import { FX, P, part, burst, ring, text, shake, hitstop, slowmo, flash, resetFx } from "./fx.js";
 import { SFX, playMusic } from "./audio.js";
 import { haptic } from "./platform.js";
@@ -274,6 +274,18 @@ function populate(L, depth) {
   for (let i = 0; i < D.traps; i++) {
     const s = take(5); if (!s) break;
     L.traps.push({ x: s.x, y: s.y, ph: L.rnd() * TRAP.period, st: 0, hitT: 0 });
+  }
+  // Spielspaß n2 (?abzweig=0 = aus): Mutprobe auf Ebene 1 — Truhe hinter Pieks-Platten neben dem sicheren Weg (eigener Zufall)
+  L.mut = null;
+  if (depth === 1 && IDEE.abzweig) {
+    const mp = placeMutprobe(L, mulberry32((G.prof.seed ^ 0x6d757431) >>> 0));
+    if (mp) {
+      const tiles = new Set([mp.chest, ...mp.plates].map(q => Math.floor(q.x) + "," + Math.floor(q.y)));
+      L.props = L.props.filter(pr => !tiles.has(Math.floor(pr.x) + "," + Math.floor(pr.y)));
+      L.props.push({ kind: "chest", x: mp.chest.x, y: mp.chest.y, open: false, mut: true });
+      for (const q of mp.plates) L.traps.push({ x: q.x, y: q.y, ph: 0, st: 0, hitT: 0, mut: true });   // alle im selben Takt
+      L.mut = { x: mp.chest.x, y: mp.chest.y, hint: false, room: mp.room };
+    }
   }
   // v8: Wand-Schützen — nicht im Eingangsraum, nicht in der Arena, nie zwei auf demselben Gang (world.js placeWallTraps)
   const nW = D.wall + (G.mega && D.wall ? WALLTRAP.megaPlus : 0);
@@ -1021,14 +1033,20 @@ function triggers(dt) {
   }
   // Truhen
   for (const pr of L.props) if (pr.kind === "chest" && !pr.open && Math.hypot(pr.x - p.x, pr.y - p.y) < 0.95) openChest(pr);
+  // Spielspaß n2: Mutprobe — einmal ansagen, sobald die Truhe in Sichtweite ist
+  if (L.mut && !L.mut.hint && Math.hypot(L.mut.x - p.x, L.mut.y - p.y) < 7.5) {
+    L.mut.hint = true; G.stats.mutGesehen = (G.stats.mutGesehen || 0) + 1;
+    H().toast("💎 Mutprobe! Hinter den Pieks-Platten wartet eine Truhe mit Upgrade — oder sicher weiter zur Treppe ⬇️");
+  }
 }
 function openChest(pr) {
   pr.open = true;
   SFX.chest({ x: pr.x, y: pr.y }); shake(0.2); haptic("chest");
   P.sparkle(pr.x, pr.y, "#ffe36e", 14, 30); part({ x: pr.x, y: pr.y, z: 20, kind: "glow", col: "#ffd75e", s0: 120, s1: 30, life: 0.5 });
   // v14: Upgrade-Zähler ≥ 60 → sicher ein Upgrade; Herz öfter bei wenig ❤️; nichts Nutzloses (vorlage.js)
-  const sicher = taktSicher(G.upM) || !!pr.geheim, list = beuteTruhe(zust(), Math.random, sicher || !!pr.geheim);   // v14 E5c: Schatztruhe im Geheimraum hat immer ein Upgrade
+  const sicher = taktSicher(G.upM) || !!pr.geheim || !!pr.mut, list = beuteTruhe(zust(), Math.random, sicher);   // v14 E5c / n2: Geheimraum- und Mutprobe-Truhe haben immer ein Upgrade
   if (sicher && list.includes("up")) G.stats.upSicher++;
+  if (pr.mut) { G.stats.mut = (G.stats.mut || 0) + 1; text(pr.x, pr.y, "💎 Mutig!", "#ffe36e", 22, 100); H().toast("💎 Mutprobe geschafft — ein Upgrade für dich!"); }
   dropAll(list, pr.x, pr.y);
 }
 

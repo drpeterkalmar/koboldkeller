@@ -1,6 +1,6 @@
 /* ui.js — Menüs, Charakter-Editor, HUD, Toasts, Rucksack (Talente), Ehrenhall, Tutorial, Boss-Karte (MIT) */
 import { G, startGame, attack, bubbles, dodge, potion, special, wearHat, goTown, reviveInTown, finishTut, save, setLook, skillUp, skillReset, skillFull, specialDmg, SPECIAL_STYLE, lookForSave } from "./game.js";
-import { SPECIES, NAMES, randomName, rollLook, lookKey, URLQ, HATS, weaponOf, VERSION, PLAYER, CAP, SKILLS, SKILL_MAX, HAIR_STYLES, ACCESSORIES, PAL, SAVE_V, makeLook, lookSave, levelName, BIOMES, MAGNET, AMMO, MYTHS, MYTH_BY_ID, MYTH_TIERS, mythHint, OMA, VORLAGE, ALBUM, ENEMIES, POOLS, diffOf, biomeOf, MAX_DEPTH, GLANZ_BY_ID, GEHEIM, SPASS } from "./config.js";
+import { SPECIES, NAMES, randomName, rollLook, lookKey, URLQ, HATS, weaponOf, VERSION, PLAYER, CAP, SKILLS, SKILL_MAX, HAIR_STYLES, ACCESSORIES, PAL, SAVE_V, makeLook, lookSave, levelName, BIOMES, MAGNET, AMMO, MYTHS, MYTH_BY_ID, MYTH_TIERS, mythHint, OMA, VORLAGE, ALBUM, ENEMIES, POOLS, diffOf, biomeOf, MAX_DEPTH, GLANZ_BY_ID, GEHEIM, SPASS, IDEE, LEVELS, SCHMUCK } from "./config.js";
 import { portrait, previewRig, enemySprite } from "./art.js";
 import { loadSave, loadHall, loadSettings, saveSettings, sanitize } from "./save.js";
 import { esc, pick, mulberry32 } from "./util.js";
@@ -70,6 +70,7 @@ export function bossIntro(e) {
 /** warte (Technik E4): liefert optional ein Promise — die Blende bleibt zu, bis es erfüllt ist (Back-Worker, höchstens ~1,2 s) */
 export function fade(cb, after, warte) {
   const f = $("fade");
+  f.classList.remove("info"); f.style.background = "";
   f.classList.add("on");
   setTimeout(() => {
     let w = null;
@@ -79,6 +80,19 @@ export function fade(cb, after, warte) {
     }
   }, 230);
 }
+
+/** Spielspaß n2 (?blende=0 = aus): solange die Blende zu ist, Ebenen-Name + Weltfarbe zeigen (auch quer, wo der Titel sonst fehlt) */
+export function fadeInfo() {
+  if (!IDEE.blende || !G.p) return;
+  const f = $("fade"), d = G.depth, B = BIOMES[biomeOf(d)], Lv = d > 0 ? LEVELS[Math.min(MAX_DEPTH, d)] : null;
+  const tint = d <= 0 ? "#7fd08a" : (Lv && Lv.k > 0 ? Lv.tint : (B.dust || Lv.tint)), dunkel = B.void || "#0c0616";
+  f.style.background = "radial-gradient(ellipse at 50% 55%, " + tint + "55 0%, " + dunkel + " 62%, #06030c 100%)";
+  f.style.setProperty("--fadeGlow", tint);
+  $("fadeName").textContent = levelName(d);
+  $("fadeSub").textContent = d <= 0 ? "🏠 Zu Hause" : "Ebene " + d + " · " + B.name + (bossKindTxt(d));
+  f.classList.add("info");
+}
+const bossKindTxt = d => d >= MAX_DEPTH ? " · 👑" : d > 0 && d % 4 === 0 ? " · 👑 Boss" : d > 0 && d % 2 === 0 ? " · ⚡ Mini-Boss" : "";
 
 // ---------- Einstellungen ----------
 function settingsHtml(box) {
@@ -576,7 +590,9 @@ export function hud(dt) {
   if (!p || G.demo) return;
   const hp = Math.max(0, Math.ceil(p.hp));
   if (UI.last.hpv !== undefined && hp < UI.last.hpv) { const h = $("hpHeart"); h.classList.remove("beat"); void h.offsetWidth; h.classList.add("beat"); }
+  if (SCHMUCK && UI.last.hpv !== undefined && hp < UI.last.hpv) { const r = $("hpRow"); r.classList.remove("aua"); void r.offsetWidth; r.classList.add("aua"); }   // n2 S5
   UI.last.hpv = hp;
+  if (SCHMUCK) setCls($("hpRow"), "knapp", "knapp", hp > 0 && hp <= p.maxHp * 0.3);
   setW("hpFill", Math.max(0, p.hp) / p.maxHp);
   setTxt("hpTxt", hp + " / " + p.maxHp + (p.maxHp >= CAP.hp && hp >= p.maxHp ? " · voll" : ""));
   setW("xpFill", p.xp / p.xpNext);

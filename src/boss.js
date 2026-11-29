@@ -5,7 +5,7 @@
    Fairness für Kinder: jede Gefahr wird ≥ 0,8 s vorher angezeigt (MEGASCHWER ×0,75), Phasenwechsel räumen alle Warnungen ab.
    v11: Der Boss ist vorher gar nicht da (nicht in G.ents: unsichtbar, nicht treffbar). Erst wenn der Kobold ganz in der Arena
    steht, schlagen die Tore zu und der Boss wächst aus dem Boden (Beben → Aufbruch → Herauswachsen → Landung, G.rise). */
-import { BOSSES, BOSS_PHASES, BOSS_HP_MUL, MEGA, MINIS, MINI_PHASE, ARENA, MINION, MINION_CAP, MAX_DEPTH, RISE } from "./config.js";
+import { BOSSES, BOSS_PHASES, BOSS_HP_MUL, MEGA, MINIS, MINI_PHASE, ARENA, MINION, MINION_CAP, MAX_DEPTH, RISE, IDEE } from "./config.js";
 import { G, H, later, playerHurt, makeEnt, steer, walk, faceTo, flyItem, rainItem, winGame, segDist, save } from "./game.js";
 import { canStand, nearestFree, moveEnt } from "./world.js";
 import { FX, P, part, burst, ring, text, shake, hitstop, slowmo, flash } from "./fx.js";
@@ -29,10 +29,14 @@ export function initBoss(e, lvl) {
     hair: king ? "#6a0010" : ["#4a2a1a", "#3f6a2a", "#e8f4ff", "#ffe070", "#e8f4ff", "#6a0010"][b], eye: king ? "#ffcf3a" : "#c0103a",
     style: ["ohne", "wuschel", "irokese", "zoepfe", "wuschel", "ohne"][b] || "ohne", acc: D.acc,
   };
-  look.id = "boss:" + b + ":" + look.style + ":" + look.acc;
-  const outfit = king ? "#a0102a" : ["#6a3cdf", "#4a7a3a", "#3f4fb0", "#b0306a", "#3f7fb0", "#8a2a1a"][b];
+  // Spielspaß n2 (?moosbart=0 = alt): Moosbart soll nicht wie die grüne Spielfigur aussehen — Rinden-Haut, Zweig-Geweih mit Blättern
+  // statt Kobold-Ohren, dunkler Moos-Bart, Moos-Umhang, braunes Gewand
+  if (b === 1 && !king && IDEE.moosbart) Object.assign(look, { skin: "#a8784a", ears: "zweige", earsV: 0, hair: "#2f5a22", style: "ohne", eye: "#ffcf3a" });
+  look.id = "boss:" + b + ":" + look.style + ":" + look.acc + (look.ears === "zweige" ? ":zw" : "");
+  const moos = b === 1 && !king && IDEE.moosbart;
+  const outfit = king ? "#a0102a" : moos ? "#6a4a28" : ["#6a3cdf", "#4a7a3a", "#3f4fb0", "#b0306a", "#3f7fb0", "#8a2a1a"][b];
   e.rig = {
-    look, outfit, footCol: "#3a1a2a", cape: king ? "#ffb020" : ["#c0203a", "#3a8a3a", "#6a4ae0", "#ff5aa0", "#5aa8e0", "#c0203a"][b], hat: "krone", hatRed: king,
+    look, outfit, footCol: "#3a1a2a", cape: king ? "#ffb020" : moos ? "#3f7a2c" : ["#c0203a", "#3a8a3a", "#6a4ae0", "#ff5aa0", "#5aa8e0", "#c0203a"][b], hat: "krone", hatRed: king,
     mood: "angry", scale: e.scale * 0.86, face: -1, t: 0, sq: 0, moving: false, walkPh: 0, spin: -1,
     wpn: king ? "rainbow" : ["wood", "wood", "crystal", "star", "crystal", "rainbow"][b], wand: 0, flash: false, alpha: 1, tilt: 0, cast: 0,
   };

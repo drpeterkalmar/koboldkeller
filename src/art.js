@@ -147,6 +147,18 @@ export function drawEars(c, o) {
   const skin = o.skin, line = shade(skin, -0.55), inner = "#ffb3c7", v = o.earsV || 0;
   const ear = (path, fillIn) => { ol(c, path, skin, line, 3.2); if (fillIn) { c.beginPath(); fillIn(c); c.fillStyle = inner; c.fill(); } };
   switch (o.ears) {
+    case "zweige": {   // Spielspaß n2: Moosbart — Zweig-Geweih mit Blättern und Moos statt Kobold-Ohren (eigene Silhouette)
+      const bark = "#6a4426", barkL = "#3a2412";
+      for (const s of [-1, 1]) {
+        c.lineCap = "round";
+        const br = (x0, y0, x1, y1, w) => { c.beginPath(); c.moveTo(HX + s * x0, HY + y0); c.lineTo(HX + s * x1, HY + y1); c.strokeStyle = barkL; c.lineWidth = w + 3; c.stroke(); c.strokeStyle = bark; c.lineWidth = w; c.stroke(); };
+        br(14, -26, 30, -58, 6); br(26, -50, 46, -64, 4.5); br(22, -42, 8, -62, 4); br(30, -58, 34, -70, 3.5);
+        const leaf = (x, y, r, a) => ol(c, ell(HX + s * x, HY + y, r, r * 0.55, s * a), "#5fae3a", "#24501c", 2);
+        leaf(48, -66, 7, -0.5); leaf(35, -73, 5.5, -1.2); leaf(7, -66, 6, 1.1); leaf(40, -55, 5, 0.3);
+        c.fillStyle = "#8fd25a"; c.beginPath(); c.arc(HX + s * 18, HY - 36, 4, 0, TAU); c.fill();
+      }
+      break;
+    }
     case "pointy": {
       const tx = v ? 66 : 60, ty = v ? 52 : 42;
       for (const s of [-1, 1]) ear((c) => { c.moveTo(HX + s * 24, HY - 16); c.quadraticCurveTo(HX + s * (tx - 2), HY - ty + 8, HX + s * tx, HY - ty); c.quadraticCurveTo(HX + s * 48, HY - 12, HX + s * 28, HY + 4); c.closePath(); },
@@ -368,9 +380,12 @@ function drawAccInner(c, o, mood, ey, ex) {
     case "stern": { c.beginPath(); star5(c, HX + 27, HY - 24, 9, 4); c.fillStyle = "#ffe36e"; c.fill(); c.strokeStyle = "#8a6212"; c.lineWidth = 1.8; c.stroke(); break; }
     // --- Bosse ---
     case "bart": {
-      ol(c, (c) => { c.moveTo(HX - 24, HY + 16); c.quadraticCurveTo(HX - 28, HY + 42, HX - 10, HY + 46); c.quadraticCurveTo(HX - 4, HY + 56, HX, HY + 48); c.quadraticCurveTo(HX + 4, HY + 56, HX + 10, HY + 46); c.quadraticCurveTo(HX + 28, HY + 42, HX + 24, HY + 16); c.quadraticCurveTo(HX + 12, HY + 26, HX, HY + 25); c.quadraticCurveTo(HX - 12, HY + 26, HX - 24, HY + 16); c.closePath(); }, "#6fbf4a", "#2f5a2a", 2.8);
-      c.fillStyle = "#a8e878"; for (const [dx, dy] of [[-14, 32], [8, 36], [-2, 42], [16, 26]]) { c.beginPath(); c.arc(HX + dx, HY + dy, 2.6, 0, TAU); c.fill(); }
+      const moos = o.ears === "zweige";   // Spielspaß n2: Moosbart — dunkler, größerer Moos-Bart
+      if (moos) { c.save(); c.translate(HX, HY + 16); c.scale(1.25, 1.3); c.translate(-HX, -HY - 16); }
+      ol(c, (c) => { c.moveTo(HX - 24, HY + 16); c.quadraticCurveTo(HX - 28, HY + 42, HX - 10, HY + 46); c.quadraticCurveTo(HX - 4, HY + 56, HX, HY + 48); c.quadraticCurveTo(HX + 4, HY + 56, HX + 10, HY + 46); c.quadraticCurveTo(HX + 28, HY + 42, HX + 24, HY + 16); c.quadraticCurveTo(HX + 12, HY + 26, HX, HY + 25); c.quadraticCurveTo(HX - 12, HY + 26, HX - 24, HY + 16); c.closePath(); }, moos ? "#3f7a2c" : "#6fbf4a", moos ? "#1c3a16" : "#2f5a2a", 2.8);
+      c.fillStyle = moos ? "#7cc24e" : "#a8e878"; for (const [dx, dy] of [[-14, 32], [8, 36], [-2, 42], [16, 26]]) { c.beginPath(); c.arc(HX + dx, HY + dy, 2.6, 0, TAU); c.fill(); }
       c.fillStyle = "#ff9ae0"; c.beginPath(); c.arc(HX - 16, HY + 24, 2.6, 0, TAU); c.fill();
+      if (moos) { c.fillStyle = "#ffe36e"; c.beginPath(); c.arc(HX + 12, HY + 40, 2.4, 0, TAU); c.fill(); c.restore(); }
       break;
     }
     case "zahn": {

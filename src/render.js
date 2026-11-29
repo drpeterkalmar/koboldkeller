@@ -4,6 +4,7 @@ import { FX } from "./fx.js";
 import { BIOMES, weaponOf, HATS, PLAYER, WALLTRAP, levelName, MYTH_BY_ID, MYTH_FX, URLQ, SPASS } from "./config.js";
 import { clamp, TAU, rgba, mixHex, shade, mulberry32 } from "./util.js";
 import * as D from "./deko.js";
+import * as SMK from "./schmuck.js";
 import { DREH, drehIndex, drehMasse, sortiereNachBild } from "./buendel.js";
 import { POST, postMasse, postGroesse, postAktiv, postRuhe } from "./post.js";
 import { CH, CH_MAX, CHT, CHH, chunkMasse, chunkLeer, backeChunk, backListe, aeltesterUngenutzt, felsRing } from "./chunkbacken.js";
@@ -922,6 +923,7 @@ function drawEnemy(ctx, e, sx, sy) {
     case "dummy": rot = (e.wob || 0) * Math.sin(t * 28) * 0.25; break;
     default: if (e.moving) rot = Math.sin(t * 11) * 0.08;
   }
+  { const a = SMK.atem(e, t); sqx += a; sqy -= a; }           // n2 S1: Atmen im Stand
   ctx.save();
   ctx.translate(sx, sy - z * Z);
   if (alpha < 1) ctx.globalAlpha = alpha;
@@ -1268,7 +1270,7 @@ function glowPass(ctx, G, B, portals, sc = ctx) {
   if (L.props) for (const pr of L.props) {
     if (pr.kind === "lantern") { const [sx, sy] = toScreen(pr.x, pr.y); ctx.globalAlpha = 0.55 + Math.sin(T * 5 + pr.x) * 0.08; const s = A.tinted(glow, "#ffd27a"), w = 60 * Z; ctx.drawImage(s.cv, sx - w / 2, sy - 76 * Z - w / 2, w, w); }
     else if (pr.kind === "house") { const [sx, sy] = toScreen(pr.x, pr.y); ctx.globalAlpha = 0.35; const s = A.tinted(glow, "#ffc56e"); for (const [dx, dy] of [[-72, -32], [30, -10], [64, -28]]) { const w = 46 * Z; ctx.drawImage(s.cv, sx + dx * Z - w / 2, sy + dy * Z - w / 2, w, w); } }
-    else if (pr.kind === "chest" && !pr.open) g(pr.x, pr.y, 20, 50, "#ffd75e", 0.25 + Math.sin(T * 3) * 0.1);
+    else if (pr.kind === "chest" && !pr.open) { g(pr.x, pr.y, 20, 50, "#ffd75e", 0.25 + Math.sin(T * 3) * 0.1); if (pr.mut) g(pr.x, pr.y, 46, 110, "#ffe9a0", 0.32 + Math.sin(T * 2.2) * 0.12); }   // n2: Mutprobe-Truhe lockt
     else if (pr.kind === "wackel") g(pr.x, pr.y, 34, 70, "#ffe9a0", 0.3 + Math.sin(T * 2.4 + pr.x) * 0.14);   // v14 E5c: Wackelwand schimmert
   }
   for (const po of portals) if (!po.locked) g(po.x, po.y, 52 * (po.small ? 0.7 : 1), po.small ? 90 : po.world ? 96 : 130, po.col, (po.world ? 0.3 : 0.4) + Math.sin(T * 3) * 0.08);
@@ -1333,6 +1335,7 @@ function glowPass(ctx, G, B, portals, sc = ctx) {
     sc.restore();
   }
   if (FX.flashA > 0) g(p.x, p.y, 40, 200, "#fff6c0", FX.flashA * 0.4);
+  SMK.glow(ctx, G, R, g, toScreen, T);                        // n2: Leuchtring, Level-Up-Säule, Bodennebel
   ctx.globalAlpha = 1; sc.globalAlpha = 1;
 }
 

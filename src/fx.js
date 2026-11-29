@@ -1,6 +1,6 @@
 /* fx.js — Partikel-Pool, Screenshake, Hit-Stop, Zeitlupe, schwebende Texte (MIT) */
 import { rand, TAU, mulberry32 } from "./util.js";
-import { DEKO, CALM } from "./config.js";
+import { DEKO, CALM, SCHMUCK } from "./config.js";
 
 export const FX = {
   parts: [], texts: [], rings: [], trails: [], lights: [],   // v13: lights = kurze Lichtblitze (Treffer, Puff, Beute) in der Lightmap
@@ -10,12 +10,14 @@ export const FX = {
   dq: 0,     // v13: Qualitätsstufe des Renderers (0 … 3) — Deko-Funken nur bis Stufe 1
   deko: DEKO, // v13: Deko-Effekte an (Messungen schalten das mit KK.deko() zur Laufzeit)
   zoomPunch: 0,
+  saeulen: [],   // n2 S3: Level-Up-Lichtsäulen {x, y, t, max}
+  schmuck: SCHMUCK,
 };
 const MAX = 700;
 let alive = 0;
 
 export function resetFx() {
-  FX.parts.length = 0; FX.texts.length = 0; FX.rings.length = 0; FX.trails.length = 0; FX.lights.length = 0;
+  FX.parts.length = 0; FX.texts.length = 0; FX.rings.length = 0; FX.trails.length = 0; FX.lights.length = 0; FX.saeulen.length = 0;
   FX.trauma = 0; FX.hitstop = 0; FX.slowT = 0; FX.flashA = 0; FX.hurtA = 0; alive = 0;
 }
 
@@ -72,6 +74,7 @@ export const P = {
     burst(x, y, 7, { kind: "star", col, s0: 12, s1: 2, sp0: 1.5, sp1: 4, z: 30, vz0: 30, vz1: 140, g: -380, l0: 0.2, l1: 0.45 });
     part({ x, y, z: 30, kind: "glow", col: "#fff", s0: 46, s1: 10, life: 0.14 });
     if (FX.deko) { lightFlash(x, y, 1.6, col, 0.16, 0.8); if (dk()) { streaks(x, y, 4, col, 5); ring(x, y, 0.7, "#ffffff", 0.16, 0.5); } }
+    if (FX.schmuck && FX.dq < 3) part({ x, y, z: 32, kind: "star", col: "#ffffff", s0: 40, s1: 18, life: 0.1, g: 0, drag: 0, rot: dr() * TAU, vr: 0 });   // n2 S4: Treffer-Stern
   },
   poof(x, y, col = "#ffd0e8", big = false) {
     const k = big ? 2 : 1;
@@ -96,6 +99,7 @@ export const P = {
     burst(x, y, 30, { kind: "star5", col: "#fff38a", s0: 14, s1: 0, sp0: 1, sp1: 4.5, z: 40, vz0: 150, vz1: 380, g: -420, l0: 0.8, l1: 1.4 });
     burst(x, y, 20, { kind: "star", col: "#8be9ff", s0: 12, s1: 0, sp0: 0.5, sp1: 2.5, z: 20, vz0: 200, vz1: 420, g: -200, l0: 0.8, l1: 1.3 });
     flash("#fff6c0", 0.35);
+    if (FX.schmuck && FX.dq < 3) { FX.saeulen.push({ x, y, t: 0, max: 1.1 }); if (FX.saeulen.length > 4) FX.saeulen.shift(); lightFlash(x, y, 4, "#fff38a", 0.6, 1); }   // n2 S3
   },
   dust(x, y, col = "#ffffff") {
     part({ x: x + rand(-0.15, 0.15), y: y + rand(-0.15, 0.15), z: 2, vz: rand(8, 20), kind: "puff", col, add: false, s0: 8, s1: 16, life: 0.4, fade: 0.35, g: 0 });
@@ -134,6 +138,7 @@ export function updateFx(dt, realDt) {
   const rs = FX.rings; w = 0;
   for (let i = 0; i < rs.length; i++) { const r = rs[i]; r.life -= dt; if (r.life > 0) rs[w++] = r; }
   rs.length = w;
+  if (FX.saeulen.length) { for (const q of FX.saeulen) q.t += realDt || dt; FX.saeulen = FX.saeulen.filter(q => q.t < q.max); }
   const ls = FX.lights; w = 0;
   for (let i = 0; i < ls.length; i++) { const l = ls[i]; l.life -= realDt; if (l.life > 0) ls[w++] = l; }
   ls.length = w;
